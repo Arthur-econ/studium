@@ -2612,7 +2612,7 @@ blockquote footer{font-size:14px;color:var(--mute);margin-top:10px}
 .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px 32px}
 .guide h3{font:600 17px/1.3 Geist,system-ui,sans-serif;margin:0 0 4px}.guide p{margin:0;color:var(--mute);font-size:15px}
 .foot{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-.verified{display:flex;gap:10px;align-items:baseline;color:var(--ink);font-size:16px;margin:0 0 10px}
+.verified{color:var(--ink);font-size:16px;margin:0 0 10px}
 .verified b{color:var(--ok)}
 details{margin:8px 0}summary{cursor:pointer;color:var(--ink)}
 code{font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
