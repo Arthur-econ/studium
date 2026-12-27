@@ -1,0 +1,712 @@
+{
+  "schema": "studium.record/0.2",
+  "learner": {
+    "handle": "daniel",
+    "matriculated": "2027-01-10",
+    "statement": "",
+    "language": "en",
+    "public_name": null,
+    "examined": [],
+    "public_url": "https://arthur-econ.github.io/studium/examples/daniel/transcript.html"
+  },
+  "fields": {
+    "business/finance": {
+      "branches": [
+        "credit-risk"
+      ]
+    },
+    "math/statistics": {
+      "branches": [
+        "regression-and-model-validation",
+        "simulation-studies"
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "Q-0001",
+      "text": "Do simple macro overlays actually improve PD calibration in a downturn, when you only have one or two downturns to learn from?",
+      "asked": "2027-01-10",
+      "origin": "placement V-0001 q5",
+      "fields": [
+        "business/finance",
+        "math/statistics"
+      ],
+      "status": "answered"
+    },
+    {
+      "id": "Q-0002",
+      "text": "Can you tell early whether a downturn is credit-led or macro-led, from arrears roll rates or credit spreads?",
+      "asked": "2027-02-08",
+      "origin": "viva V-0002 q24",
+      "fields": [
+        "business/finance",
+        "math/statistics"
+      ],
+      "status": "open",
+      "public": true
+    }
+  ],
+  "works": [
+    {
+      "id": "W-0001",
+      "title": "Do simple macro overlays improve PD calibration in downturns? A synthetic-data experiment",
+      "question": "Q-0001",
+      "question_text": "Do simple macro overlays actually improve PD calibration in a downturn, when you only have one or two downturns to learn from?",
+      "mode": "contribute",
+      "scope": "major",
+      "fields": {
+        "business/finance": "primary",
+        "math/statistics": "secondary"
+      },
+      "branch": "credit-risk-modelling",
+      "target_level": 7,
+      "started": "2027-01-12",
+      "finished": "2027-02-08",
+      "status": "sustained",
+      "folder": "works/W-0001-macro-overlays-pd",
+      "artifact": [
+        {
+          "label": "research note",
+          "path": "artifacts/W-0001-macro-overlays-pd/note.md"
+        },
+        {
+          "label": "analysis code",
+          "path": "artifacts/W-0001-macro-overlays-pd/analysis.py"
+        },
+        {
+          "label": "folder fingerprint at submission",
+          "path": "artifacts/W-0001-macro-overlays-pd",
+          "sha256": "sha256:64b088e11de89bfa90d3e8a821f0f0fda33185ecc7d7edecc1ddeaec4677d7af"
+        }
+      ],
+      "hours_logged": null,
+      "trail": {
+        "source": "pasted",
+        "prompts": 40,
+        "sessions": 9,
+        "days": 9,
+        "active_hours": 10.5,
+        "mix": {
+          "do": 0.28,
+          "explain": 0.21,
+          "probe": 0.13,
+          "verify": 0.18,
+          "decide": 0.2
+        },
+        "question_level": {
+          "start": 6.0,
+          "end": 6.5
+        },
+        "highlight": "p33: caught the AI changing 'no improvement' into 'a modest improvement' in his results section",
+        "removed": [
+          "p27"
+        ],
+        "sampled": [
+          "p25",
+          "p35"
+        ],
+        "sample_seed": 20270208
+      },
+      "world": [
+        {
+          "tier": "W1",
+          "kind": "published",
+          "detail": "Research note and code posted on the learner's blog and LinkedIn (URL not verifiable in this session)",
+          "url": null,
+          "checked": false,
+          "added": "2027-02-05"
+        },
+        {
+          "tier": "W2",
+          "kind": "expert-comments",
+          "detail": "Two credit-risk practitioners (a head of model validation at another bank, and a consultant) replied with substantive critique: one argued a credit-led downturn should be detectable in arrears roll rates before GDP moves; the other that real overlays use multiple drivers and segment-level elasticities. Shown to the examiner as pasted LinkedIn replies; identities and links not verifiable.",
+          "url": null,
+          "checked": false,
+          "added": "2027-03-01"
+        }
+      ],
+      "public": true
+    }
+  ],
+  "vivas": [
+    {
+      "id": "V-0001",
+      "kind": "placement",
+      "work": null,
+      "date": "2027-01-10",
+      "scope": null,
+      "target_level": 7,
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.1",
+        "fresh_context": true
+      },
+      "second_marker": "subagent",
+      "claim": {
+        "business/finance": "MSc Finance (2016); 8 years credit-risk modelling at a European bank (retail PD/LGD, IFRS 9, stress-test satellites); lead retail modeller for 2 years. Anchor 7.",
+        "math/statistics": "Adjacent: daily regression and model validation work. Short staircase at 4 and 5, cap 5.0."
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 2.5,
+          "craft": 3.0,
+          "ai_fluency": 2.5
+        },
+        "final": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.0,
+          "craft": 3.25,
+          "ai_fluency": 2.5
+        },
+        "second": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 3.5,
+          "ai_fluency": 2.5
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q7",
+          "viva:q8"
+        ],
+        "ownership": [
+          "viva:q10",
+          "viva:q11"
+        ],
+        "transfer": [
+          "viva:q9"
+        ],
+        "craft": [
+          "viva:q5",
+          "viva:q6"
+        ],
+        "ai_fluency": [
+          "viva:q25",
+          "viva:q26"
+        ]
+      },
+      "staircase": {
+        "business/finance": {
+          "6": [
+            3.5,
+            4.0
+          ],
+          "7": [
+            4.0,
+            1.5
+          ],
+          "8": [
+            3.0,
+            2.5
+          ],
+          "held": 6
+        },
+        "math/statistics": {
+          "4": [
+            3.5,
+            3.5
+          ],
+          "5": [
+            2.0,
+            3.5
+          ],
+          "held": 4
+        }
+      },
+      "levels": {
+        "business/finance": {
+          "D": 6.0,
+          "why": "Held level 6 (q12, q13); level 7 not held: credit-risk answer at 4.0 (q14) but a confident error on forward-start pricing under local vs stochastic vol (q15, 1.5). Work-defense V 3.10, below the 3.2 bonus threshold.",
+          "examiner": 6.0,
+          "head": 6.0,
+          "branches": {
+            "credit-risk": {
+              "examiner": 7.0,
+              "why": "v0.2 migration: both level-7 credit-risk staircase answers scored ≥ 3 (Vasicek/IRB 4.0); the split at 7 came from a derivatives question.",
+              "D": 7.5,
+              "second": 8.0
+            }
+          },
+          "second": 6.5
+        },
+        "math/statistics": {
+          "D": 4.0,
+          "why": "Held level 4 (q19, q20); level 5 not held: i.i.d. bootstrap and Newey-West proposed for 15 persistent annual default rates (q21-q22).",
+          "examiner": 4.0,
+          "head": 4.0,
+          "adjacent": true,
+          "second": 4.0
+        }
+      },
+      "world": [
+        {
+          "tier": "W3",
+          "kind": "adoption",
+          "detail": "Retail mortgage PD model (IRB + IFRS 9 PIT) in production at employer since 2023; internally validated; within scope of a supervisory inspection. Confidential, described only; no attestation yet.",
+          "url": null,
+          "checked": false,
+          "added": "2027-01-10",
+          "field": "business/finance"
+        },
+        {
+          "tier": "W1",
+          "kind": "published",
+          "detail": "woebin-lite: open-source Python package for monotonic WoE binning (public GitHub repo; link withheld by learner)",
+          "url": null,
+          "checked": false,
+          "added": "2027-01-10",
+          "field": "business/finance"
+        },
+        {
+          "tier": "W2",
+          "kind": "contributors",
+          "detail": "woebin-lite: ~60 stars, issues and two PRs from outside contributors (learner's account; link withheld)",
+          "url": null,
+          "checked": false,
+          "added": "2027-01-10",
+          "field": "business/finance"
+        }
+      ],
+      "feint_caught": true,
+      "flags": [],
+      "note": "Placed at Finance 6.0 (credit-risk answers at level 7-8; level 7 not held across the field because of a confident error on forward-start option pricing) and Statistics 4.0 (gap: inference on short persistent series).",
+      "transcript": "admission/V-0001-placement.md",
+      "V": 3.23,
+      "transcript_sha256": "sha256:cb86e388bc040dfaa76c1bd76c8673b500ff5e6af74feee090b22eef887450d2",
+      "second_reply": {
+        "staircase": {
+          "business/finance": {
+            "6": [
+              4,
+              4
+            ],
+            "7": [
+              4,
+              1.5
+            ],
+            "8": [
+              3,
+              2.5
+            ]
+          },
+          "math/statistics": {
+            "4": [
+              3,
+              3.5
+            ],
+            "5": [
+              2,
+              3.5
+            ]
+          }
+        },
+        "flags": [],
+        "comment": "Strong, honest work defense: problem-first explanation, caught the capital/PIT feint, volunteered the selection caveat, precise attribution of decisions. Evidence unverified. Finance: q15 forward-start answer was confidently wrong, but it is not his own work, so no bluff flag. Credit-risk depth runs through level 8. Statistics: the q22 bootstrap contradicts his own autocorrelation diagnosis. AI use is careful but narrow."
+      },
+      "sealed": {
+        "n": 1,
+        "prev": null,
+        "date": "2027-02-10",
+        "seal": "sha256:07572b505fae4ee1780b85e8dbfb462f33cda274c5613a86c1bff30c7d35302e"
+      }
+    },
+    {
+      "id": "V-0002",
+      "kind": "work",
+      "work": "W-0001",
+      "date": "2027-02-08",
+      "scope": "major",
+      "target_level": 7,
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.1",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 4,
+        "ownership": 4,
+        "transfer": 3,
+        "craft": 3.5,
+        "ai_fluency": 3
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 3.5,
+          "ownership": 2.5,
+          "transfer": 3.0,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        },
+        "second": {
+          "understanding": 3.0,
+          "ownership": 2.5,
+          "transfer": 3.5,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        },
+        "final": {
+          "understanding": 3.25,
+          "ownership": 2.0,
+          "transfer": 3.25,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q3",
+          "viva:q7",
+          "viva:q13",
+          "viva:q19",
+          "viva:q10"
+        ],
+        "ownership": [
+          "viva:q4",
+          "viva:q5",
+          "viva:q6",
+          "viva:q8",
+          "viva:q9",
+          "viva:q10"
+        ],
+        "transfer": [
+          "viva:q15",
+          "viva:q20"
+        ],
+        "craft": [
+          "work:note.md#reproducing",
+          "work:viva-checks/repro-check.md",
+          "viva:q7",
+          "viva:q22"
+        ],
+        "ai_fluency": [
+          "trail:p20",
+          "trail:p33",
+          "trail:p5-p7",
+          "trail:p38",
+          "viva:q12",
+          "viva:q14"
+        ]
+      },
+      "staircase": {
+        "business/finance": [
+          [
+            6.5,
+            true
+          ],
+          [
+            7.0,
+            true
+          ],
+          [
+            7.5,
+            false
+          ],
+          [
+            7.0,
+            true
+          ],
+          [
+            7.5,
+            true
+          ],
+          [
+            8.0,
+            false
+          ]
+        ],
+        "held": 7.0
+      },
+      "outcome": "sustained",
+      "levels": {
+        "business/finance": {
+          "D": 6.0,
+          "why": "Hands 6.5 (integrates IRB, IFRS 9 and calibration, but two claims failed checking and the literature is thin) minus 0.5 for Ownership 2.5; head 7.0 (7.5 split). Both markers agreed.",
+          "examiner": 6.0,
+          "second": 6.0,
+          "head": 7.0,
+          "branches": {
+            "credit-risk": {
+              "examiner": 7.0,
+              "why": "v0.2 migration: the staircase held 7.0 on credit-risk questions.",
+              "D": 7.0
+            }
+          }
+        },
+        "math/statistics": {
+          "D": 4.5,
+          "why": "Hands 5.0 (sound Monte Carlo design, justified MC-spread choice) minus 0.5 for Ownership 2.5; missed its own statistical errors (log of zero, salted seeding). Both markers agreed.",
+          "examiner": 4.5,
+          "second": 4.5,
+          "head": 5.0
+        }
+      },
+      "feint_caught": false,
+      "flags": [
+        "bluff",
+        "inconsistency"
+      ],
+      "note": "A clear practitioner study: macro overlays fix a downturn only when it has the same driver as the last one, and the overlay's form barely matters. Strong live diagnosis of a bug under perturbation; the note's reproducibility claim and one robustness claim did not survive checking.",
+      "excerpt": {
+        "q": "Where else does this idea show up? What changes there?",
+        "a": "Anywhere you calibrate a sensitivity on one episode and use it for the next... What changes is how much you can observe the driver."
+      },
+      "opens": [
+        "Q-0002"
+      ],
+      "transcript": "works/W-0001-macro-overlays-pd/viva-V-0002.md",
+      "V": 2.75,
+      "transcript_sha256": "sha256:83e4d5eef16733e9483897f3fbfa071535a0e81cf83efdac5c9f35d6c320afa4",
+      "work_snapshot": {
+        "mode": "contribute",
+        "scope": "major",
+        "target_level": 7,
+        "fields": {
+          "business/finance": "primary",
+          "math/statistics": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 2,
+        "prev": "sha256:07572b505fae4ee1780b85e8dbfb462f33cda274c5613a86c1bff30c7d35302e",
+        "date": "2027-02-10",
+        "seal": "sha256:a0a2d26f828ecdd2cd295cc3dbbfd2953d4a4a97df84cc5b2608354e49d0b85f"
+      }
+    }
+  ],
+  "derived": {
+    "computed_by": "studium.py",
+    "computed_at": "2027-02-10",
+    "rubric": "viva@0.2",
+    "seal": {
+      "head": "sha256:a0a2d26f828ecdd2cd295cc3dbbfd2953d4a4a97df84cc5b2608354e49d0b85f",
+      "sealed": 2,
+      "problems": 0
+    },
+    "fields": {
+      "business/finance": {
+        "level": 6.0,
+        "pm": 1.2,
+        "name": "Graduate",
+        "domain": "business",
+        "works": 1,
+        "placed": true,
+        "placement_only": false,
+        "first_D": 5.5,
+        "from_scratch": false,
+        "hours": 10.5,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 6.0,
+        "last_defended": "2027-02-08",
+        "branches": {
+          "credit-risk": 7.0
+        },
+        "custom": false
+      },
+      "math/statistics": {
+        "level": 4.0,
+        "pm": 1.2,
+        "name": "Practitioner",
+        "domain": "math",
+        "works": 1,
+        "placed": true,
+        "placement_only": false,
+        "first_D": 4.0,
+        "from_scratch": false,
+        "hours": 5.3,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 4.0,
+        "last_defended": "2027-02-08",
+        "branches": {},
+        "custom": false
+      }
+    },
+    "profile": {
+      "depth": 6.0,
+      "range3": 2,
+      "range5": 1,
+      "velocity_hours_to_3": null,
+      "velocity_fields": 0,
+      "velocity_self_reported": null,
+      "ai_fluency": 2.75,
+      "ai_tier": "Driver",
+      "shape": "I-shaped",
+      "index": 8.0,
+      "works_total": 1,
+      "works_defended": 1,
+      "works_referred_ever": 0,
+      "bridges": 1,
+      "world": {
+        "W1": 0,
+        "W2": 0,
+        "W3": 0,
+        "unverified": 5
+      },
+      "calibration_bias": 0.7,
+      "team_works": 0,
+      "examined_others_self_reported": 0,
+      "peer_marked_self_reported": 0,
+      "integrity_notes": 0,
+      "active_hours": 10.5
+    },
+    "works": {
+      "W-0001": {
+        "status": "sustained",
+        "counted": true,
+        "viva": "V-0002",
+        "V": 2.75,
+        "outcome": "sustained",
+        "outcome_label": "Sustained",
+        "reason": null,
+        "corrections": null,
+        "recall": null,
+        "integrity_note": false,
+        "date": "2027-02-08",
+        "single_marked": false,
+        "levels": {
+          "business/finance": {
+            "D": 5.5,
+            "D_raw": 6.0,
+            "cap": 7.0,
+            "head": 7.0,
+            "staircase": true,
+            "branches": {
+              "credit-risk": {
+                "D_raw": 7.0,
+                "D": 6.5
+              }
+            }
+          },
+          "math/statistics": {
+            "D": 4.0,
+            "D_raw": 4.5,
+            "cap": 7.0,
+            "head": 5.0,
+            "staircase": false,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "vivas": {
+      "V-0001": {
+        "kind": "placement",
+        "V": 3.23,
+        "outcome": null,
+        "counted": true,
+        "reason": null,
+        "flags": [],
+        "regraded_by": null,
+        "final": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.0,
+          "craft": 3.25,
+          "ai_fluency": 2.5
+        },
+        "single_marked": false,
+        "levels": {
+          "business/finance": {
+            "D": 6.0,
+            "D_raw": 6.0,
+            "cap": 7.0,
+            "head": 6.0,
+            "branches": {
+              "credit-risk": {
+                "D_raw": 7.5,
+                "D": 7.0
+              }
+            }
+          },
+          "math/statistics": {
+            "D": 4.0,
+            "D_raw": 4.0,
+            "cap": 5.0,
+            "head": 4.0,
+            "branches": {}
+          }
+        }
+      },
+      "V-0002": {
+        "kind": "work",
+        "V": 2.75,
+        "outcome": "sustained",
+        "counted": true,
+        "reason": null,
+        "flags": [
+          "bluff",
+          "inconsistency"
+        ],
+        "regraded_by": null,
+        "final": {
+          "understanding": 3.25,
+          "ownership": 2.0,
+          "transfer": 3.25,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        },
+        "single_marked": false,
+        "levels": {
+          "business/finance": {
+            "D": 5.5,
+            "D_raw": 6.0,
+            "cap": 7.0,
+            "head": 7.0,
+            "branches": {
+              "credit-risk": {
+                "D_raw": 7.0,
+                "D": 6.5
+              }
+            }
+          },
+          "math/statistics": {
+            "D": 4.0,
+            "D_raw": 4.5,
+            "cap": 7.0,
+            "head": 5.0,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "warnings": []
+  },
+  "migrations": [
+    {
+      "date": "2026-12-27",
+      "to": "studium.record/0.2",
+      "note": "Per-marker D copied from the viva files' D tables; finals, outcomes and fingerprints recomputed by `reconcile` under viva@0.2 rules."
+    },
+    {
+      "date": "2026-12-27",
+      "to": "studium.py 0.2.1",
+      "notes": [
+        "V-0001: blind second marker added retroactively: a fresh subagent given only the placement packet (the verbatim transcript without the examiner's marking section). Its reply is kept in second_reply.",
+        "fields: the Finance branch is named credit-risk, as in the vivas (it was credit-risk-modelling in fields)."
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "to": "studium.py 0.2.1",
+      "notes": [
+        "V-0001: removed the 'bluff' flag. It marked a confidently wrong answer to a cold staircase question (q15), which the staircase already scores; v0.2.1 keeps 'bluff' for confident errors about one's own work.",
+        "V-0001: placement evidence scoped to business/finance (all three items are finance work)."
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "to": "diploma layout 0.2.1",
+      "notes": [
+        "Questions opened in a viva were made public for this example. The round-1 test drive predates the debrief step that asks whether a new question goes public."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "schema": "studium.record/0.2",
+  "learner": {
+    "handle": "priya",
+    "matriculated": "2027-05-03",
+    "statement": "I left academia because I wanted my work to matter for actual conservation decisions, and I've become good at pipelines and a bit lazy about ideas. I'm here to keep a scientist's habits while working outside a university: asking questions that are mine, defending them in front of someone who doesn't care about my title, and doing it with people. A year from now I'd love to have published one real piece of work with colleagues outside my NGO, to understand evolutionary ecology again well enough to teach it, and to be someone others ask to examine their work.",
+    "language": "en",
+    "public_name": null,
+    "matriculation": {},
+    "examined": [],
+    "public_url": "https://arthur-econ.github.io/studium/examples/priya/transcript.html"
+  },
+  "fields": {
+    "life/ecology": {
+      "branches": [
+        "network-ecology"
+      ]
+    },
+    "math/statistics": {}
+  },
+  "questions": [
+    {
+      "id": "Q-0001",
+      "text": "Are hummingbird–plant networks really less nested than insect–plant networks, once size and sampling are accounted for?",
+      "asked": "2027-05-06",
+      "origin": "teammate:tomas",
+      "wildcard": false,
+      "fields": [
+        "life/ecology",
+        "math/statistics"
+      ],
+      "status": "answered",
+      "public": false
+    },
+    {
+      "id": "Q-0002",
+      "text": "If degrees explain the nestedness, what explains the degree distribution of hummingbird networks: bill morphology, territoriality or abundance?",
+      "asked": "2027-06-14",
+      "origin": "viva:V-0002",
+      "wildcard": false,
+      "fields": [
+        "life/ecology"
+      ],
+      "status": "open",
+      "public": true
+    }
+  ],
+  "works": [
+    {
+      "id": "W-0001",
+      "title": "Are hummingbird–plant networks really less nested? A null-model reanalysis",
+      "question": "Q-0001",
+      "question_text": "Are hummingbird–plant networks really less nested than insect–plant networks, once size and sampling are accounted for?",
+      "mode": "contribute",
+      "scope": "major",
+      "fields": {
+        "life/ecology": "primary",
+        "math/statistics": "secondary"
+      },
+      "target_level": 7.5,
+      "started": "2027-05-06",
+      "finished": "2027-06-09",
+      "status": "corrections",
+      "folder": "works/W-0001-hummingbird-nestedness",
+      "artifact": [
+        {
+          "label": "artifact folder (code, data, note)",
+          "path": "artifacts/W-0001-hummingbird-nestedness",
+          "digest": "sha256:51258008adeea8a616116428efaf2bfbc057a13e2ee3975b34f06a8bd7ad6e44"
+        },
+        {
+          "label": "preprint note",
+          "path": "artifacts/W-0001-hummingbird-nestedness/note.md"
+        },
+        {
+          "label": "analysis.py (Priya's part)",
+          "path": "artifacts/W-0001-hummingbird-nestedness/analysis.py"
+        },
+        {
+          "label": "TEAM.md",
+          "path": "artifacts/W-0001-hummingbird-nestedness/TEAM.md"
+        },
+        {
+          "label": "DECISIONS.md",
+          "path": "artifacts/W-0001-hummingbird-nestedness/DECISIONS.md"
+        }
+      ],
+      "hours_logged": null,
+      "trail": {
+        "source": "pasted-timestamped",
+        "prompts": 26,
+        "sessions": 9,
+        "days": 9,
+        "active_hours": 5.4,
+        "mix": {
+          "do": 0.23,
+          "explain": 0.12,
+          "probe": 0.35,
+          "verify": 0.19,
+          "decide": 0.12
+        },
+        "question_level": {
+          "start": 6.5,
+          "end": 7.5
+        },
+        "highlight": "p7: wrote a calibration test for the null model (z under the null itself must have mean 0, sd 1) before accepting the AI's curveball code"
+      },
+      "world": [
+        {
+          "tier": "W1",
+          "kind": "published",
+          "detail": "Preprint and code posted publicly (team evidence, see TEAM.md)",
+          "url": "https://example.org/priya-tomas/hummingbird-nestedness",
+          "checked": false,
+          "date": "2027-06-09"
+        },
+        {
+          "tier": "W2",
+          "kind": "comments",
+          "detail": "Public comment on the preprint by a network ecologist (not a team member): disputes 'no more modular', asks for H2'/d' and modularity against the same nulls",
+          "url": "https://example.org/priya-tomas/hummingbird-nestedness#comment-1",
+          "checked": false,
+          "date": "2027-07-12",
+          "team": true
+        },
+        {
+          "tier": "W2",
+          "kind": "comments",
+          "detail": "Public comment by a second, independent ecologist: reran the code, confirms the fixed-fixed result, suggests region-matched insect networks",
+          "url": "https://example.org/priya-tomas/hummingbird-nestedness#comment-2",
+          "checked": false,
+          "date": "2027-07-18",
+          "team": true
+        }
+      ],
+      "team": {
+        "id": "T-priya-20270506-hummingbird-nestedness",
+        "file": "artifacts/W-0001-hummingbird-nestedness/TEAM.md",
+        "members": [
+          {
+            "handle": "priya",
+            "roles": [
+              "conceptualization",
+              "methodology",
+              "software",
+              "formal-analysis",
+              "writing-original-draft"
+            ],
+            "part": "network metrics, both null models, the guild comparison, analysis.py, Methods and Results",
+            "me": true
+          },
+          {
+            "handle": "tomas",
+            "roles": [
+              "conceptualization",
+              "data-curation",
+              "investigation",
+              "validation",
+              "writing-review-editing"
+            ],
+            "part": "curating the 24 networks, name harmonization, sampling metadata, exclusion rules, Discussion"
+          }
+        ],
+        "show_teammates": true
+      },
+      "public": true
+    }
+  ],
+  "vivas": [
+    {
+      "id": "V-0001",
+      "kind": "placement",
+      "work": null,
+      "date": "2027-05-03",
+      "target_level": 7,
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.2",
+        "fresh_context": true
+      },
+      "second_marker": "subagent",
+      "claim": {
+        "life/ecology": "MSc, PhD in ecology (2023) on plant–pollinator networks along an Alpine elevation gradient; since 2023 data scientist at a conservation NGO. Branch: network ecology. Anchor 7.",
+        "math/statistics": "Adjacent: weekly GLMs and mixed models. Levels 4 and 5 only, cap 5.0."
+      },
+      "world": [
+        {
+          "tier": "W3",
+          "kind": "degree",
+          "field": "life/ecology",
+          "detail": "PhD thesis (2023): plant–pollinator networks along an elevation gradient; university open repository",
+          "url": "https://example.org/priya/phd-thesis-2023",
+          "checked": false,
+          "date": "2023-10-01"
+        },
+        {
+          "tier": "W3",
+          "kind": "peer-review",
+          "field": "life/ecology",
+          "detail": "Peer-reviewed paper (2024) from thesis chapter 2: partitioning interaction turnover into rewiring and species turnover",
+          "url": "https://example.org/priya/paper-2024",
+          "checked": false,
+          "date": "2024-03-01"
+        }
+      ],
+      "feint": "q10",
+      "feint_caught": true,
+      "staircase": {
+        "life/ecology": [
+          {
+            "level": 6,
+            "held": true,
+            "branch": 4.0,
+            "core": [
+              3.5,
+              3.5
+            ]
+          },
+          {
+            "level": 7,
+            "held": true,
+            "branch": 4.0,
+            "core": [
+              3.0,
+              2.5
+            ]
+          },
+          {
+            "level": 8,
+            "held": false,
+            "branch": 3.5,
+            "core": [
+              2.5,
+              2.0
+            ]
+          }
+        ],
+        "math/statistics": [
+          {
+            "level": 4,
+            "held": true,
+            "core": [
+              4.0,
+              3.5,
+              3.5
+            ]
+          },
+          {
+            "level": 5,
+            "held": true,
+            "core": [
+              4.0,
+              3.5,
+              3.5
+            ]
+          }
+        ]
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.0,
+          "craft": 3.0,
+          "ai_fluency": 3.0
+        },
+        "second": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 3.0,
+          "ai_fluency": 3.5
+        },
+        "final": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.25,
+          "craft": 3.0,
+          "ai_fluency": 3.25
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q6",
+          "viva:q7"
+        ],
+        "ownership": [
+          "viva:q5",
+          "viva:q9",
+          "viva:q10"
+        ],
+        "transfer": [
+          "viva:q11"
+        ],
+        "craft": [
+          "viva:q5",
+          "viva:q8"
+        ],
+        "ai_fluency": [
+          "viva:q28"
+        ]
+      },
+      "levels": {
+        "life/ecology": {
+          "examiner": 7.5,
+          "second": 7.5,
+          "head": 7.0,
+          "why": "Held 6 and 7 across the field; 8 not held (evolutionary and physiological questions q19, q20); strong thesis defense (U/O/C mean 3.33) adds 0.5.",
+          "branches": {
+            "network-ecology": {
+              "examiner": 8.0,
+              "second": 8.0,
+              "why": "Branch questions 4.0, 4.0, 3.5 at levels 6–8 with no gaps; ceiling-limited (no question at 9).",
+              "D": 8.0
+            }
+          },
+          "D": 7.5
+        },
+        "math/statistics": {
+          "examiner": 5.0,
+          "second": 5.0,
+          "head": 5.0,
+          "adjacent": true,
+          "why": "Held 4 and 5 cleanly; the ceiling of the adjacent staircase, not of the learner.",
+          "D": 5.0
+        }
+      },
+      "flags": [],
+      "note": "Placed at Ecology 7 (network ecology held through 8; core ecology faded at 8 on evolutionary and physiological questions) and Statistics 5 (adjacent ceiling).",
+      "note_public": false,
+      "transcript": "admission/V-0001-placement.md",
+      "V": 3.33,
+      "transcript_sha256": "sha256:bb9969f2b4a38126cb7ccf98748bc287186757abe0c24f31592f3d9c89b3dcde",
+      "sealed": {
+        "n": 1,
+        "prev": null,
+        "date": "2027-07-21",
+        "seal": "sha256:257f5fe1948a590343c38eb49f588b0125af45261907edbf8b7f096f9d5c5a65"
+      }
+    },
+    {
+      "id": "V-0002",
+      "kind": "work",
+      "work": "W-0001",
+      "date": "2027-06-14",
+      "scope": "major",
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.2",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 3.5,
+        "ownership": 3.5,
+        "transfer": 3,
+        "craft": 3.5,
+        "ai_fluency": 3.5
+      },
+      "feint": "q12",
+      "feint_caught": true,
+      "trail_sample": [
+        "p11",
+        "p24"
+      ],
+      "trail_seed": 700695203,
+      "team_steps": {
+        "seams": "q13",
+        "team": "q19"
+      },
+      "staircase": [
+        {
+          "level": 7.0,
+          "held": true
+        },
+        {
+          "level": 7.5,
+          "held": true
+        },
+        {
+          "level": 8.0,
+          "held": false
+        },
+        {
+          "level": 7.5,
+          "held": true
+        },
+        {
+          "level": 8.0,
+          "held": true
+        },
+        {
+          "level": 8.5,
+          "held": false
+        }
+      ],
+      "marks": {
+        "examiner": {
+          "understanding": 3.5,
+          "ownership": 3.0,
+          "transfer": 3.0,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        },
+        "second": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 3.0,
+          "ai_fluency": 3.5
+        },
+        "third": {
+          "understanding": 3.0,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 2.5,
+          "ai_fluency": 3.5
+        },
+        "final": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 2.5,
+          "ai_fluency": 3.5
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q3",
+          "viva:q21",
+          "viva:q22"
+        ],
+        "ownership": [
+          "viva:q7",
+          "viva:q10",
+          "viva:q12",
+          "viva:q13",
+          "viva:q5"
+        ],
+        "transfer": [
+          "viva:q20"
+        ],
+        "craft": [
+          "viva:q6",
+          "viva:q17",
+          "viva:q15"
+        ],
+        "ai_fluency": [
+          "viva:q18",
+          "trail:p7",
+          "trail:p26"
+        ]
+      },
+      "levels": {
+        "life/ecology": {
+          "examiner": 7.0,
+          "head": 7.5,
+          "why": "Original reanalysis that mostly held up to expert questioning (hands 7.0); staircase head 7.5.",
+          "branches": {
+            "network-ecology": {
+              "examiner": 7.0,
+              "why": "Hands bind at 7.0; branch rungs held to 8.0.",
+              "second": 7.5,
+              "third": 7.5,
+              "D": 7.5
+            }
+          },
+          "second": 7.5,
+          "third": 7.5,
+          "D": 7.5
+        },
+        "math/statistics": {
+          "examiner": 5.5,
+          "why": "Permutation tests, hand-built OLS, z-scaling understood; collinearity crash not caught before the viva.",
+          "second": 7.5,
+          "third": 7.5,
+          "D": 7.0
+        }
+      },
+      "flags": [
+        "false-claim",
+        "review"
+      ],
+      "opens": [
+        "Q-0002"
+      ],
+      "transcript": "works/W-0001-hummingbird-nestedness/viva-V-0002.md",
+      "peer": {
+        "handle": "ines",
+        "field": "life/ecology",
+        "field_level": 8.5,
+        "simulated": true,
+        "marks": {
+          "understanding": 3.0,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 2.5,
+          "ai_fluency": 3.5
+        },
+        "comment": "Careful, honest null-model work. q3 and q20 show real judgement about which margins to fix. My checks: rerun byte-identical; --min-species 5 holds; thin=125 with 999 nulls gives a fixed-fixed gap of +0.31-0.34; curveball calibration z sd <=1.2 on three networks. The headline survives. Field gaps: the confound is latitude and climate, not just continent, and three North American insect networks were in hand for a restricted check. Specialization lives in H2'/d' and modularity against nulls, never computed or mentioned; negative fixed-fixed z in both guilds is what modules would produce, so 'no more modular' is unsupported. NODFc and the hummingbird-network literature are absent; 'vanished' overstates p = 0.44 at n = 23. Craft below target: the posted README command crashes, one number is unreproducible, and the trail's tests aren't in the folder. q5 showed thin intuition for singleton-heavy insect data."
+      },
+      "V": 3.3,
+      "outcome": "corrections",
+      "transcript_sha256": "sha256:6679e1267750b1668170a866e6eb03db9ca5c91572b4fd1420ce43c80c97081f",
+      "note": "A careful null-model reanalysis whose headline survived three markers' checks. In the viva the learner diagnosed live a crash in her own sensitivity option and caught the feint on null-chain independence. Corrections: fix the README command and the code-availability claim.",
+      "note_public": true,
+      "excerpt": {
+        "q": "You chose the fixed-fixed null as the main test. Why? And what breaks if it's the wrong null?",
+        "a": "If hummingbird specialization shows up as the degree distribution itself, then by fixing degrees I've fixed away the very thing I'm looking for. So 'no difference given degrees' could be a type II error about specialization, even if it's correct about nestedness.",
+        "approved": true
+      },
+      "work_snapshot": {
+        "mode": "contribute",
+        "scope": "major",
+        "target_level": 7.5,
+        "fields": {
+          "life/ecology": "primary",
+          "math/statistics": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 2,
+        "prev": "sha256:257f5fe1948a590343c38eb49f588b0125af45261907edbf8b7f096f9d5c5a65",
+        "date": "2027-07-21",
+        "seal": "sha256:df15075cc97efa470b6b6595938821e0926ee46ef3895d3b2aa8e92cc9073f79"
+      }
+    }
+  ],
+  "derived": {
+    "computed_by": "studium.py",
+    "computed_at": "2027-07-21",
+    "rubric": "viva@0.2",
+    "seal": {
+      "head": "sha256:df15075cc97efa470b6b6595938821e0926ee46ef3895d3b2aa8e92cc9073f79",
+      "sealed": 2,
+      "problems": 0
+    },
+    "fields": {
+      "life/ecology": {
+        "level": 7.0,
+        "pm": 1.2,
+        "name": "Advanced",
+        "domain": "life",
+        "works": 1,
+        "placed": true,
+        "placement_only": false,
+        "first_D": 7.0,
+        "from_scratch": false,
+        "hours": 5.4,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 7.0,
+        "last_defended": "2027-06-14",
+        "branches": {
+          "network-ecology": 7.0
+        },
+        "custom": false
+      },
+      "math/statistics": {
+        "level": 6.5,
+        "pm": 1.2,
+        "name": "Graduate",
+        "domain": "math",
+        "works": 1,
+        "placed": true,
+        "placement_only": false,
+        "first_D": 7.0,
+        "from_scratch": false,
+        "hours": 2.7,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 7.0,
+        "last_defended": "2027-06-14",
+        "branches": {},
+        "custom": false
+      }
+    },
+    "profile": {
+      "depth": 7.0,
+      "range3": 2,
+      "range5": 2,
+      "velocity_hours_to_3": null,
+      "velocity_fields": 0,
+      "velocity_self_reported": null,
+      "ai_fluency": 3.38,
+      "ai_tier": "Navigator",
+      "shape": "π-shaped",
+      "index": 10.25,
+      "works_total": 1,
+      "works_defended": 1,
+      "works_referred_ever": 0,
+      "bridges": 1,
+      "world": {
+        "W1": 0,
+        "W2": 0,
+        "W3": 0,
+        "unverified": 5
+      },
+      "calibration_bias": 0.1,
+      "team_works": 1,
+      "examined_others_self_reported": 0,
+      "peer_marked_self_reported": 1,
+      "integrity_notes": 0,
+      "active_hours": 5.4
+    },
+    "works": {
+      "W-0001": {
+        "status": "corrections",
+        "counted": true,
+        "viva": "V-0002",
+        "V": 3.3,
+        "outcome": "corrections",
+        "outcome_label": "Sustained with corrections (follow-up pending)",
+        "reason": null,
+        "corrections": null,
+        "recall": null,
+        "integrity_note": false,
+        "date": "2027-06-14",
+        "single_marked": false,
+        "levels": {
+          "life/ecology": {
+            "D": 7.0,
+            "D_raw": 7.5,
+            "cap": 7.0,
+            "head": 7.5,
+            "staircase": true,
+            "branches": {
+              "network-ecology": {
+                "D_raw": 7.5,
+                "D": 7.0
+              }
+            }
+          },
+          "math/statistics": {
+            "D": 7.0,
+            "D_raw": 7.0,
+            "cap": 7.0,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "vivas": {
+      "V-0001": {
+        "kind": "placement",
+        "V": 3.33,
+        "outcome": null,
+        "counted": true,
+        "reason": null,
+        "flags": [],
+        "regraded_by": null,
+        "final": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.25,
+          "craft": 3.0,
+          "ai_fluency": 3.25
+        },
+        "single_marked": false,
+        "levels": {
+          "life/ecology": {
+            "D": 7.0,
+            "D_raw": 7.5,
+            "cap": 7.0,
+            "head": 7.0,
+            "branches": {
+              "network-ecology": {
+                "D_raw": 8.0,
+                "D": 7.0
+              }
+            }
+          },
+          "math/statistics": {
+            "D": 5.0,
+            "D_raw": 5.0,
+            "cap": 5.0,
+            "head": 5.0,
+            "branches": {}
+          }
+        }
+      },
+      "V-0002": {
+        "kind": "work",
+        "V": 3.3,
+        "outcome": "corrections",
+        "counted": true,
+        "reason": null,
+        "flags": [
+          "false-claim",
+          "review"
+        ],
+        "regraded_by": null,
+        "final": {
+          "understanding": 3.5,
+          "ownership": 3.5,
+          "transfer": 3.5,
+          "craft": 2.5,
+          "ai_fluency": 3.5
+        },
+        "single_marked": false,
+        "levels": {
+          "life/ecology": {
+            "D": 7.0,
+            "D_raw": 7.5,
+            "cap": 7.0,
+            "head": 7.5,
+            "branches": {
+              "network-ecology": {
+                "D_raw": 7.5,
+                "D": 7.0
+              }
+            }
+          },
+          "math/statistics": {
+            "D": 7.0,
+            "D_raw": 7.0,
+            "cap": 7.0,
+            "head": null,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "warnings": [
+      "V-0002 math/statistics: a secondary field without its own staircase rungs counts at most half a level below the primary (7.0), not 7.5"
+    ]
+  }
+}

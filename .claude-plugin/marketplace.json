@@ -1,0 +1,12 @@
+{
+  "name": "studium",
+  "owner": { "name": "Studium contributors" },
+  "plugins": [
+    {
+      "name": "studium",
+      "source": "./",
+      "version": "0.2.1",
+      "description": "An open, AI-native university: learn any field with AI, defend your works in an AI viva, and grow a living diploma."
+    }
+  ]
+}

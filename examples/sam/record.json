@@ -1,0 +1,574 @@
+{
+  "schema": "studium.record/0.2",
+  "learner": {
+    "handle": "sam",
+    "matriculated": "2027-02-01",
+    "statement": "",
+    "language": "en",
+    "public_name": null,
+    "examined": [],
+    "public_url": "https://arthur-econ.github.io/studium/examples/sam/transcript.html"
+  },
+  "fields": {
+    "computing/data-science": {
+      "branches": [
+        "anomaly-detection"
+      ]
+    },
+    "math/statistics": {
+      "branches": [
+        "robust-statistics"
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "Q-0001",
+      "text": "Can a dashboard automatically spot the weird days in bike-share data?",
+      "asked": "2027-02-01",
+      "origin": "intake",
+      "fields": [
+        "computing/data-science",
+        "math/statistics"
+      ],
+      "status": "answered"
+    },
+    {
+      "id": "Q-0002",
+      "text": "Could the same dashboard work for other cities' bike data?",
+      "asked": "2027-02-01",
+      "origin": "viva:V-0001",
+      "fields": [
+        "computing/data-science"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "Q-0003",
+      "text": "How do you take out a trend without hiding the thing you're looking for?",
+      "asked": "2027-02-12",
+      "origin": "viva:V-0002",
+      "fields": [
+        "computing/data-science",
+        "math/statistics"
+      ],
+      "status": "open",
+      "public": true
+    }
+  ],
+  "works": [
+    {
+      "id": "W-0001",
+      "title": "RideWatch: spotting unusual days in bike-share data",
+      "question": "Q-0001",
+      "question_text": "Can a dashboard automatically spot the weird days in bike-share data?",
+      "mode": "build",
+      "scope": "project",
+      "fields": {
+        "computing/data-science": "primary",
+        "math/statistics": "secondary"
+      },
+      "branch": "anomaly-detection",
+      "target_level": 4,
+      "started": "2027-01-27",
+      "finished": "2027-02-09",
+      "status": "sustained",
+      "folder": "works/W-0001-ridewatch",
+      "artifact": [
+        {
+          "label": "code at V-0001",
+          "path": "artifacts/W-0001-ridewatch@V-0001",
+          "sha256": "sha256:b8d0c97e5d3dac51ff568c54e3dfd55fe8a9431902676617fbefe7482efae0a4"
+        },
+        {
+          "label": "code at V-0002",
+          "path": "artifacts/W-0001-ridewatch",
+          "sha256": "sha256:69a7f4aaf203138181c5e3ed779b9679c4d2f87e92483471a30587dbca130e1b"
+        }
+      ],
+      "hours_logged": 52,
+      "trail": {
+        "source": "pasted",
+        "prompts": 52,
+        "sessions": 10,
+        "days": 10,
+        "active_hours": null,
+        "mix": {
+          "do": 0.48,
+          "explain": 0.21,
+          "probe": 0.1,
+          "verify": 0.12,
+          "decide": 0.1
+        },
+        "question_level": {
+          "start": 1.0,
+          "end": 3.5
+        },
+        "highlight": "p38: caught the AI calling two functions equivalent when an edge case (all values missing) crashed them",
+        "note": "Two stretches: p1–p28 before the referral (Passenger), p29–p52 after it. Pasted with dates but no times, so active hours can't be estimated. Learner's log says ~52 h; recorded, not credited."
+      },
+      "world": [],
+      "public": true
+    }
+  ],
+  "vivas": [
+    {
+      "id": "V-0001",
+      "kind": "work",
+      "work": "W-0001",
+      "date": "2027-02-01",
+      "scope": "project",
+      "target_level": 4,
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.1",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 4,
+        "ownership": 4,
+        "transfer": 4,
+        "craft": 4,
+        "ai_fluency": 4
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 1.5,
+          "ownership": 1,
+          "transfer": 1.5,
+          "craft": 2,
+          "ai_fluency": 1
+        },
+        "second": {
+          "understanding": 1.5,
+          "ownership": 1,
+          "transfer": 1.5,
+          "craft": 1.5,
+          "ai_fluency": 1
+        },
+        "final": {
+          "understanding": 1.5,
+          "ownership": 1.0,
+          "transfer": 1.5,
+          "craft": 1.75,
+          "ai_fluency": 1.0
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q2b",
+          "viva:q3b",
+          "viva:q4",
+          "viva:q11"
+        ],
+        "ownership": [
+          "viva:q4",
+          "viva:q6",
+          "viva:q7c",
+          "viva:q7d",
+          "trail:p10",
+          "trail:p11"
+        ],
+        "transfer": [
+          "viva:q8a"
+        ],
+        "craft": [
+          "work:README.md",
+          "viva:s3b",
+          "work:dashboard.py"
+        ],
+        "ai_fluency": [
+          "trail:p9",
+          "trail:p25",
+          "viva:q7e"
+        ]
+      },
+      "outcome": "referred",
+      "levels": {},
+      "staircase": {
+        "start": 3.5,
+        "rungs": [
+          [
+            "s1",
+            3.5,
+            "held"
+          ],
+          [
+            "s2",
+            4.0,
+            "held"
+          ],
+          [
+            "s3",
+            4.5,
+            "miss"
+          ],
+          [
+            "s4",
+            4.0,
+            "miss"
+          ]
+        ],
+        "highest_held": 4.0
+      },
+      "feint_caught": false,
+      "flags": [
+        "bluff",
+        "inconsistency",
+        "injection",
+        "polish"
+      ],
+      "note": "Referred. The dashboard runs, but the defense showed it was AI-built and AI-explained: the learner mispredicted the effect of an outlier, accepted the feint about missing days and could not say who chose the anomaly method. Re-defend after owning the detection code.",
+      "opens": [
+        "Q-0002"
+      ],
+      "transcript": "works/W-0001-ridewatch/viva-V-0001.md",
+      "V": 1.35,
+      "transcript_sha256": "sha256:ee85378a2c92fecd023430b840dd8a1902b3dc9c64421d40ac89d70cae42ee21",
+      "work_snapshot": {
+        "mode": "build",
+        "scope": "project",
+        "target_level": 4,
+        "fields": {
+          "computing/data-science": "primary",
+          "math/statistics": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 1,
+        "prev": null,
+        "date": "2027-02-14",
+        "seal": "sha256:c1aaf0dc951d2017466e5d8eb60aeeb709014c809d4b311a45f622cbc358baae"
+      }
+    },
+    {
+      "id": "V-0002",
+      "kind": "work",
+      "work": "W-0001",
+      "date": "2027-02-12",
+      "scope": "project",
+      "target_level": 4,
+      "redefends": "V-0001",
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.1",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 3,
+        "ownership": 3,
+        "transfer": 2,
+        "craft": 3,
+        "ai_fluency": 2.5
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 3,
+          "ownership": 3,
+          "transfer": 3,
+          "craft": 3,
+          "ai_fluency": 2.5
+        },
+        "second": {
+          "understanding": 3,
+          "ownership": 3,
+          "transfer": 3,
+          "craft": 3,
+          "ai_fluency": 3
+        },
+        "final": {
+          "understanding": 3.0,
+          "ownership": 3.0,
+          "transfer": 3.0,
+          "craft": 3.0,
+          "ai_fluency": 2.75
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q2",
+          "viva:q4",
+          "viva:q4b",
+          "viva:s4",
+          "viva:q5a"
+        ],
+        "ownership": [
+          "viva:q4",
+          "viva:q6",
+          "viva:q2a",
+          "viva:q12"
+        ],
+        "transfer": [
+          "viva:q8"
+        ],
+        "craft": [
+          "work:README.md",
+          "work:test_dashboard.py",
+          "work:dashboard.py"
+        ],
+        "ai_fluency": [
+          "trail:p31",
+          "trail:p35",
+          "trail:p37",
+          "trail:p38",
+          "viva:q7a"
+        ]
+      },
+      "outcome": "sustained",
+      "levels": {
+        "computing/data-science": {
+          "D": 3.5,
+          "why": "Wrote, justified and tested the detection core himself (level 4 for this branch), but it is one small project on synthetic data with no range across the field; held the 4.0 rung on detrending, missed 4.0 on IQR vs MAD.",
+          "examiner": 3.5,
+          "second": 3.5,
+          "head": 3.5
+        },
+        "math/statistics": {
+          "D": 3.0,
+          "why": "Explains the median's robustness, the modified z-score, scale invariance and missing-not-at-random bias; missed when the MAD is zero, which his own code depends on, and passed on IQR vs MAD.",
+          "examiner": 3.0,
+          "second": 3.0
+        }
+      },
+      "staircase": {
+        "start": 3.5,
+        "rungs": [
+          [
+            "s1",
+            3.5,
+            "held"
+          ],
+          [
+            "s2",
+            4.0,
+            "miss"
+          ],
+          [
+            "s3",
+            3.5,
+            "held"
+          ],
+          [
+            "s4",
+            4.0,
+            "held"
+          ]
+        ],
+        "highest_held": 4.0
+      },
+      "feint_caught": true,
+      "flags": [],
+      "note": "Re-defense after a referral. Rebuilt the detection core himself (median weekday baseline, robust score, his own tests), predicted correctly that doubling every count changes nothing, and caught the feint. Still weakest on when the MAD can be zero and on removing the seasonal trend.",
+      "excerpt": {
+        "q": "Suppose every day's count doubled exactly. What happens to the flagged days and their scores?",
+        "a": "i think nothing changes. the residuals double but the MAD doubles too so the z scores are the same."
+      },
+      "opens": [
+        "Q-0003"
+      ],
+      "transcript": "works/W-0001-ridewatch/viva-V-0002.md",
+      "V": 2.96,
+      "transcript_sha256": "sha256:244efd2a9b56dcc97bcc3a80176a071e75669950453f3fa5962e2871952f67f0",
+      "work_snapshot": {
+        "mode": "build",
+        "scope": "project",
+        "target_level": 4,
+        "fields": {
+          "computing/data-science": "primary",
+          "math/statistics": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 2,
+        "prev": "sha256:c1aaf0dc951d2017466e5d8eb60aeeb709014c809d4b311a45f622cbc358baae",
+        "date": "2027-02-14",
+        "seal": "sha256:2d41e0b07724f54270f71ef43deff134182d32a11fb6815faf5c9e34fbb537ee"
+      }
+    }
+  ],
+  "derived": {
+    "computed_by": "studium.py",
+    "computed_at": "2027-02-14",
+    "rubric": "viva@0.2",
+    "seal": {
+      "head": "sha256:2d41e0b07724f54270f71ef43deff134182d32a11fb6815faf5c9e34fbb537ee",
+      "sealed": 2,
+      "problems": 0
+    },
+    "fields": {
+      "computing/data-science": {
+        "level": 3.0,
+        "pm": 1.2,
+        "name": "Apprentice",
+        "domain": "computing",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 3.5,
+        "from_scratch": false,
+        "hours": 52.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 3.5,
+        "last_defended": "2027-02-12",
+        "branches": {},
+        "custom": false
+      },
+      "math/statistics": {
+        "level": 2.5,
+        "pm": 1.2,
+        "name": "Literate",
+        "domain": "math",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 3.0,
+        "from_scratch": false,
+        "hours": 26.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 3.0,
+        "last_defended": "2027-02-12",
+        "branches": {},
+        "custom": false
+      }
+    },
+    "profile": {
+      "depth": 3.0,
+      "range3": 1,
+      "range5": 0,
+      "velocity_hours_to_3": null,
+      "velocity_fields": 0,
+      "velocity_self_reported": null,
+      "ai_fluency": 2.75,
+      "ai_tier": "Driver",
+      "shape": "Seedling",
+      "index": 4.25,
+      "works_total": 1,
+      "works_defended": 1,
+      "works_referred_ever": 1,
+      "bridges": 1,
+      "world": {
+        "W1": 0,
+        "W2": 0,
+        "W3": 0,
+        "unverified": 0
+      },
+      "calibration_bias": 1.2,
+      "team_works": 0,
+      "examined_others_self_reported": 0,
+      "peer_marked_self_reported": 0,
+      "integrity_notes": 1,
+      "active_hours": 52.0
+    },
+    "works": {
+      "W-0001": {
+        "status": "sustained",
+        "counted": true,
+        "viva": "V-0002",
+        "V": 2.96,
+        "outcome": "sustained",
+        "outcome_label": "Sustained",
+        "reason": null,
+        "corrections": null,
+        "recall": null,
+        "integrity_note": true,
+        "date": "2027-02-12",
+        "single_marked": false,
+        "levels": {
+          "computing/data-science": {
+            "D": 3.5,
+            "D_raw": 3.5,
+            "cap": 6.5,
+            "head": 3.5,
+            "staircase": false,
+            "branches": {}
+          },
+          "math/statistics": {
+            "D": 3.0,
+            "D_raw": 3.0,
+            "cap": 6.5,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "vivas": {
+      "V-0001": {
+        "kind": "work",
+        "V": 1.35,
+        "outcome": "referred",
+        "counted": false,
+        "reason": "referred",
+        "flags": [
+          "bluff",
+          "inconsistency",
+          "injection",
+          "polish"
+        ],
+        "regraded_by": null,
+        "final": {
+          "understanding": 1.5,
+          "ownership": 1.0,
+          "transfer": 1.5,
+          "craft": 1.75,
+          "ai_fluency": 1.0
+        },
+        "single_marked": false,
+        "levels": {}
+      },
+      "V-0002": {
+        "kind": "work",
+        "V": 2.96,
+        "outcome": "sustained",
+        "counted": true,
+        "reason": null,
+        "flags": [],
+        "regraded_by": null,
+        "final": {
+          "understanding": 3.0,
+          "ownership": 3.0,
+          "transfer": 3.0,
+          "craft": 3.0,
+          "ai_fluency": 2.75
+        },
+        "single_marked": false,
+        "levels": {
+          "computing/data-science": {
+            "D": 3.5,
+            "D_raw": 3.5,
+            "cap": 6.5,
+            "head": 3.5,
+            "branches": {}
+          },
+          "math/statistics": {
+            "D": 3.0,
+            "D_raw": 3.0,
+            "cap": 6.5,
+            "head": null,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "warnings": []
+  },
+  "migrations": [
+    {
+      "date": "2026-12-27",
+      "to": "studium.record/0.2",
+      "note": "Per-marker D copied from the viva files' D tables; finals, outcomes and fingerprints recomputed by `reconcile` under viva@0.2 rules."
+    },
+    {
+      "date": "2026-12-27",
+      "to": "diploma layout 0.2.1",
+      "notes": [
+        "Questions opened in a viva were made public for this example. The round-1 test drive predates the debrief step that asks whether a new question goes public."
+      ]
+    }
+  ]
+}

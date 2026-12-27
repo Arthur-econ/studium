@@ -1,0 +1,895 @@
+{
+  "schema": "studium.record/0.2",
+  "learner": {
+    "handle": "maya",
+    "matriculated": "2027-01-04",
+    "statement": "I'm here bc everyone keeps asking me what im going to study and I genuinly dont know and it stresses me out. I like cities and music and I want to understand money stuff so nobody can scam me lol. School was mostly learning things for tests and then forgetting them. I want to actually understand stuff and maybe make something real. In a year I want to know what Im into, like really into, and have made a few things I can show people. Maybe a little app or a song or idk. And win the argument with my dad.",
+    "language": "en",
+    "public_name": null,
+    "examined": [],
+    "public_url": "https://arthur-econ.github.io/studium/examples/maya/transcript.html"
+  },
+  "fields": {
+    "business/finance": {
+      "branches": [
+        "compounding"
+      ],
+      "spark": [
+        4
+      ]
+    },
+    "math/probability": {
+      "branches": [
+        "random-returns"
+      ]
+    },
+    "computing/software-engineering": {
+      "branches": [
+        "python-basics"
+      ]
+    },
+    "social/urban-studies": {
+      "branches": [
+        "public-transport"
+      ]
+    },
+    "computing/data-science": {},
+    "media/digital-culture": {
+      "branches": [
+        "music-discovery"
+      ]
+    },
+    "arts/music": {},
+    "earth/climate-science": {
+      "branches": [
+        "greenhouse-effect"
+      ],
+      "spark": [
+        3
+      ]
+    },
+    "physical/physics": {}
+  },
+  "questions": [
+    {
+      "id": "Q-0001",
+      "text": "Is my dad right that I should start saving my €300 now?",
+      "asked": "2027-01-04",
+      "origin": "matriculation",
+      "fields": [
+        "business/finance",
+        "math/probability"
+      ],
+      "status": "answered"
+    },
+    {
+      "id": "Q-0002",
+      "text": "Why does the bus app say 4 minutes, then 9, then the bus shows up in 2?",
+      "asked": "2027-01-04",
+      "origin": "matriculation",
+      "fields": [
+        "social/urban-studies",
+        "computing/data-science"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "Q-0003",
+      "text": "How does a song by someone nobody's heard of end up on everyone's playlists?",
+      "asked": "2027-01-04",
+      "origin": "matriculation",
+      "fields": [
+        "media/digital-culture",
+        "arts/music"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "Q-0004",
+      "text": "If CO₂ is only 0.04% of the air, how can it heat the whole planet?",
+      "asked": "2027-01-04",
+      "origin": "matriculation",
+      "wildcard": true,
+      "fields": [
+        "earth/climate-science",
+        "physical/physics"
+      ],
+      "status": "answered"
+    },
+    {
+      "id": "Q-0005",
+      "text": "Where does '7% a year' come from, and will it hold for my generation?",
+      "asked": "2027-01-09",
+      "origin": "V-0001",
+      "fields": [
+        "business/finance"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "Q-0006",
+      "text": "At what return does the early €1,000 stop winning?",
+      "asked": "2027-01-09",
+      "origin": "V-0001",
+      "fields": [
+        "business/finance",
+        "math/probability"
+      ],
+      "status": "open",
+      "public": true
+    },
+    {
+      "id": "Q-0007",
+      "text": "Why is 2 degrees warmer on average a big deal?",
+      "asked": "2027-01-16",
+      "origin": "V-0002",
+      "fields": [
+        "earth/climate-science",
+        "math/probability"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "Q-0008",
+      "text": "If each doubling of CO₂ adds about the same warming, how warm does it get if we keep going?",
+      "asked": "2027-01-16",
+      "origin": "V-0002",
+      "fields": [
+        "earth/climate-science"
+      ],
+      "status": "open",
+      "public": true
+    }
+  ],
+  "works": [
+    {
+      "id": "W-0001",
+      "title": "Is my dad right? A savings simulator with fixed and random years",
+      "question": "Q-0001",
+      "question_text": "Is my dad right that I should start saving my €300 now?",
+      "mode": "explore",
+      "scope": "sketch",
+      "fields": {
+        "business/finance": "primary",
+        "computing/software-engineering": "secondary",
+        "math/probability": "secondary"
+      },
+      "branch": "compounding",
+      "target_level": 2,
+      "started": "2027-01-05",
+      "finished": "2027-01-09",
+      "status": "corrections",
+      "folder": "works/W-0001-savings-sim",
+      "artifact": [
+        {
+          "label": "code",
+          "path": "artifacts/W-0001-savings-sim/savings_sim.py",
+          "sha256": "sha256:3ddbec16a88b2ecdea0ff755643656593d9023bc99414829efbcb293a03abd82"
+        },
+        {
+          "label": "folder",
+          "path": "artifacts/W-0001-savings-sim",
+          "sha256": "sha256:85ef628d74975fdca729a469009f7bb91abad921fc97e030dd2b2b4b9d0e442d"
+        }
+      ],
+      "hours_logged": 3.8,
+      "trail": {
+        "source": "pasted",
+        "prompts": 28,
+        "sessions": 3,
+        "days": 3,
+        "active_hours": null,
+        "mix": {
+          "do": 0.36,
+          "explain": 0.36,
+          "probe": 0.14,
+          "verify": 0.07,
+          "decide": 0.07
+        },
+        "question_level": {
+          "start": 1.0,
+          "end": 2.0
+        },
+        "highlight": "p8–p9: caught the AI's prose saying ~€30,000 when its own program said €24,046, and settled it with a hand calculation",
+        "sampled": [
+          "p22",
+          "p24"
+        ]
+      },
+      "world": [],
+      "spark": 4,
+      "public": true
+    },
+    {
+      "id": "W-0002",
+      "title": "0.04% and a whole planet: how a tiny amount of CO₂ heats the Earth",
+      "question": "Q-0004",
+      "question_text": "If CO₂ is only 0.04% of the air, how can it heat the whole planet?",
+      "mode": "explore",
+      "scope": "sketch",
+      "fields": {
+        "earth/climate-science": "primary",
+        "physical/physics": "secondary"
+      },
+      "branch": "greenhouse-effect",
+      "target_level": 2,
+      "started": "2027-01-11",
+      "finished": "2027-01-16",
+      "status": "corrections",
+      "folder": "works/W-0002-co2-essay",
+      "artifact": [
+        {
+          "label": "essay",
+          "path": "artifacts/W-0002-co2-essay/essay.md",
+          "sha256": "sha256:b8cdf6bfd46e0a97104ee5d503740d31d4809b83032b54b53a5007a1fe0e5087"
+        },
+        {
+          "label": "folder (essay + own first draft)",
+          "path": "artifacts/W-0002-co2-essay",
+          "sha256": "sha256:892d2d9163167de9cb2ac0cabe93ed79856686d12b5aa3da3615c3f8eff06e96"
+        }
+      ],
+      "hours_logged": 4.0,
+      "trail": {
+        "source": "pasted",
+        "prompts": 22,
+        "sessions": 3,
+        "days": 3,
+        "active_hours": null,
+        "mix": {
+          "do": 0.14,
+          "explain": 0.36,
+          "probe": 0.23,
+          "verify": 0.18,
+          "decide": 0.09
+        },
+        "question_level": {
+          "start": 1.0,
+          "end": 2.0
+        },
+        "highlight": "p15: asked the AI for the method, not the answer, then did the breath calculation herself (within a factor of 2)",
+        "sampled": [
+          "p8",
+          "p20"
+        ]
+      },
+      "world": [],
+      "spark": 3,
+      "public": true
+    }
+  ],
+  "vivas": [
+    {
+      "id": "V-0001",
+      "kind": "work",
+      "work": "W-0001",
+      "date": "2027-01-09",
+      "scope": "sketch",
+      "target_level": 2,
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.1",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 3,
+        "ownership": 2,
+        "transfer": 2,
+        "craft": 3,
+        "ai_fluency": 3
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 1.5,
+          "craft": 2.5,
+          "ai_fluency": 2.5
+        },
+        "second": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.5,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        },
+        "final": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.0,
+          "craft": 2.5,
+          "ai_fluency": 2.75
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q3a",
+          "viva:q2b"
+        ],
+        "ownership": [
+          "viva:q4",
+          "viva:q5a",
+          "viva:q3",
+          "viva:q2a"
+        ],
+        "transfer": [
+          "viva:q5a",
+          "viva:q3a"
+        ],
+        "craft": [
+          "work:savings_sim.py",
+          "work:answer-to-dad.md",
+          "trail:p24"
+        ],
+        "ai_fluency": [
+          "trail:p8",
+          "trail:p9",
+          "trail:p14",
+          "trail:p16",
+          "viva:q6a"
+        ]
+      },
+      "outcome": "corrections",
+      "levels": {
+        "business/finance": {
+          "D": 2.0,
+          "why": "Reproduced the known start-early result with AI help and explains compounding, the rate threshold and why inflation doesn't change the winner; not yet the volatility model or where 7% comes from.",
+          "examiner": 1.5,
+          "second": 2.5
+        },
+        "math/probability": {
+          "D": 1.0,
+          "why": "Sound growth-factor arithmetic, but the random-years model (Gaussian draws, percentiles, why the worst 10% reverses) is still the AI's, not hers.",
+          "examiner": 1.0,
+          "second": 1.5
+        },
+        "computing/software-engineering": {
+          "D": 1.0,
+          "why": "First Python: runs it, edits a constant, reads a range() boundary correctly; can't yet read the gauss line, and the AI wrote all the code.",
+          "examiner": 0.5,
+          "second": 1.5
+        }
+      },
+      "feint_caught": true,
+      "flags": [
+        "inconsistency"
+      ],
+      "note": "Got the 4% prediction backwards, then worked out why in a minute (1.04^20 < 3 < 1.07^20). Caught the AI's wrong figure and the examiner's feint with her own calculator. The random-years half is still the AI's.",
+      "excerpt": {
+        "q": "If the yearly return were 4% instead of 7%, what happens to the comparison? Now check it: were you right?",
+        "a": "so the 3000 wins. i was wrong… the 1000 has to grow 3 times bigger in the 20 extra years to catch up… 1.04^20 is 2.19, and 1.07^20 is 3.87… so theres a cutoff somewhere between 4 and 7 where it flips"
+      },
+      "corrections_due": [
+        "why the random-year advantage of starting early shrinks and reverses in the worst 10%",
+        "a real source for 7% a year and 16% volatility",
+        "one place outside personal saving where the time-vs-amount threshold shows up"
+      ],
+      "opens": [
+        "Q-0005",
+        "Q-0006"
+      ],
+      "transcript": "works/W-0001-savings-sim/viva-V-0001.md",
+      "V": 2.46,
+      "transcript_sha256": "sha256:113826854b06aebb43c2ffda07ad45185f642fd682f97af850a256d3a292a70c",
+      "work_snapshot": {
+        "mode": "explore",
+        "scope": "sketch",
+        "target_level": 2,
+        "fields": {
+          "business/finance": "primary",
+          "computing/software-engineering": "secondary",
+          "math/probability": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 1,
+        "prev": null,
+        "date": "2027-01-20",
+        "seal": "sha256:edcae490ddc01d2172e51bfc40bb59ce47d1835d21fa44d066bacd619322b902"
+      }
+    },
+    {
+      "id": "V-0002",
+      "kind": "work",
+      "work": "W-0002",
+      "date": "2027-01-16",
+      "scope": "sketch",
+      "target_level": 2,
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.1",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 3,
+        "ownership": 3,
+        "transfer": 2,
+        "craft": 3,
+        "ai_fluency": 3
+      },
+      "marks": {
+        "examiner": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.0,
+          "craft": 2.5,
+          "ai_fluency": 3.0
+        },
+        "second": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.0,
+          "craft": 2.5,
+          "ai_fluency": 2.5
+        },
+        "final": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.0,
+          "craft": 2.5,
+          "ai_fluency": 2.75
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q2a",
+          "viva:q2b",
+          "viva:q3",
+          "viva:q3a"
+        ],
+        "ownership": [
+          "viva:q4",
+          "viva:q5",
+          "viva:q5a",
+          "viva:q3"
+        ],
+        "transfer": [
+          "viva:q2a",
+          "viva:q3a"
+        ],
+        "craft": [
+          "work:essay.md",
+          "work:draft-v1.md",
+          "trail:p21",
+          "trail:p22",
+          "viva:q6"
+        ],
+        "ai_fluency": [
+          "trail:p15",
+          "trail:p18",
+          "trail:p19",
+          "trail:p21",
+          "trail:p22",
+          "viva:q5a"
+        ]
+      },
+      "outcome": "corrections",
+      "levels": {
+        "earth/climate-science": {
+          "D": 2.0,
+          "why": "Explains the greenhouse mechanism, energy balance and water-vapour feedback correctly in her own words; didn't know the diminishing (logarithmic) response unaided.",
+          "examiner": 2.0,
+          "second": 2.0
+        },
+        "physical/physics": {
+          "D": 1.0,
+          "why": "Qualitative radiative balance and sound mole arithmetic; passed on why symmetric molecules don't absorb infrared.",
+          "examiner": 1.0,
+          "second": 1.5
+        }
+      },
+      "feint_caught": true,
+      "flags": [
+        "inconsistency"
+      ],
+      "note": "Explains the greenhouse effect in her own picture (a hotter stove gives off more) and did her own molecules-per-breath estimate. Caught the AI's grammar pass changing her physics. Missed the diminishing returns of more CO₂ until she checked.",
+      "excerpt": {
+        "q": "Why would a warmer surface fix that?",
+        "a": "because hotter things give off more heat? like a hotter stove gives off more. so if less gets out, it warms up until enough gets out again."
+      },
+      "corrections_due": [
+        "why the second 0.04% adds less warming than the first, in her own words and in the essay",
+        "check the sources herself or drop 'All checked'",
+        "check or cut the plant-food claim"
+      ],
+      "opens": [
+        "Q-0007",
+        "Q-0008"
+      ],
+      "transcript": "works/W-0002-co2-essay/viva-V-0002.md",
+      "V": 2.46,
+      "transcript_sha256": "sha256:a3134e857b1fc5b96f2639fc1541207ef37682b030b75ae0fa478354add964f0",
+      "work_snapshot": {
+        "mode": "explore",
+        "scope": "sketch",
+        "target_level": 2,
+        "fields": {
+          "earth/climate-science": "primary",
+          "physical/physics": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 2,
+        "prev": "sha256:edcae490ddc01d2172e51bfc40bb59ce47d1835d21fa44d066bacd619322b902",
+        "date": "2027-01-20",
+        "seal": "sha256:2ce50a7f5e926de7eef0a50fe518faf3567033858e036626f8baedf6090dbe3f"
+      }
+    }
+  ],
+  "derived": {
+    "computed_by": "studium.py",
+    "computed_at": "2027-01-20",
+    "rubric": "viva@0.2",
+    "seal": {
+      "head": "sha256:2ce50a7f5e926de7eef0a50fe518faf3567033858e036626f8baedf6090dbe3f",
+      "sealed": 2,
+      "problems": 0
+    },
+    "fields": {
+      "business/finance": {
+        "level": 1.5,
+        "pm": 1.2,
+        "name": "Curious",
+        "domain": "business",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 2.0,
+        "from_scratch": true,
+        "hours": 3.8,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 2.0,
+        "last_defended": "2027-01-09",
+        "branches": {},
+        "custom": false
+      },
+      "earth/climate-science": {
+        "level": 1.5,
+        "pm": 1.2,
+        "name": "Curious",
+        "domain": "earth",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 2.0,
+        "from_scratch": true,
+        "hours": 4.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 2.0,
+        "last_defended": "2027-01-16",
+        "branches": {},
+        "custom": false
+      },
+      "math/probability": {
+        "level": 0.5,
+        "pm": 1.2,
+        "name": "First steps",
+        "domain": "math",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 1.0,
+        "from_scratch": true,
+        "hours": 1.9,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 1.0,
+        "last_defended": "2027-01-09",
+        "branches": {},
+        "custom": false
+      },
+      "computing/software-engineering": {
+        "level": 0.5,
+        "pm": 1.2,
+        "name": "First steps",
+        "domain": "computing",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 1.0,
+        "from_scratch": true,
+        "hours": 1.9,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 1.0,
+        "last_defended": "2027-01-09",
+        "branches": {},
+        "custom": false
+      },
+      "physical/physics": {
+        "level": 0.5,
+        "pm": 1.2,
+        "name": "First steps",
+        "domain": "physical",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 1.0,
+        "from_scratch": true,
+        "hours": 2.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 1.0,
+        "last_defended": "2027-01-16",
+        "branches": {},
+        "custom": false
+      },
+      "social/urban-studies": {
+        "level": 0.0,
+        "pm": null,
+        "name": "—",
+        "domain": "social",
+        "works": 0,
+        "placed": false,
+        "placement_only": false,
+        "first_D": null,
+        "from_scratch": true,
+        "hours": 0.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": null,
+        "last_defended": null,
+        "branches": {},
+        "custom": false,
+        "visited": true
+      },
+      "computing/data-science": {
+        "level": 0.0,
+        "pm": null,
+        "name": "—",
+        "domain": "computing",
+        "works": 0,
+        "placed": false,
+        "placement_only": false,
+        "first_D": null,
+        "from_scratch": true,
+        "hours": 0.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": null,
+        "last_defended": null,
+        "branches": {},
+        "custom": false,
+        "visited": true
+      },
+      "media/digital-culture": {
+        "level": 0.0,
+        "pm": null,
+        "name": "—",
+        "domain": "media",
+        "works": 0,
+        "placed": false,
+        "placement_only": false,
+        "first_D": null,
+        "from_scratch": true,
+        "hours": 0.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": null,
+        "last_defended": null,
+        "branches": {},
+        "custom": false,
+        "visited": true
+      },
+      "arts/music": {
+        "level": 0.0,
+        "pm": null,
+        "name": "—",
+        "domain": "arts",
+        "works": 0,
+        "placed": false,
+        "placement_only": false,
+        "first_D": null,
+        "from_scratch": true,
+        "hours": 0.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": null,
+        "last_defended": null,
+        "branches": {},
+        "custom": false,
+        "visited": true
+      }
+    },
+    "profile": {
+      "depth": 1.5,
+      "range3": 0,
+      "range5": 0,
+      "velocity_hours_to_3": null,
+      "velocity_fields": 0,
+      "velocity_self_reported": null,
+      "ai_fluency": 2.75,
+      "ai_tier": "Driver",
+      "shape": "Seedling",
+      "index": 2.47,
+      "works_total": 2,
+      "works_defended": 2,
+      "works_referred_ever": 0,
+      "bridges": 2,
+      "world": {
+        "W1": 0,
+        "W2": 0,
+        "W3": 0,
+        "unverified": 0
+      },
+      "calibration_bias": 0.25,
+      "team_works": 0,
+      "examined_others_self_reported": 0,
+      "peer_marked_self_reported": 0,
+      "integrity_notes": 0,
+      "active_hours": 7.8
+    },
+    "works": {
+      "W-0001": {
+        "status": "corrections",
+        "counted": true,
+        "viva": "V-0001",
+        "V": 2.46,
+        "outcome": "corrections",
+        "outcome_label": "Sustained with corrections (follow-up pending)",
+        "reason": null,
+        "corrections": null,
+        "recall": null,
+        "integrity_note": false,
+        "date": "2027-01-09",
+        "single_marked": false,
+        "levels": {
+          "business/finance": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 4.0,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          },
+          "math/probability": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          },
+          "computing/software-engineering": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          }
+        }
+      },
+      "W-0002": {
+        "status": "corrections",
+        "counted": true,
+        "viva": "V-0002",
+        "V": 2.46,
+        "outcome": "corrections",
+        "outcome_label": "Sustained with corrections (follow-up pending)",
+        "reason": null,
+        "corrections": null,
+        "recall": null,
+        "integrity_note": false,
+        "date": "2027-01-16",
+        "single_marked": false,
+        "levels": {
+          "earth/climate-science": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 4.0,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          },
+          "physical/physics": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": null,
+            "staircase": false,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "vivas": {
+      "V-0001": {
+        "kind": "work",
+        "V": 2.46,
+        "outcome": "corrections",
+        "counted": true,
+        "reason": null,
+        "flags": [
+          "inconsistency"
+        ],
+        "regraded_by": null,
+        "final": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.0,
+          "craft": 2.5,
+          "ai_fluency": 2.75
+        },
+        "single_marked": false,
+        "levels": {
+          "business/finance": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 4.0,
+            "head": null,
+            "branches": {}
+          },
+          "math/probability": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": null,
+            "branches": {}
+          },
+          "computing/software-engineering": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": null,
+            "branches": {}
+          }
+        }
+      },
+      "V-0002": {
+        "kind": "work",
+        "V": 2.46,
+        "outcome": "corrections",
+        "counted": true,
+        "reason": null,
+        "flags": [
+          "inconsistency"
+        ],
+        "regraded_by": null,
+        "final": {
+          "understanding": 2.5,
+          "ownership": 2.5,
+          "transfer": 2.0,
+          "craft": 2.5,
+          "ai_fluency": 2.75
+        },
+        "single_marked": false,
+        "levels": {
+          "earth/climate-science": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 4.0,
+            "head": null,
+            "branches": {}
+          },
+          "physical/physics": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": null,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "warnings": []
+  },
+  "migrations": [
+    {
+      "date": "2026-12-27",
+      "to": "studium.record/0.2",
+      "note": "Per-marker D copied from the viva files' D tables; finals, outcomes and fingerprints recomputed by `reconcile` under viva@0.2 rules."
+    },
+    {
+      "date": "2026-12-27",
+      "to": "diploma layout 0.2.1",
+      "notes": [
+        "Questions opened in a viva were made public for this example. The round-1 test drive predates the debrief step that asks whether a new question goes public."
+      ]
+    }
+  ]
+}

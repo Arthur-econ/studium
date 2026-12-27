@@ -1,0 +1,244 @@
+{
+  "schema": "studium.atlas/0.1",
+  "note": "Machine-readable copy of atlas.md. Keep both in sync.",
+  "domains": [
+    {
+      "slug": "arts",
+      "name": "Arts & Design",
+      "fields": [
+        "visual-art",
+        "design",
+        "architecture",
+        "music",
+        "film-and-animation",
+        "performing-arts",
+        "games-and-interactive"
+      ],
+      "doors": [
+        "Why does a horror film's soundtrack scare you even with your eyes closed?",
+        "What makes a logo instantly recognisable from three lines?"
+      ]
+    },
+    {
+      "slug": "humanities",
+      "name": "Humanities",
+      "fields": [
+        "history",
+        "philosophy",
+        "religion-and-myth",
+        "archaeology",
+        "ethics",
+        "history-of-ideas"
+      ],
+      "doors": [
+        "Was the fall of Rome a fall at all, or just a change of management?",
+        "If a perfect copy of you woke up tomorrow, which one would be you?"
+      ]
+    },
+    {
+      "slug": "letters",
+      "name": "Languages & Literature",
+      "fields": [
+        "literature",
+        "creative-writing",
+        "linguistics",
+        "translation",
+        "rhetoric",
+        "specific-language"
+      ],
+      "doors": [
+        "Why does a sad song or a tragic novel feel *good*?",
+        "How did \"literally\" end up meaning \"figuratively\", and who decides?"
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Social & Behavioural Sciences",
+      "fields": [
+        "psychology",
+        "sociology",
+        "political-science",
+        "anthropology",
+        "geography",
+        "urban-studies",
+        "cognitive-science"
+      ],
+      "doors": [
+        "Why do traffic jams appear when nobody crashed?",
+        "Why do smart people believe obviously false things?"
+      ]
+    },
+    {
+      "slug": "media",
+      "name": "Media & Information",
+      "fields": [
+        "journalism",
+        "communication",
+        "information-science",
+        "digital-culture",
+        "marketing-and-attention"
+      ],
+      "doors": [
+        "How does a video with no famous people get 50 million views?",
+        "Why does every news site's homepage look the same?"
+      ]
+    },
+    {
+      "slug": "business",
+      "name": "Business, Finance & Law",
+      "fields": [
+        "economics",
+        "finance",
+        "accounting",
+        "entrepreneurship",
+        "management-and-strategy",
+        "law",
+        "public-policy"
+      ],
+      "doors": [
+        "Why does €1,000 saved at 20 beat €3,000 saved at 40?",
+        "Why does the same flight cost a different amount every hour?"
+      ]
+    },
+    {
+      "slug": "life",
+      "name": "Life Sciences",
+      "fields": [
+        "biology",
+        "genetics",
+        "ecology",
+        "neuroscience",
+        "microbiology",
+        "evolution",
+        "biochemistry"
+      ],
+      "doors": [
+        "Why do we need to sleep at all?",
+        "How can two siblings with the same parents look nothing alike?"
+      ]
+    },
+    {
+      "slug": "earth",
+      "name": "Earth & Environment",
+      "fields": [
+        "climate-science",
+        "geology",
+        "oceanography",
+        "environmental-science",
+        "energy-systems",
+        "agriculture-and-food"
+      ],
+      "doors": [
+        "If CO₂ is only 0.04% of the air, how can it heat the whole planet?",
+        "Why is there a desert right next to the wettest places on Earth?"
+      ]
+    },
+    {
+      "slug": "physical",
+      "name": "Physical Sciences",
+      "fields": [
+        "physics",
+        "chemistry",
+        "astronomy",
+        "materials-science",
+        "quantum",
+        "planetary-science"
+      ],
+      "doors": [
+        "Why is the night sky dark if there are billions of stars?",
+        "Why does ice float when almost every other solid sinks in its own liquid?"
+      ]
+    },
+    {
+      "slug": "math",
+      "name": "Mathematics & Statistics",
+      "fields": [
+        "pure-mathematics",
+        "applied-mathematics",
+        "statistics",
+        "probability",
+        "logic-and-foundations",
+        "operations-research"
+      ],
+      "doors": [
+        "Why are there exactly as many even numbers as whole numbers?",
+        "How can a poll of 1,000 people predict an election of 50 million?"
+      ]
+    },
+    {
+      "slug": "computing",
+      "name": "Computing & AI",
+      "fields": [
+        "software-engineering",
+        "computer-science",
+        "artificial-intelligence",
+        "data-science",
+        "security",
+        "systems-and-networks",
+        "human-computer-interaction"
+      ],
+      "doors": [
+        "How does Spotify know what you'll like before you do?",
+        "How can a message be secret if everyone can see it being sent?"
+      ]
+    },
+    {
+      "slug": "engineering",
+      "name": "Engineering & Making",
+      "fields": [
+        "mechanical",
+        "electrical-and-electronics",
+        "civil",
+        "robotics",
+        "aerospace",
+        "manufacturing-and-fabrication",
+        "bioengineering"
+      ],
+      "doors": [
+        "How does a 400-tonne plane stay in the air?",
+        "Why do bridges have to be designed to *move*?"
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Health & Medicine",
+      "fields": [
+        "medicine",
+        "public-health",
+        "nutrition",
+        "pharmacology",
+        "sports-science",
+        "mental-health"
+      ],
+      "doors": [
+        "Why does a vaccine given in your arm protect your lungs?",
+        "Why do placebos work even when you *know* they're placebos?"
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Education & Learning",
+      "fields": [
+        "learning-science",
+        "teaching-and-pedagogy",
+        "educational-technology",
+        "curriculum-and-assessment"
+      ],
+      "doors": [
+        "Why do you forget most of what you crammed the night before an exam?",
+        "Can you learn a skill faster by teaching it?"
+      ]
+    },
+    {
+      "slug": "craft",
+      "name": "Learning & AI Craft",
+      "fields": [
+        "ai-fluency",
+        "research-methods",
+        "metalearning"
+      ],
+      "doors": [],
+      "cross_cutting": true
+    }
+  ]
+}

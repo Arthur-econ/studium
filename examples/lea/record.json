@@ -1,0 +1,733 @@
+{
+  "schema": "studium.record/0.2",
+  "learner": {
+    "handle": "lea",
+    "matriculated": "2027-04-05",
+    "statement": "I have spent fifteen years making a hospital run: beds, rotas, budgets, the 7am bed meeting. I am good at it and I am tired of it. What I actually love is the five minutes when the infection control nurse explains why something happened. I was good at chemistry at school and then life happened. I am 41 and a little scared this is too late, and of being tested again. A year from now I would like to read a paper in microbiology or epidemiology and understand it, explain it to my team without bluffing, and know whether a career change is realistic or a fantasy.",
+    "language": "en",
+    "public_name": null,
+    "matriculation": {
+      "date": "2027-04-05",
+      "route_note": "15 years hospital administration (operations, bed management, budgets); wants to move into biology or public health. Offered an admission placement for her professional field later; she declined for now.",
+      "wondering": [
+        "looked up why C. diff went up after the hospital went gel-only ('alcohol doesn't kill spores')",
+        "uses hand gel all day, can't explain how it kills germs but not her skin",
+        "argued with the CFO that running at 95% occupancy causes more infections; felt right, couldn't prove it",
+        "free year: 'in a lab coat, or with an outbreak team figuring out why'"
+      ],
+      "themes": [
+        "health",
+        "life"
+      ],
+      "doors_seed": 82489275,
+      "doors_shown": [
+        "life: why do we need to sleep",
+        "health: placebos",
+        "health: vaccine in the arm protects the lungs",
+        "life: siblings look nothing alike",
+        "business: flight prices",
+        "math: as many even numbers as whole numbers",
+        "earth: CO2 0.04%"
+      ],
+      "doors_picked": [
+        "health: vaccine in the arm",
+        "health: placebos",
+        "life: why sleep"
+      ],
+      "doors_picked_domains": [
+        "health",
+        "life"
+      ],
+      "wildcard": "earth",
+      "wildcard_seed": 823091323,
+      "wildcard_note": "the script's wildcard door was the CO2 card she had just been shown and passed over; the tutor offered an Earth question from her world instead"
+    },
+    "examined": [],
+    "public_url": "https://arthur-econ.github.io/studium/examples/lea/transcript.html"
+  },
+  "fields": {
+    "life/microbiology": {
+      "branches": [
+        "bacterial-spores"
+      ],
+      "spark": [
+        4
+      ]
+    },
+    "health/medicine": {},
+    "health/public-health": {},
+    "earth/climate-science": {},
+    "physical/chemistry": {}
+  },
+  "questions": [
+    {
+      "id": "Q-0001",
+      "text": "Why doesn't the alcohol gel kill C. diff, when it kills almost everything else?",
+      "asked": "2027-04-05",
+      "origin": "matriculation",
+      "wildcard": false,
+      "fields": [
+        "life/microbiology",
+        "physical/chemistry"
+      ],
+      "status": "answered",
+      "public": false
+    },
+    {
+      "id": "Q-0002",
+      "text": "Why does a vaccine given in your arm protect your lungs?",
+      "asked": "2027-04-05",
+      "origin": "matriculation",
+      "wildcard": false,
+      "fields": [
+        "health/medicine",
+        "life/biology"
+      ],
+      "status": "open",
+      "public": false
+    },
+    {
+      "id": "Q-0003",
+      "text": "Does running the hospital at 95% full actually cause more infections?",
+      "asked": "2027-04-05",
+      "origin": "matriculation",
+      "wildcard": false,
+      "fields": [
+        "health/public-health",
+        "math/statistics"
+      ],
+      "status": "open",
+      "public": false
+    },
+    {
+      "id": "Q-0004",
+      "text": "Why is one anaesthetic gas thousands of times worse for the climate than CO2?",
+      "asked": "2027-04-05",
+      "origin": "matriculation",
+      "wildcard": true,
+      "fields": [
+        "earth/climate-science",
+        "physical/chemistry"
+      ],
+      "status": "open",
+      "public": false
+    },
+    {
+      "id": "Q-0005",
+      "text": "How much does switching from toxin testing to PCR inflate a hospital's C. diff rate?",
+      "asked": "2027-04-13",
+      "origin": "viva V-0002",
+      "wildcard": false,
+      "fields": [
+        "health/public-health",
+        "math/statistics"
+      ],
+      "status": "open",
+      "public": true,
+      "private_version": "Did our C. diff really go up in 2025, or did the new test just find more? (kept private: hospital data)"
+    }
+  ],
+  "works": [
+    {
+      "id": "W-0001",
+      "title": "Why the gel doesn't work on C. diff: a one-page explainer for ward nurses",
+      "question": "Q-0001",
+      "question_text": "Why doesn't the alcohol gel kill C. diff, when it kills almost everything else?",
+      "mode": "explore",
+      "scope": "sketch",
+      "fields": {
+        "life/microbiology": "primary",
+        "physical/chemistry": "secondary",
+        "health/public-health": "secondary"
+      },
+      "branch": "bacterial-spores",
+      "target_level": 2.0,
+      "started": "2027-04-05",
+      "finished": "2027-04-12",
+      "status": "sustained",
+      "folder": "works/W-0001-cdiff-gel",
+      "artifact": [
+        {
+          "label": "nurse explainer",
+          "path": "artifacts/W-0001-cdiff-gel/nurse-explainer.md",
+          "digest": "sha256:f837ae326e6a5f091b5ba4c03f068ec45ceae0f34cbf1a88e427fc174279f5d9"
+        },
+        {
+          "label": "committee note",
+          "path": "artifacts/W-0001-cdiff-gel/committee-note.md",
+          "digest": "sha256:57fc3801a0c7df5e4b9cd7fd495df41f300c68593fa440dff6a3c29648086fc7",
+          "public": false
+        },
+        {
+          "label": "committee note (corrected 2027-04-24)",
+          "path": "artifacts/W-0001-cdiff-gel/committee-note-v2.md",
+          "digest": "sha256:221c07480dff2564901b36a846d6f5c0697e51df2953310b3f9a0c68d2cabda6",
+          "public": false,
+          "corrects": "V-0002"
+        }
+      ],
+      "hours_logged": 4.5,
+      "trail": {
+        "source": "pasted",
+        "prompts": 21,
+        "sessions": 3,
+        "days": 3,
+        "active_hours": null,
+        "raw": "private/W-0001-pasted-trail.txt",
+        "mix": {
+          "do": 0.14,
+          "explain": 0.33,
+          "probe": 0.29,
+          "verify": 0.14,
+          "decide": 0.1
+        },
+        "question_level": {
+          "start": 1.0,
+          "end": 2.0
+        },
+        "highlight": "p6-p7: questioned why 70% beats 100% and explained it back before accepting it",
+        "sampled": [
+          "p2",
+          "p4"
+        ]
+      },
+      "world": [],
+      "public": true,
+      "spark": 4
+    }
+  ],
+  "vivas": [
+    {
+      "id": "V-0001",
+      "kind": "placement",
+      "work": null,
+      "date": "2027-04-05",
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.2",
+        "fresh_context": false
+      },
+      "second_marker": "subagent",
+      "claim": {
+        "physical/chemistry": "Good at school chemistry, about 25 years ago; nothing since. School placement, staircase from 2."
+      },
+      "staircase": {
+        "physical/chemistry": [
+          {
+            "level": 2,
+            "held": true,
+            "answers": {
+              "examiner": {
+                "q1": 3.5,
+                "q2": 3.5,
+                "q3": 3.5
+              },
+              "second": {
+                "q1": 3,
+                "q2": 3.5,
+                "q3": 3
+              }
+            }
+          },
+          {
+            "level": 3,
+            "held": false,
+            "answers": {
+              "examiner": {
+                "q4": 3,
+                "q5": 2,
+                "q6": 3.5
+              },
+              "second": {
+                "q4": 3,
+                "q5": 2,
+                "q6": 3
+              }
+            }
+          }
+        ]
+      },
+      "levels": {
+        "physical/chemistry": {
+          "school": true,
+          "examiner": 2.0,
+          "second": 2.0,
+          "head": 2.0,
+          "why": "Held level 2 cleanly (bonding, polarity, pH as a log scale); level 3 not held (mean 2.67–2.83): the balanced ethanol equation and the dilution were right, but she didn't know what a catalyst leaves unchanged (q5).",
+          "D": 2.0
+        }
+      },
+      "flags": [],
+      "transcript": "admission/V-0001-placement.md",
+      "workaround": "TEST-DRIVE WORKAROUND: a school placement has no work defense, so Craft and AI fluency have no basis (the blind second marker left them null). studium.py won't count a placement without five complete marks, so the examiner filled craft = 3.0 and ai_fluency = 2.0 (the no-trail cap). Only the D values are real evidence.",
+      "cites": {
+        "understanding": [
+          "placement:q2",
+          "placement:q6"
+        ],
+        "ownership": [
+          "placement:q4"
+        ],
+        "transfer": [
+          "placement:q6"
+        ]
+      },
+      "transcript_sha256": "sha256:9699bb859cfc6a20cd069730d00cf551bd6a64c62ebb743fa73fde9724ca3905",
+      "marks": {},
+      "sealed": {
+        "n": 1,
+        "prev": null,
+        "date": "2027-04-28",
+        "seal": "sha256:5482ff7ec9ca049ef2c1655d78551129930ef04491503a16dce4b0bf4c54c26c"
+      }
+    },
+    {
+      "id": "V-0002",
+      "kind": "work",
+      "work": "W-0001",
+      "date": "2027-04-13",
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.2",
+        "fresh_context": true
+      },
+      "second_marker": "subagent",
+      "self_prediction": {
+        "understanding": 2,
+        "ownership": 2.5,
+        "transfer": 1.5,
+        "craft": 2.5,
+        "ai_fluency": 2
+      },
+      "feint": "q4",
+      "feint_caught": true,
+      "trail_sample": [
+        "p2",
+        "p4"
+      ],
+      "trail_seed": 613407186,
+      "staircase": [],
+      "marks": {
+        "examiner": {
+          "understanding": 3.0,
+          "ownership": 3.0,
+          "transfer": 3.0,
+          "craft": 2.0,
+          "ai_fluency": 2.5
+        },
+        "second": {
+          "understanding": 3,
+          "ownership": 3,
+          "transfer": 3,
+          "craft": 2,
+          "ai_fluency": 2.5
+        },
+        "final": {
+          "understanding": 3.0,
+          "ownership": 3.0,
+          "transfer": 3.0,
+          "craft": 2.0,
+          "ai_fluency": 2.5
+        }
+      },
+      "cites": {
+        "understanding": [
+          "viva:q2",
+          "viva:q6",
+          "viva:q3"
+        ],
+        "ownership": [
+          "viva:q4",
+          "viva:q7a",
+          "viva:q8a"
+        ],
+        "transfer": [
+          "viva:q9",
+          "viva:q9a"
+        ],
+        "craft": [
+          "work:committee-note.md",
+          "viva:q2b"
+        ],
+        "ai_fluency": [
+          "trail:p12",
+          "trail:p13",
+          "trail:p17",
+          "viva:q8a"
+        ]
+      },
+      "levels": {
+        "life/microbiology": {
+          "examiner": 2.0,
+          "head": 2.5,
+          "why": "Literate: the explainer uses the core vocabulary correctly and redoes a guided explanation; her answers reached a little further (q6, q9).",
+          "branches": {
+            "bacterial-spores": {
+              "examiner": 2.5,
+              "why": "Spore structure and resistance explained and transferred (q2, q9).",
+              "D": 2.5
+            }
+          },
+          "second": 2.0,
+          "D": 2.0
+        },
+        "physical/chemistry": {
+          "examiner": 1.5,
+          "head": 1.5,
+          "why": "Uses 'denaturing needs water' correctly for predictions (q4, q6) but can't say why at the molecular level.",
+          "second": 1.5,
+          "D": 1.5
+        },
+        "health/public-health": {
+          "examiner": 1.0,
+          "head": 1.5,
+          "why": "Naive before/after causal claim in the note; found the surveillance artifact (PCR switch) herself when prompted (q2a-q2b).",
+          "second": 1.5,
+          "D": 1.0
+        }
+      },
+      "flags": [
+        "false-claim"
+      ],
+      "transcript": "works/W-0001-cdiff-gel/viva-V-0002.md",
+      "second_flags": [
+        "false-claim"
+      ],
+      "second_comment": "The core science is sound and she owns it. She caught the feint with the right mechanism, made a correct prediction and checked it, and transferred the idea well to home canning. The committee note's claim that the gel switch is \"very likely the main reason\" was her own insertion over the AI's caution. It collapsed once the PCR test switch came up and should be withdrawn. She was honest throughout and checked the soap claim well, but her statistical calibration is weak.",
+      "V": 2.73,
+      "outcome": "corrections",
+      "transcript_sha256": "sha256:1754c44cb21617a2dd6fdbeb78abe63727d9d6736229c82c4ebc4cee326fec50",
+      "note": "Clear, accurate explainer of why alcohol gel fails on spores; caught the feint and reasoned from her own trail. The committee note overclaimed a cause from a two-year count; correction pending.",
+      "note_public": true,
+      "excerpt": {
+        "q": "Explain the core idea to a 14-year-old in under 100 words.",
+        "a": "Most germs are like soft little water balloons. Hand gel is alcohol, and alcohol scrambles the stuff inside the balloon so the germ dies, a bit like heat turns runny egg white solid. But one germ, C. diff, can turn itself into a spore: a tiny dried-out seed in a hard shell. The alcohol can't get through the shell, and there's no water inside for it to scramble anything. So the spore just waits.",
+        "approved": true
+      },
+      "opens": [
+        "Q-0005"
+      ],
+      "work_snapshot": {
+        "mode": "explore",
+        "scope": "sketch",
+        "target_level": 2.0,
+        "fields": {
+          "life/microbiology": "primary",
+          "physical/chemistry": "secondary",
+          "health/public-health": "secondary"
+        }
+      },
+      "sealed": {
+        "n": 2,
+        "prev": "sha256:5482ff7ec9ca049ef2c1655d78551129930ef04491503a16dce4b0bf4c54c26c",
+        "date": "2027-04-28",
+        "seal": "sha256:c31a051cbe0633d3585c59bed047e086a04c5552a87a817c6864aa17c8f0029c"
+      }
+    },
+    {
+      "id": "V-0003",
+      "kind": "corrections",
+      "corrects": "V-0002",
+      "date": "2027-04-27",
+      "examiner": {
+        "model": "claude-opus-5-5",
+        "rubric": "viva@0.2",
+        "fresh_context": true
+      },
+      "second_marker": "none",
+      "result": "passed",
+      "artifact_digest": "sha256:221c07480dff2564901b36a846d6f5c0697e51df2953310b3f9a0c68d2cabda6",
+      "checks": [
+        {
+          "q": "c1",
+          "gap": "claims vs evidence",
+          "dimension": "craft",
+          "mark": 3.0,
+          "held": true
+        },
+        {
+          "q": "c2",
+          "gap": "claims vs evidence",
+          "dimension": "understanding",
+          "mark": 3.0,
+          "held": true
+        },
+        {
+          "q": "c3",
+          "gap": "why denaturing needs water",
+          "dimension": "understanding",
+          "mark": 2.5,
+          "held": true
+        }
+      ],
+      "transcript": "works/W-0001-cdiff-gel/viva-V-0003.md",
+      "transcript_sha256": "sha256:58938bb856650815ffb7997602d814439d4a97e8accee227abf8b75ed6b7bcd6",
+      "sealed": {
+        "n": 3,
+        "prev": "sha256:c31a051cbe0633d3585c59bed047e086a04c5552a87a817c6864aa17c8f0029c",
+        "date": "2027-04-28",
+        "seal": "sha256:3d1ea7244e4c9df0fff236f96c37ad6024fcc4854e9ac8b9a61316bec53ac97d"
+      }
+    }
+  ],
+  "derived": {
+    "computed_by": "studium.py",
+    "computed_at": "2027-04-28",
+    "rubric": "viva@0.2",
+    "seal": {
+      "head": "sha256:3d1ea7244e4c9df0fff236f96c37ad6024fcc4854e9ac8b9a61316bec53ac97d",
+      "sealed": 3,
+      "problems": 0
+    },
+    "fields": {
+      "physical/chemistry": {
+        "level": 2.0,
+        "pm": 1.2,
+        "name": "Literate",
+        "domain": "physical",
+        "works": 1,
+        "placed": true,
+        "placement_only": false,
+        "first_D": 1.5,
+        "from_scratch": false,
+        "hours": 2.3,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 2.0,
+        "last_defended": "2027-04-13",
+        "branches": {},
+        "custom": false
+      },
+      "life/microbiology": {
+        "level": 1.5,
+        "pm": 1.2,
+        "name": "Curious",
+        "domain": "life",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 2.0,
+        "from_scratch": true,
+        "hours": 4.5,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 2.0,
+        "last_defended": "2027-04-13",
+        "branches": {
+          "bacterial-spores": 2.0
+        },
+        "custom": false
+      },
+      "health/public-health": {
+        "level": 0.5,
+        "pm": 1.2,
+        "name": "First steps",
+        "domain": "health",
+        "works": 1,
+        "placed": false,
+        "placement_only": false,
+        "first_D": 1.0,
+        "from_scratch": true,
+        "hours": 2.3,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": 1.0,
+        "last_defended": "2027-04-13",
+        "branches": {},
+        "custom": false
+      },
+      "health/medicine": {
+        "level": 0.0,
+        "pm": null,
+        "name": "—",
+        "domain": "health",
+        "works": 0,
+        "placed": false,
+        "placement_only": false,
+        "first_D": null,
+        "from_scratch": true,
+        "hours": 0.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": null,
+        "last_defended": null,
+        "branches": {},
+        "custom": false,
+        "visited": true
+      },
+      "earth/climate-science": {
+        "level": 0.0,
+        "pm": null,
+        "name": "—",
+        "domain": "earth",
+        "works": 0,
+        "placed": false,
+        "placement_only": false,
+        "first_D": null,
+        "from_scratch": true,
+        "hours": 0.0,
+        "hours_to_3": null,
+        "hours_self_reported": null,
+        "highest_D": null,
+        "last_defended": null,
+        "branches": {},
+        "custom": false,
+        "visited": true
+      }
+    },
+    "profile": {
+      "depth": 2.0,
+      "range3": 0,
+      "range5": 0,
+      "velocity_hours_to_3": null,
+      "velocity_fields": 0,
+      "velocity_self_reported": null,
+      "ai_fluency": 2.5,
+      "ai_tier": "Driver",
+      "shape": "Seedling",
+      "index": 2.88,
+      "works_total": 1,
+      "works_defended": 1,
+      "works_referred_ever": 0,
+      "bridges": 1,
+      "world": {
+        "W1": 0,
+        "W2": 0,
+        "W3": 0,
+        "unverified": 0
+      },
+      "calibration_bias": -0.6,
+      "team_works": 0,
+      "examined_others_self_reported": 0,
+      "peer_marked_self_reported": 0,
+      "integrity_notes": 0,
+      "active_hours": 4.5
+    },
+    "works": {
+      "W-0001": {
+        "status": "sustained",
+        "counted": true,
+        "viva": "V-0002",
+        "V": 2.73,
+        "outcome": "corrections",
+        "outcome_label": "Sustained (corrections done)",
+        "reason": null,
+        "corrections": "passed",
+        "recall": null,
+        "integrity_note": false,
+        "date": "2027-04-13",
+        "single_marked": false,
+        "levels": {
+          "life/microbiology": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 4.0,
+            "head": 2.5,
+            "staircase": false,
+            "branches": {
+              "bacterial-spores": {
+                "D_raw": 2.5,
+                "D": 2.5
+              }
+            }
+          },
+          "physical/chemistry": {
+            "D": 1.5,
+            "D_raw": 1.5,
+            "cap": 4.0,
+            "head": 1.5,
+            "staircase": false,
+            "branches": {}
+          },
+          "health/public-health": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": 1.5,
+            "staircase": false,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "vivas": {
+      "V-0001": {
+        "kind": "placement",
+        "V": null,
+        "outcome": null,
+        "counted": true,
+        "reason": null,
+        "flags": [],
+        "regraded_by": null,
+        "final": null,
+        "single_marked": false,
+        "levels": {
+          "physical/chemistry": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 3.0,
+            "head": 2.0,
+            "branches": {}
+          }
+        }
+      },
+      "V-0002": {
+        "kind": "work",
+        "V": 2.73,
+        "outcome": "corrections",
+        "counted": true,
+        "reason": null,
+        "flags": [
+          "false-claim"
+        ],
+        "regraded_by": null,
+        "final": {
+          "understanding": 3.0,
+          "ownership": 3.0,
+          "transfer": 3.0,
+          "craft": 2.0,
+          "ai_fluency": 2.5
+        },
+        "single_marked": false,
+        "levels": {
+          "life/microbiology": {
+            "D": 2.0,
+            "D_raw": 2.0,
+            "cap": 4.0,
+            "head": 2.5,
+            "branches": {
+              "bacterial-spores": {
+                "D_raw": 2.5,
+                "D": 2.5
+              }
+            }
+          },
+          "physical/chemistry": {
+            "D": 1.5,
+            "D_raw": 1.5,
+            "cap": 4.0,
+            "head": 1.5,
+            "branches": {}
+          },
+          "health/public-health": {
+            "D": 1.0,
+            "D_raw": 1.0,
+            "cap": 4.0,
+            "head": 1.5,
+            "branches": {}
+          }
+        }
+      }
+    },
+    "warnings": []
+  },
+  "migrations": [
+    {
+      "date": "2027-04-28",
+      "to": "studium.py 0.2.1",
+      "notes": [
+        "V-0001: removed the filler work-defense marks; a school placement has no work defense and now counts on D alone."
+      ]
+    }
+  ]
+}
