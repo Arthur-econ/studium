@@ -53,7 +53,7 @@ Done on 27 Dec 2026: the repository is public at https://github.com/Arthur-econ/
 
 ## 4. Words: what to say and what never to say
 
-- **The name is Studium.** "University" only as a description ("a university without courses: an open experiment"), never as part of a name. Protected in names in New York, the UK and German states. The marketplace is now called `studium`.
+- **The name is Studium.** Studium never claims to be a university. "University" appears only in the framing "rethinking university in the age of AI", never as part of a name or a description of what Studium is. Protected in names in New York, the UK and German states. The marketplace is now called `studium`.
 - **Never "degree".** Never claim a level *is* a bachelor's or master's: say "about bachelor's level (EQF 6)" and keep "not an accredited degree" visible. It's on every card and diploma.
 - **In German:** "lebendiges Portfolio" or "Nachweis", never "Diplom" (an academic degree there) or "Universität".
 - **No certificate styling:** no seals, signatures, Latin or "conferred upon". The current clean style is right.

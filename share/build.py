@@ -239,8 +239,8 @@ def slides(deep, wide):
     out = []
     card = (ROOT / "examples/priya/card.png").resolve().as_uri()
     out.append(slide(f"""<div class="k"><b>Studium</b> · an open experiment in learning</div>
-<h1 style="margin-top:50px">A university with <span class="hl">no courses.</span></h1>
-<p class="sub" style="margin-top:40px">Learn anything with AI. Make something real. Defend it in a 15-minute conversation. Get a diploma that grows with you.</p>
+<h1 style="margin-top:50px;font-size:96px;line-height:1.18">Rethinking university <span class="hl">in the age of AI.</span></h1>
+<p class="sub" style="margin-top:40px">An open experiment with no courses and no grades. Learn anything with AI, make something real, defend it in a 15-minute conversation.</p>
 <div style="margin-top:auto;margin-bottom:40px"><img class="card" src="{card}" alt=""></div>""", 1, T, cue=True))
     out.append(slide("""<div class="k">How it works</div><h2 style="margin-top:22px">Four steps, on repeat</h2>
 <div class="steps">
@@ -314,10 +314,10 @@ def main():
         shoot(page(tree_svg(lit), tree_css, 1060, 1140), OUT / "img" / f"{name}.png", 1060, 1140, scale=2)
     shoot(page(zoom_svg(), tree_css, 1060, 1140), OUT / "img" / "tree-zoom.png", 1060, 1140, scale=2)
     og_css = BASE_CSS + f"""body{{width:1200px;height:630px;overflow:hidden;display:grid;grid-template-columns:1fr 470px;gap:20px;padding:56px 50px 50px 64px}}
-.l{{display:flex;flex-direction:column}}h1{{font-size:76px;margin-top:34px}}.l p{{font-size:27px;margin-top:26px}}.l .mono{{margin-top:auto;color:{MUTE}}}
+.l{{display:flex;flex-direction:column}}h1{{font-size:64px;line-height:1.18;margin-top:30px}}.l p{{font-size:27px;margin-top:26px}}.l .mono{{margin-top:auto;color:{MUTE}}}
 svg{{width:470px;height:auto;margin-top:-20px}}"""
-    og = (f'<div class="l"><div class="k"><b>Studium</b> · an open experiment</div><h1>A university with <span class="hl">no courses.</span></h1>'
-          f'<p>Learn anything with AI. Make something real. Defend it in a 15-minute conversation. Get a diploma that grows with you.</p>'
+    og = (f'<div class="l"><div class="k"><b>Studium</b> · an open experiment</div><h1>Rethinking university <span class="hl">in the age of AI.</span></h1>'
+          f'<p>No courses, no grades. Learn anything with AI, make something real, and defend it in conversation.</p>'
           f'<div class="mono">{SITE}</div></div><div>{tree_svg(wide, label=34)}</div>')
     shoot(page(og, og_css, 1200, 630), OUT / "img" / "og.png", 1200, 630, scale=2)
     ss = slides(deep, wide)

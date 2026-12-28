@@ -1,4 +1,4 @@
-# Studium: an open, AI-native university
+# Studium: rethinking university in the age of AI
 
 *Concept v0.2.1 · December 2026 · a working draft to think with, try, fork and argue about*
 

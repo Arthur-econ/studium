@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Studium helper: the arithmetic, checks and rendering for an AI-native university record.
+"""Studium helper: the arithmetic, checks and rendering for a Studium record (AI-native learning).
 
 The AI examiners judge: marks, demonstrated levels, staircase results. This script does every
 sum. It reconciles the two markers, applies the caps, computes levels and the profile, checks
@@ -3000,7 +3000,7 @@ def render_html(rec, d, home):
         img = pub.rsplit("/", 1)[0] + "/card.png" if pub.endswith(".html") else pub.rstrip("/") + "/card.png"
         og = (f'<meta property="og:url" content="{esc(pub)}"><meta property="og:image" content="{esc(img)}">'
               f'<meta name="twitter:card" content="summary_large_image">')
-    search = ("A living diploma from Studium, an open AI-native university: field levels drawn on a scale from school to "
+    search = ("A living diploma from Studium, an open experiment in rethinking university for the age of AI: field levels drawn on a scale from school to "
               "doctorate, works defended in AI oral exams with the examiner's notes and marks, open questions inviting "
               "collaborators, and a plain guide to reading it.")
     return f"""<!DOCTYPE html>

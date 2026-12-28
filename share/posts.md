@@ -33,7 +33,7 @@ Ground rules for every post:
 
 1/ AI made writing the essay free. It didn't make *explaining* it free.
 
-So I built a "university" around that: no courses, no grades. You learn anything with AI, make real things, and defend them in a short conversation with an AI examiner. 🧵 *(drop the emoji if it's not your style)*
+So I built an experiment around that: no courses, no grades. You learn anything with AI, make real things, and defend them in a short conversation with an AI examiner. 🧵 *(drop the emoji if it's not your style)*
 **[image: Priya's card]**
 
 2/ The viva asks what a good examiner asks: walk me through it. Why this and not that? Predict what happens if I change X (then we run it). And it plants one false claim about your own work to see if you catch it. Passing beats bluffing.
@@ -126,7 +126,7 @@ Why it works: low effort, a picture people want to show, and a built-in story ("
 
 ## 7. Short video (30 to 45 seconds, screen recording)
 
-1. *(0–5 s)* Text on screen: "A university with no courses." Cut to a project folder.
+1. *(0–5 s)* Text on screen: "Rethinking university in the age of AI." Cut to a project folder.
 2. *(5–20 s)* Type `/studium defend`. Show two examiner questions arriving one at a time, including "Before we run it: predict what happens if…". Speed up the answers.
 3. *(20–30 s)* The debrief headline: outcome, best moment, main gap, level before → after.
 4. *(30–40 s)* Scroll the diploma: the levels on the degree scale, a work card, the open questions.
@@ -136,7 +136,7 @@ Why it works: low effort, a picture people want to show, and a built-in story ("
 
 ## 8. Pitch to a newsletter or blog (email)
 
-> Subject: An open "university" where AI examines what you built, not what you memorised
+> Subject: Rethinking university: an open experiment where AI examines what you built, not what you memorised
 >
 > Hi <name>, I read your piece on <their topic>. I've been building Studium, an open experiment in AI-native assessment: learners study with AI, make real things, and defend them in a short AI-run oral exam; their diploma is a living page of what they've made and can still explain. It's free (a Claude skill plus a prompt for any AI) and explicitly not a degree. Five simulated test drives and a red-team report are public. Happy to share anything useful for a write-up: <repo>
 

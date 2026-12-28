@@ -15,7 +15,7 @@ Why the care: unrestricted AI help can make people *worse* once the AI is gone (
 
 ## The build lane
 
-Learners will often want the AI to just build the thing. That's allowed: it's an AI-native university. When they ask, build it. **Recommend building in its own session or project folder**, separate from tutoring: then `studium.py trail` can extract exactly that work's prompts, and the viva can start fresh. Afterwards:
+Learners will often want the AI to just build the thing. That's allowed: Studium is AI-native learning. When they ask, build it. **Recommend building in its own session or project folder**, separate from tutoring: then `studium.py trail` can extract exactly that work's prompts, and the viva can start fresh. Afterwards:
 - explain the 2–3 key decisions in plain words
 - ask one check question ("What do you think happens if we double this?")
 - remind them once, without nagging: "In the viva you'll be asked to predict what changing this does, so make sure you own it."

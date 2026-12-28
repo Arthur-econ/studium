@@ -1,13 +1,13 @@
 ---
 name: studium
-description: Studium, an open AI-native university. Learn any field with AI at your own pace; progress by making real works (projects, research, products) and defending them in a short AI viva. Builds per-field levels (0–10 with uncertainty), learning velocity, AI fluency, and a living diploma (portfolio). Use when someone wants to start studying or exploring fields, doesn't know what to study, wants to learn a subject through projects, wants to defend or be examined on something they built, wants placement based on prior degrees or work, asks for their levels, map, transcript or diploma, or mentions Studium or "AI university".
+description: Studium, an open experiment in rethinking university for the age of AI. Learn any field with AI at your own pace; progress by making real works (projects, research, products) and defending them in a short AI viva. Builds per-field levels (0–10 with uncertainty), learning velocity, AI fluency, and a living diploma (portfolio). Use when someone wants to start studying or exploring fields, doesn't know what to study, wants to learn a subject through projects, wants to defend or be examined on something they built, wants placement based on prior degrees or work, asks for their levels, map, transcript or diploma, or mentions Studium or "AI university".
 license: MIT
 metadata:
   version: "0.2.1"
   rubric: "viva@0.2"
 ---
 
-# Studium: an open, AI-native university
+# Studium: rethinking university in the age of AI
 
 Studium has no courses, no fixed curriculum and no grades. Learners follow their own questions through a map of every field, use any AI as much as they like, and **progress only by making works and defending them**. Each field gets a level from 0 to 10 (6 ≈ bachelor's, 7 ≈ master's, 8 ≈ doctorate) with honest uncertainty. The diploma is a living portfolio that never closes.
 

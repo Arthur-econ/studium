@@ -1,4 +1,4 @@
-# Studium: an open, AI-native university
+# Studium: rethinking university in the age of AI
 
 **Learn anything with AI. Make real things. Defend them in a short conversation with an AI examiner. Your diploma is a living portfolio of everything you've made and can still explain.**
 
