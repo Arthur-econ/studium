@@ -6,110 +6,118 @@
 <meta name="description" content="Finance at bachelor&#x27;s level, with deeper skill in credit risk. Statistics at first-year university level.">
 <meta property="og:title" content="Daniel · Studium living diploma"><meta property="og:description" content="Finance at bachelor&#x27;s level, with deeper skill in credit risk. Statistics at first-year university level."><meta property="og:url" content="https://arthur-econ.github.io/studium/examples/daniel/transcript.html"><meta property="og:image" content="https://arthur-econ.github.io/studium/examples/daniel/card.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfbfa,#121314);--ink:light-dark(#0e0f10,#eceef0);--mute:light-dark(#55585d,#a3a7ad);
---line:light-dark(#dcdee1,#2c2e33);--card:light-dark(#ffffff,#1a1b1f);--deep:#0e0f10;--on-deep:#eceef0;--deep-mute:#a3a7ad;
---deep-line:#2c2e33;--acc:#ff4f00;--acc-ink:light-dark(#b83600,#ff7a3d);--tint:light-dark(#fff1ea,#2a1a12);--ok:light-dark(#1d6b45,#6fd3a0)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#0d1220);--ink:light-dark(#0c1526,#e8edf7);--mute:light-dark(#4f5b6e,#9eabc2);
+--line:light-dark(#d5dae2,#26314a);--card:light-dark(#ffffff,#141b2d);--deep:#0b1630;--on-deep:#eef2fa;--deep-mute:#9aa8c3;
+--deep-line:#22325a;--acc:#3d63ff;--acc-ink:light-dark(#2342d6,#8ea8ff);--acc-lite:#8fa9ff;--hi:#ffd84d;
+--hi-tint:light-dark(#fff7d1,#221f12);--tint:light-dark(#ebf0ff,#172038);--ok:light-dark(#13795b,#5fd3a8);
+--display:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:var(--acc-ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+a{color:var(--acc-ink);text-underline-offset:2px}
 .band{padding:clamp(28px,5vw,64px) max(5vw,16px)}
 .wrap{max-width:1080px;margin:0 auto}
 .hero{background:var(--deep);color:var(--on-deep)}
-.hero a{color:#ff7a3d}
-.kicker{font-size:14px;color:var(--deep-mute);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:4px 16px}
-h1{font:600 clamp(40px,7vw,68px)/1.02 Geist,system-ui,sans-serif;letter-spacing:-0.03em;margin:0 0 14px}
-.sum{font-size:clamp(19px,2.3vw,24px);line-height:1.35;max-width:46ch;margin:0 0 26px}
+.hero a{color:var(--acc-lite)}
+.kicker{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--deep-mute);margin:0 0 20px;display:flex;flex-wrap:wrap;gap:4px 18px}
+.kicker span:first-child{color:var(--on-deep)}
+h1{font:700 clamp(42px,7.4vw,74px)/1 var(--display);letter-spacing:-0.035em;margin:0 0 14px}
+.sum{font-size:clamp(19px,2.3vw,24px);line-height:1.38;max-width:46ch;margin:0 0 28px}
 .sum b{color:#fff;font-weight:600}
-.figs{display:flex;flex-wrap:wrap;gap:1px;background:var(--deep-line);border:1px solid var(--deep-line);border-radius:12px;overflow:hidden;margin:0 0 30px}
-.fig{flex:1 1 150px;background:var(--deep);padding:14px 16px;text-decoration:none;color:inherit}a.fig:hover b,a.fig:focus-visible b{color:#ff7a3d}.fig b{display:block;font:600 24px/1.15 Geist,system-ui,sans-serif;color:#fff}
+.figs{display:flex;flex-wrap:wrap;gap:1px;background:var(--deep-line);border:1px solid var(--deep-line);border-radius:4px;overflow:hidden;margin:0 0 30px}
+.fig{flex:1 1 150px;background:var(--deep);padding:14px 16px;text-decoration:none;color:inherit}a.fig:hover b,a.fig:focus-visible b{color:var(--hi)}
+.fig b{display:block;font:600 25px/1.15 var(--display);letter-spacing:-0.01em;color:#fff}
 .fig span{font-size:13px;line-height:1.35;color:var(--deep-mute);display:block;margin-top:3px}
 .chart{margin-top:6px}
 .row,.axis{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) 6.5rem;gap:8px 18px;align-items:center}
 .row{padding:12px 0 16px;border-top:1px solid var(--deep-line)}
 .row.sub{padding:4px 0 12px;border-top:0}
-.row .nm b{font-size:17px;font-weight:600;color:#fff}.row .nm span{display:block;font-size:13px;color:var(--deep-mute)}
+.row .nm b{font:600 17px/1.3 var(--display);color:#fff}.row .nm span{display:block;font-size:13px;color:var(--deep-mute)}
 .row.sub .nm{padding-left:14px;border-left:2px solid var(--acc)}.row.sub .nm b{font-size:15px;font-weight:500}
-.track{position:relative;height:12px;border-radius:6px;background:#26282d}
+.track{position:relative;height:12px;border-radius:2px;background:#1a2850}
 .row.sub .track{height:6px}
-.fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--acc)}
-.band-u{position:absolute;bottom:-9px;height:3px;border-radius:2px;background:#ff7a3d;opacity:.75}
-.mark{position:absolute;top:-5px;bottom:-5px;width:1px;background:#4a4d54}
-.val{text-align:right}.val b{font:600 22px/1 Geist,system-ui,sans-serif;color:#fff}.val span{display:block;font-size:12px;color:var(--deep-mute);margin-top:3px}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:var(--acc)}
+.band-u{position:absolute;top:-6px;bottom:-6px;border-radius:3px;background:rgba(143,169,255,.2);border:1px solid rgba(143,169,255,.55)}
+.mark{position:absolute;top:-5px;bottom:-5px;width:1px;background:#3a4c7d}
+.val{text-align:right}.val b{font:600 23px/1 var(--display);color:#fff}.val span{display:block;font-size:12px;color:var(--deep-mute);margin-top:3px}
 .row.sub .val b{font-size:16px}
-.axis{font-size:12px;color:var(--deep-mute);margin-bottom:2px}.axis b{font-weight:500}
+.axis{font:500 11px/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--deep-mute);margin-bottom:2px}.axis b{font-weight:500}
 .ax{position:relative;height:34px}.ax span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;line-height:1.2}
-.ax span.lo{top:16px}.ax span::after{content:"";position:absolute;left:50%;top:100%;height:4px;width:1px;background:#4a4d54}.ax span.lo::after{height:2px}
+.ax span.lo{top:16px}.ax span::after{content:"";position:absolute;left:50%;top:100%;height:4px;width:1px;background:#3a4c7d}.ax span.lo::after{height:2px}
 .ax .s{display:none}
 .legend{font-size:13px;color:var(--deep-mute);margin:0 0 14px;max-width:70ch}
 .more{font-size:14px;color:var(--deep-mute);margin:10px 0 0}
-h2{font:600 clamp(26px,3.4vw,34px)/1.1 Geist,system-ui,sans-serif;letter-spacing:-0.015em;margin:0 0 8px}
+h2{font:700 clamp(27px,3.5vw,36px)/1.1 var(--display);letter-spacing:-0.025em;margin:0 0 8px}
 .intro{color:var(--mute);margin:0 0 22px;max-width:62ch}
-blockquote{margin:0;font-size:clamp(18px,2vw,21px);line-height:1.5;max-width:62ch}
+blockquote{margin:0;font-size:clamp(18px,2vw,21px);line-height:1.5;max-width:62ch;padding-left:18px;border-left:3px solid var(--acc)}
 blockquote footer{font-size:14px;color:var(--mute);margin-top:10px}
-.work{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.6vw,28px);margin:0 0 18px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
-.chip{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.work{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,2.6vw,28px);margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chip{font:500 11.5px/1.3 var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:3px;border:1px solid var(--line);color:var(--mute)}
 .chip.k{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.work h3{font:600 clamp(21px,2.4vw,26px)/1.2 Geist,system-ui,sans-serif;margin:0 0 6px;letter-spacing:-0.01em}
+.work h3{font:600 clamp(22px,2.5vw,27px)/1.2 var(--display);margin:0 0 6px;letter-spacing:-0.015em}
 .ask{color:var(--mute);margin:0 0 14px;font-size:17px}
-.verdict{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 14px;border-radius:10px;background:var(--tint);margin:0 0 18px}
+.verdict{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 14px;border-radius:4px;border-left:3px solid var(--acc);background:var(--tint);margin:0 0 18px}
 .verdict b{font-weight:600}.verdict span{color:var(--mute);font-size:14px}
 .cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px 32px}
-.lbl{font-size:13px;color:var(--mute);margin:0 0 6px}
-.note{font-size:17px;line-height:1.5;margin:0 0 16px;padding-left:14px;border-left:3px solid var(--acc)}
-.qa{margin:0 0 16px}.qa p{margin:0 0 8px;padding:10px 14px;border-radius:12px;font-size:15px;max-width:58ch}
-.qa .e{background:light-dark(#eef0f2,#24262b)}.qa .l{background:var(--tint);margin-left:22px}
-.qa b{display:block;font-size:12px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.lbl{font:500 11.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.note{font-size:17px;line-height:1.55;margin:0 0 18px;padding-left:14px;border-left:3px solid var(--acc)}
+.qa{margin:0 0 18px;border-top:1px solid var(--line)}
+.qa p{margin:0;padding:10px 0 10px;font-size:15px;max-width:60ch;display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:12px;border-bottom:1px solid var(--line)}
+.qa b{font:500 11px/1.9 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}.qa .l b{color:var(--acc-ink)}
 .shows{list-style:none;margin:0 0 16px;padding:0}.shows li{padding:8px 0;border-bottom:1px solid var(--line)}
 .shows li b{font-weight:600}.shows li span{display:block;font-size:13px;color:var(--mute)}
 .marks{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr) 2.8rem;gap:6px 10px;align-items:center;font-size:14px;margin:0 0 16px}
 .marks i{font-style:normal;color:var(--mute);font-size:13px}
-.mbar{height:8px;border-radius:4px;background:light-dark(#eceef0,#2a2c31);position:relative}.mbar div{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--ink)}
-.marks .tot{font-weight:600}
+.mbar{height:8px;border-radius:1px;background:light-dark(#e6e9ef,#232c43);position:relative}.mbar div{position:absolute;left:0;top:0;bottom:0;border-radius:1px;background:var(--ink)}
+.marks .tot{font-weight:600}.marks span:last-child,.marks span.n{font-family:var(--display)}
 .facts{font-size:14px;color:var(--mute);margin:0 0 6px}.facts b{color:var(--ink);font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.links a{font-size:14px;text-decoration:none;padding:9px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
+.links a{font-size:14px;text-decoration:none;padding:9px 14px;border-radius:4px;border:1px solid var(--line);color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
 .links a:hover,.links a:focus-visible{border-color:var(--acc);color:var(--acc-ink)}
-.qband{background:var(--tint)}
+.qband{background:var(--hi-tint)}
+.qband h2 mark,.qcard mark{background:linear-gradient(transparent 58%,light-dark(var(--hi),#6b5a12) 58%);color:inherit;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.qcard{background:var(--card);border-radius:14px;padding:22px;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
-.qcard p{font:500 clamp(19px,2.2vw,23px)/1.3 Geist,system-ui,sans-serif;margin:0;letter-spacing:-0.01em}
+.qcard{background:var(--card);border-radius:4px;padding:22px;border:1px solid var(--line);border-top:4px solid var(--hi);display:flex;flex-direction:column;gap:12px}
+.qcard p{font:500 clamp(19px,2.2vw,23px)/1.35 var(--display);margin:0;letter-spacing:-0.01em}
 .qcard span{font-size:13px;color:var(--mute)}
 .stairs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.step{font-size:13px;padding:4px 10px;border-radius:6px;border:1px solid var(--line)}
+.step{font-size:13px;padding:4px 10px;border-radius:3px;border:1px solid var(--line)}
 .step.ok{border-color:var(--ok);color:var(--ok)}.step.no{color:var(--mute);text-decoration:line-through}
 .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px 32px}
-.guide h3{font:600 17px/1.3 Geist,system-ui,sans-serif;margin:0 0 4px}.guide p{margin:0;color:var(--mute);font-size:15px}
+.guide h3{font:600 17px/1.3 var(--display);margin:0 0 4px}.guide p{margin:0;color:var(--mute);font-size:15px}
 .foot{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 .verified{color:var(--ink);font-size:16px;margin:0 0 10px}
 .verified b{color:var(--ok)}
 details{margin:8px 0}summary{cursor:pointer;color:var(--ink)}
-code{font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
-.cta{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:22px 0 0}
+code{font:13px/1.5 var(--mono);overflow-wrap:anywhere}
+.cta{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:4px;padding:20px 22px;margin:22px 0 0}
 .cta p{margin:0;max-width:60ch;color:var(--ink)}.cta .small{display:inline-block;margin-top:6px;font-size:.88em;color:var(--mute)}
-button{font:inherit;font-size:14px;padding:10px 16px;border-radius:999px;border:0;background:var(--acc);color:#fff;cursor:pointer;min-height:44px}
+button{font:500 14px/1 var(--body);padding:12px 18px;border-radius:4px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;min-height:44px}
+button:hover{background:var(--acc);color:#fff}
 button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.row,.axis{grid-template-columns:minmax(0,1fr) auto}.val span{white-space:nowrap}.row .track,.axis .ax{grid-column:1/-1;grid-row:2}.row .track{margin-top:4px}
 .axis>div:first-child,.axis>div:last-child{display:none}.row.sub .nm{padding-left:12px}}
-@media(max-width:600px){.marks{grid-template-columns:minmax(0,7rem) minmax(0,1fr) 2.6rem}.fig{flex-basis:130px;padding:12px 14px}.fig b{font-size:21px}}
+@media(max-width:600px){.marks{grid-template-columns:minmax(0,7rem) minmax(0,1fr) 2.6rem}.fig{flex-basis:130px;padding:12px 14px}.fig b{font-size:21px}
+.qa p{grid-template-columns:minmax(0,1fr);gap:2px}}
 @media(max-width:420px){.ax .f{display:none}.ax .s{display:inline}}
 @media print{.hero{background:#fff;color:#000}.hero *{color:#000!important}.track{background:#eee}.fig{background:#fff}.figs,.row{border-color:#ccc}
-button,.cta{display:none}.work{break-inside:avoid}.band{padding:18px 0}}
+button,.cta{display:none}.work{break-inside:avoid}.band{padding:18px 0}.qband{background:#fff}}
 </style></head><body>
 <header class="band hero"><div class="wrap">
 <p class="kicker"><span>Studium · living diploma</span><span>studying since 10 Jan 2027</span><span>updated 10 Feb 2027</span></p>
 <h1>Daniel</h1>
 <p class="sum"><b>Finance</b> at bachelor&#x27;s level, with deeper skill in credit risk. <b>Statistics</b> at first-year university level.</p>
 <div class="figs"><div class="fig"><b>6.0</b><span>highest level · about a bachelor&#x27;s</span></div><div class="fig"><b>1</b><span>work defended in a viva</span></div><div class="fig"><b>I-shaped</b><span>a specialist, deep in one field</span></div><div class="fig"><b>Driver</b><span>with AI: directs AI and checks some of it</span></div><a class="fig" href="#questions"><b>1</b><span>open question, inviting collaborators</span></a></div>
-<p class="legend">Each bar is a field on a scale from 0 to 10, with school, bachelor's, master's and doctorate level marked. The thin line under a bar is the uncertainty: it shrinks as more works agree.</p><div class="chart"><div class="axis" aria-hidden="true"><div></div><div class="ax"><span style="left:20%"><b class="f">school</b><b class="s">school</b></span><span style="left:60%"><b class="f">bachelor&#x27;s</b><b class="s">BA</b></span><span class=lo style="left:70%"><b class="f">master&#x27;s</b><b class="s">MA</b></span><span style="left:80%"><b class="f">doctorate</b><b class="s">PhD</b></span></div><div></div></div><div class="row"><div class="nm"><b>Finance</b><span>Graduate · about a bachelor&#x27;s</span></div><div class="track" role="img" aria-label="Finance: level 6.0 of 10, plus or minus 1.2"><div class="mark" style="left:20%"></div><div class="mark" style="left:60%"></div><div class="mark" style="left:70%"></div><div class="mark" style="left:80%"></div><div class="band-u" style="left:48.00%;width:24.00%"></div><div class="fill" style="width:60.00%"></div></div><div class="val"><b>6.0</b><span>± 1.2 · early estimate</span></div></div><div class="row sub"><div class="nm"><b>Credit risk</b><span>specialty within Finance</span></div><div class="track" role="img" aria-label="Credit risk: level 7.0"><div class="mark" style="left:20%"></div><div class="mark" style="left:60%"></div><div class="mark" style="left:70%"></div><div class="mark" style="left:80%"></div><div class="fill" style="width:70.00%"></div></div><div class="val"><b>7.0</b></div></div><div class="row"><div class="nm"><b>Statistics</b><span>Practitioner · about first university year</span></div><div class="track" role="img" aria-label="Statistics: level 4.0 of 10, plus or minus 1.2"><div class="mark" style="left:20%"></div><div class="mark" style="left:60%"></div><div class="mark" style="left:70%"></div><div class="mark" style="left:80%"></div><div class="band-u" style="left:28.00%;width:24.00%"></div><div class="fill" style="width:40.00%"></div></div><div class="val"><b>4.0</b><span>± 1.2 · early estimate</span></div></div></div><p class="more">Learning speed: not measured yet · Studium Index 8.00 (a sum over all fields, not a level)</p>
+<p class="legend">Each bar is a field on a scale from 0 to 10, with school, bachelor's, master's and doctorate level marked. The shaded window around the end of a bar is how sure the level is: it narrows as more works agree.</p><div class="chart"><div class="axis" aria-hidden="true"><div></div><div class="ax"><span style="left:20%"><b class="f">school</b><b class="s">school</b></span><span style="left:60%"><b class="f">bachelor&#x27;s</b><b class="s">BA</b></span><span class=lo style="left:70%"><b class="f">master&#x27;s</b><b class="s">MA</b></span><span style="left:80%"><b class="f">doctorate</b><b class="s">PhD</b></span></div><div></div></div><div class="row"><div class="nm"><b>Finance</b><span>Graduate · about a bachelor&#x27;s</span></div><div class="track" role="img" aria-label="Finance: level 6.0 of 10, plus or minus 1.2"><div class="mark" style="left:20%"></div><div class="mark" style="left:60%"></div><div class="mark" style="left:70%"></div><div class="mark" style="left:80%"></div><div class="band-u" style="left:48.00%;width:24.00%"></div><div class="fill" style="width:60.00%"></div></div><div class="val"><b>6.0</b><span>± 1.2 · early estimate</span></div></div><div class="row sub"><div class="nm"><b>Credit risk</b><span>specialty within Finance</span></div><div class="track" role="img" aria-label="Credit risk: level 7.0"><div class="mark" style="left:20%"></div><div class="mark" style="left:60%"></div><div class="mark" style="left:70%"></div><div class="mark" style="left:80%"></div><div class="fill" style="width:70.00%"></div></div><div class="val"><b>7.0</b></div></div><div class="row"><div class="nm"><b>Statistics</b><span>Practitioner · about first university year</span></div><div class="track" role="img" aria-label="Statistics: level 4.0 of 10, plus or minus 1.2"><div class="mark" style="left:20%"></div><div class="mark" style="left:60%"></div><div class="mark" style="left:70%"></div><div class="mark" style="left:80%"></div><div class="band-u" style="left:28.00%;width:24.00%"></div><div class="fill" style="width:40.00%"></div></div><div class="val"><b>4.0</b><span>± 1.2 · early estimate</span></div></div></div><p class="more">Learning speed: not measured yet · Studium Index 8.00 (a sum over all fields, not a level)</p>
 </div></header>
 
 <section class="band" style="padding-top:0"><div class="wrap"><h2>What Daniel made and defended</h2><p class="intro">Every work here was examined in conversation. Works that didn't hold up yet aren't listed.</p><article class="work"><div class="chips"><span class="chip k">Original contribution</span><span class="chip">major work</span><span class="chip">8 Feb 2027</span></div><h3>Do simple macro overlays improve PD calibration in downturns? A synthetic-data experiment</h3><p class="ask">“Do simple macro overlays actually improve PD calibration in a downturn, when you only have one or two downturns to learn from?”</p><div class="verdict"><b>Defended</b><span>The examiners found it understood and owned.</span></div><div class="cols"><div><p class="facts"><b>Examined by</b> an AI examiner and a blind AI second marker.</p><p class="facts"><b>Prompt trail</b> 40 prompts to the AI over 9 days; the questions grew from level 6.0 to 6.5.</p><p class="facts"><b>Outside evidence</b> Research note and code posted on the learner&#x27;s blog and LinkedIn (URL not verifiable in this session) (not yet checked, so it doesn't raise a level).</p><p class="facts"><b>Outside evidence</b> Two credit-risk practitioners (a head of model validation at another bank, and a consultant) replied with substantive critique: one argued a credit-led downturn should be detectable in arrears roll rates before GDP moves; the other that real overlays use multiple drivers and segment-level elasticities. Shown to the examiner as pasted LinkedIn replies; identities and links not verifiable. (not yet checked, so it doesn't raise a level).</p></div><div><p class="lbl">What it shows</p><ul class="shows"><li><b>Finance 5.5</b> · mid-bachelor&#x27;s<span>showed 6.0, counted at 5.5 (lowered by a rule; see the transcript)</span></li><li><b>Credit risk 6.5</b> · specialty<span>showed 7.0, counted at 6.5 (lowered by a rule; see the transcript)</span></li><li><b>Statistics 4.0</b> · about first university year<span>showed 4.5, counted at 4.0 (lowered by a rule; see the transcript)</span></li></ul><p class="lbl">Viva marks, each out of 4</p><div class="marks"><span>Understanding<br><i>explains how it works</i></span><div class="mbar" role="img" aria-label="Understanding 3.25 of 4"><div style="width:81.2%"></div></div><span>3.25</span><span>Ownership<br><i>made and owns the decisions</i></span><div class="mbar" role="img" aria-label="Ownership 2.00 of 4"><div style="width:50.0%"></div></div><span>2.0</span><span>Transfer<br><i>applies it elsewhere</i></span><div class="mbar" role="img" aria-label="Transfer 3.25 of 4"><div style="width:81.2%"></div></div><span>3.25</span><span>Craft<br><i>quality of the work</i></span><div class="mbar" role="img" aria-label="Craft 2.50 of 4"><div style="width:62.5%"></div></div><span>2.5</span><span>AI use<br><i>learns and builds with AI</i></span><div class="mbar" role="img" aria-label="AI use 3.00 of 4"><div style="width:75.0%"></div></div><span>3.0</span><span class="tot">Overall</span><div class="mbar"><div style="width:68.8%;background:var(--acc)"></div></div><span class="tot">2.8</span></div></div></div><div class="links"><a href="artifacts/W-0001-macro-overlays-pd/note.md">research note</a><a href="artifacts/W-0001-macro-overlays-pd/analysis.py">analysis code</a><a href="works/W-0001-macro-overlays-pd/viva-V-0002.md">Full viva transcript</a></div></article></div></section>
-<section class="band qband" id="questions"><div class="wrap"><h2>Open questions</h2><p class="intro">Every viva ends with “what question does this open?” These are the ones Daniel is chasing next. Want to work on one together?</p><div class="qs"><div class="qcard"><p>Can you tell early whether a downturn is credit-led or macro-led, from arrears roll rates or credit spreads?</p><span>Finance, Statistics · opened by the viva on “Do simple macro overlays improve PD calibration in downturns? A synthetic-data experiment” · since 8 Feb 2027</span></div></div></div></section>
+<section class="band qband" id="questions"><div class="wrap"><h2>Open questions</h2><p class="intro">Every viva ends with “what question does this open?” These are the ones Daniel is chasing next. Want to work on one together?</p><div class="qs"><div class="qcard"><p><mark>Can you tell early whether a downturn is credit-led or macro-led, from arrears roll rates or credit spreads?</mark></p><span>Finance, Statistics · opened by the viva on “Do simple macro overlays improve PD calibration in downturns? A synthetic-data experiment” · since 8 Feb 2027</span></div></div></div></section>
 <section class="band"><div class="wrap"><h2>Starting point</h2><p class="intro">Prior experience placed by interview: a defense of past work, then cold questions that climb level by level until they stop holding. Placements are a starting point; defended works take over from there.</p><article class="work"><div class="chips"><span class="chip k">Placement interview</span><span class="chip">10 Jan 2027</span></div><h3>Where experience was placed</h3><p class="ask">Came in with: Finance: MSc Finance (2016); 8 years credit-risk modelling at a European bank (retail PD/LGD, IFRS 9, stress-test satellites); lead retail modeller for 2 years. Anchor 7. · Statistics: Adjacent: daily regression and model validation work. Short staircase at 4 and 5, cap 5.0.</p><div class="cols"><div><p class="lbl">Finance: questions without preparation, climbing level by level</p><div class="stairs"><span class="step ok">6.0 held</span><span class="step no">7.0 not held</span><span class="step no">8.0 not held</span></div><p class="lbl">Statistics: questions without preparation, climbing level by level</p><div class="stairs"><span class="step ok">4.0 held</span><span class="step no">5.0 not held</span></div><p class="facts"><b>Examined by</b> an AI examiner and a blind AI second marker.</p><p class="facts"><b>Evidence</b> Retail mortgage PD model (IRB + IFRS 9 PIT) in production at employer since 2023; internally validated; within scope of a supervisory inspection. Confidential, described only; no attestation yet. (not yet checked).</p><p class="facts"><b>Evidence</b> woebin-lite: open-source Python package for monotonic WoE binning (public GitHub repo; link withheld by learner) (not yet checked).</p><p class="facts"><b>Evidence</b> woebin-lite: ~60 stars, issues and two PRs from outside contributors (learner&#x27;s account; link withheld) (not yet checked).</p></div><div><p class="lbl">Placed at</p><ul class="shows"><li><b>Finance 6.0</b> · about a bachelor&#x27;s</li><li><b>Credit risk 7.0</b> · specialty<span>showed 7.5, counted at 7.0: above 7.0 needs checked outside evidence</span></li><li><b>Statistics 4.0</b> · about first university year · adjacent field (up to 5)</li></ul></div></div><div class="links"><a href="admission/V-0001-placement.md">Full interview transcript</a></div></article></div></section>
 <section class="band" style="background:var(--card)"><div class="wrap"><h2>How to read this diploma</h2>
 <p class="intro">Studium has no courses and no grades. People learn with AI at their own pace, make real things, and defend them in conversation.</p>

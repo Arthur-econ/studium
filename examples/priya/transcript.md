@@ -38,7 +38,7 @@ Levels run from 0 to 10. For scale: a strong school-leaver is about 2, a bachelo
 
 **Viva marks (out of 4):** Understanding 3.5 · Ownership 3.5 · Transfer 3.5 · Craft 2.5 · AI use 3.5 · overall 3.3
 
-**Examined by** an AI examiner and a blind AI second marker, plus human peer ines, 8.5 in the field (self-reported).
+**Examined by** an AI examiner and a blind AI second marker, plus human peer Ines, 8.5 in the field (self-reported).
 
 > A careful null-model reanalysis whose headline survived three markers' checks. In the viva the learner diagnosed live a crash in her own sensitivity option and caught the feint on null-chain independence. Corrections: fix the README command and the code-availability claim.
 

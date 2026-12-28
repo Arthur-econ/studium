@@ -6,7 +6,7 @@ No courses, no fixed curriculum, no grades. Every field you touch gets a level f
 
 [![Priya's living diploma: Ecology at master's level, specialising in network ecology; Statistics at bachelor's level](examples/priya/card.png)](examples/priya/transcript.html)
 
-*An example diploma, from one of five simulated test drives. See all five in [examples/](examples/), or open the [explainer page](index.html).*
+*An example diploma, from one of five simulated test drives: [open Priya's diploma](https://arthur-econ.github.io/studium/examples/priya/transcript.html). See all five in [examples/](examples/), or open the [explainer page](https://arthur-econ.github.io/studium/).*
 
 → **Read the concept: [CONCEPT.md](CONCEPT.md)**
 
@@ -88,7 +88,7 @@ Paste [portable/STUDIUM_PROMPT.md](portable/STUDIUM_PROMPT.md) into a new chat o
 | Path | What |
 |---|---|
 | [CONCEPT.md](CONCEPT.md) | The full concept: principles, levels, viva, scoring, diploma, limits, roadmap |
-| [index.html](index.html) | The explainer page, with an interactive level scale (works as a GitHub Pages site) |
+| [index.html](index.html) | The explainer page, with an interactive level scale ([live](https://arthur-econ.github.io/studium/)) |
 | [skills/studium/SKILL.md](skills/studium/SKILL.md) | The skill itself |
 | [skills/studium/reference/](skills/studium/reference/) | Levels, viva protocol and rubric, Atlas of fields, onboarding, placement, tutor guide, record format |
 | [skills/studium/scripts/studium.py](skills/studium/scripts/studium.py) | Reconciliation and sealing, levels, checks, diploma rendering, viva and placement packets, door draws, prompt-trail extraction from Claude Code, chat exports or pasted text, record bundles for chat apps (Python 3, no dependencies) |

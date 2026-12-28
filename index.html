@@ -10,47 +10,47 @@
 <meta property="og:url" content="https://arthur-econ.github.io/studium/">
 <meta property="og:image" content="https://arthur-econ.github.io/studium/examples/priya/card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="An explainer for Studium, an open AI-native university concept where learners make works and defend them in AI vivas instead of taking courses. An interactive 0 to 10 level scale lets you add defended works and watch a field's level, uncertainty band and overall profile update. Styled like a precision instrument with a long horizontal scale and an orange pointer. Also covers the viva, prompt trails, world evidence, the living diploma, five simulated test-drive learners with their example diplomas, and how to install the Claude skill.">
+<meta name="claude:search" content="An explainer for Studium, an open AI-native university concept where learners make works and defend them in AI vivas instead of taking courses. An interactive 0 to 10 level scale lets you add defended works and watch a field's level, uncertainty band and overall profile update. Styled like a precision instrument with a long horizontal scale and a blue pointer. Also covers the viva, prompt trails, world evidence, the living diploma, five simulated test-drive learners with their example diplomas, and how to install the Claude skill.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#0e0f10,#eceef0);--mute:light-dark(#54575c,#a0a4ab);--line:light-dark(#c5c8cc,#2e3034);--panel:light-dark(#f7f7f8,#1c1d21);--deep:light-dark(#0e0f10,#0b0b0d);--on-deep:#eceef0;--acc:#ff4f00;--acc-ink:light-dark(#b83600,#ff7a3d)}
+:root{color-scheme:light dark;--bg:light-dark(#eef0f4,#0d1220);--ink:light-dark(#0c1526,#e8edf7);--mute:light-dark(#4f5b6e,#9eabc2);--line:light-dark(#c9d0dc,#26314a);--panel:light-dark(#f8f9fb,#141b2d);--deep:light-dark(#0b1630,#08101f);--on-deep:#eef2fa;--acc:#3d63ff;--acc-ink:light-dark(#2342d6,#8ea8ff);--hi:#ffd84d;--display:"Space Grotesk",system-ui,-apple-system,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
 .band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font:600 clamp(32px,4.6vw,52px)/1.05 Geist,system-ui,sans-serif;margin:0 0 14px;letter-spacing:-0.02em;max-width:20ch}
-h2{font:600 clamp(26px,3vw,36px)/1.1 Geist,system-ui,sans-serif;margin:0 0 12px;letter-spacing:-0.01em;max-width:28ch}
-h3{font:600 18px/1.3 Geist,system-ui,sans-serif;margin:0 0 6px}
+h1{font:700 clamp(34px,4.6vw,52px)/1.05 var(--display);margin:0 0 14px;letter-spacing:-0.02em;max-width:20ch}
+h2{font:700 clamp(26px,3vw,36px)/1.1 var(--display);margin:0 0 12px;letter-spacing:-0.01em;max-width:28ch}
+h3{font:600 18px/1.3 var(--display);margin:0 0 6px}
 p{margin:0 0 12px;max-width:68ch}
 .lede{font-size:18px;color:var(--mute);max-width:60ch}
 .small{font-size:14px;color:var(--mute)}
 a{color:var(--acc-ink)}
 pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
 nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--panel);border-block:1px solid var(--line)}
-nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:4px}
 nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--bg)}
 @media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
 
 /* instrument */
 .inst{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,28px);margin-top:26px}
 .read{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:end}
-.big{font:600 clamp(48px,7vw,84px)/0.95 Geist,system-ui,sans-serif;letter-spacing:-0.03em}
+.big{font:600 clamp(48px,7vw,84px)/0.95 var(--display);letter-spacing:-0.03em}
 .big small{font-size:0.38em;font-weight:500;color:var(--mute);letter-spacing:0}
 .name{font-size:17px;margin-top:6px}
 .prof{display:grid;grid-template-columns:repeat(4,minmax(0,auto));gap:4px 22px;text-align:right}
-.prof b{display:block;font:600 22px/1.1 Geist,system-ui,sans-serif}.prof span{font-size:13px;color:var(--mute)}
+.prof b{display:block;font:600 22px/1.1 var(--display)}.prof span{font-size:13px;color:var(--mute)}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 6px}
-.tabs button{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px Geist,system-ui,sans-serif;cursor:pointer}
+.tabs button{min-height:40px;padding:8px 14px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px var(--body);cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .scale{position:relative;height:118px;margin:14px 6px 0}
 .rail{position:absolute;left:0;right:0;top:46px;height:2px;background:var(--ink)}
 .tick{position:absolute;top:38px;width:1px;height:18px;background:var(--ink)}
 .tick.minor{top:42px;height:10px;background:var(--mute)}
-.tnum{position:absolute;top:60px;transform:translateX(-50%);font:500 13px Geist,system-ui,sans-serif}
+.tnum{position:absolute;top:60px;transform:translateX(-50%);font:500 12px var(--mono)}
 .anchor{position:absolute;top:80px;transform:translateX(-50%);font-size:12px;color:var(--mute);white-space:nowrap}
 .bandpm{position:absolute;top:40px;height:14px;background:color-mix(in srgb,var(--acc) 26%,transparent);border-radius:2px;transition:left .35s,width .35s}
 .ptr{position:absolute;top:0;width:0;transition:left .35s}
@@ -62,9 +62,9 @@ nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--bg)}
 .ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end;padding-top:16px;border-top:1px solid var(--line)}
 label{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
 select,input[type=range]{width:100%}
-select{min-height:44px;font:16px Geist,system-ui,sans-serif;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+select{min-height:44px;font:16px var(--body);padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 input[type=range]{accent-color:var(--acc);height:44px}
-.btn{min-height:44px;padding:10px 16px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px Geist,system-ui,sans-serif;cursor:pointer}
+.btn{min-height:44px;padding:10px 16px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px var(--body);cursor:pointer}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btns{display:flex;gap:8px;flex-wrap:wrap}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -79,13 +79,13 @@ input[type=range]{accent-color:var(--acc);height:44px}
 .loop div:last-child::before{background:var(--acc)}
 @media(max-width:720px){.loop{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .deep{background:var(--deep);color:var(--on-deep)}
-.deep .small,.deep .lede{color:#a7abb2}
-.deep .card{background:#1c1d21;border-color:#2e3034;color:var(--on-deep)}.deep .card img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #2e3034;margin:0 0 14px}.deep .card h3{color:#fff}.deep .card a{color:#ff7a3d}
+.deep .small,.deep .lede{color:#9aa8c3}
+.deep .card{background:#141f3d;border-color:#22325a;color:var(--on-deep)}.deep .card img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #22325a;margin:0 0 14px}.deep .card h3{color:#fff}.deep .card a{color:#8fa9ff}
 .steps{list-style:none;padding:0;margin:16px 0 0;counter-reset:s}
-.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid #2c2e33;font-size:15px}
-.steps li::before{counter-increment:s;content:counter(s);font-weight:600;color:#a7abb2}
+.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid #22325a;font-size:15px}
+.steps li::before{counter-increment:s;content:counter(s);font-weight:600;color:#9aa8c3}
 .steps li.feint{color:#fff}.steps li.feint::before{color:var(--acc)}
-.mark{padding:12px 0;border-bottom:1px solid #2c2e33}
+.mark{padding:12px 0;border-bottom:1px solid #22325a}
 .mark b{display:block}
 .rule{border:1px solid var(--acc);border-radius:10px;padding:14px 16px;margin-top:18px}
 .bars .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:6px 0;font-size:15px}
@@ -106,7 +106,7 @@ th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:
 th{font-weight:600}
 .code{position:relative;background:var(--deep);color:var(--on-deep);border-radius:10px;padding:14px 16px;margin:8px 0 14px}
 .code pre{margin:0;padding-right:70px}
-.copy{position:absolute;top:8px;right:8px;min-height:36px;padding:6px 12px;border-radius:6px;border:1px solid #444;background:#1d1e22;color:#eceef0;font:500 13px Geist,system-ui,sans-serif;cursor:pointer}
+.copy{position:absolute;top:8px;right:8px;min-height:36px;padding:6px 12px;border-radius:6px;border:1px solid #34477a;background:#141f3d;color:#eef2fa;font:500 13px var(--body);cursor:pointer}
 footer{border-top:1px solid var(--line)}
 @media(prefers-reduced-motion:reduce){.bandpm,.ptr{transition:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
@@ -303,15 +303,15 @@ footer{border-top:1px solid var(--line)}
 <div>
 <h2>Try it in Claude Code, Claude.ai, or any AI</h2>
 <p>Everything is plain files: a skill, a rubric, a map of fields and one Python script with no dependencies. Your record is a folder you own, and a git repo of it can be your public portfolio.</p>
-<p class="small">Replace <code>&lt;you&gt;</code> with the GitHub account the repo is published under.</p>
+<p class="small">Free and MIT-licensed, for adults (18+). The code lives at <a href="https://github.com/Arthur-econ/studium">github.com/Arthur-econ/studium</a>.</p>
 </div>
 <div>
 <h3>Claude Code</h3>
-<div class="code"><pre><code id="c1">git clone https://github.com/&lt;you&gt;/studium.git
+<div class="code"><pre><code id="c1">git clone https://github.com/Arthur-econ/studium.git
 cp -r studium/skills/studium ~/.claude/skills/studium</code></pre><button class="copy" type="button" data-c="c1">Copy</button></div>
 <p class="small">Then type <code>/studium</code> in any session.</p>
 <h3>Claude.ai or the desktop app</h3>
-<p class="small">Zip the <code>skills/studium</code> folder and upload it under Customize → Skills. Keep your <code>record.json</code> in a Project between sessions.</p>
+<p class="small">Download <a href="https://github.com/Arthur-econ/studium/raw/main/dist/studium-skill-0.2.1.zip">the skill zip</a> (or zip the <code>skills/studium</code> folder) and upload it under Customize → Skills. Keep your <code>record.json</code> in a Project between sessions.</p>
 <h3>Any other AI</h3>
 <p class="small">Paste <code>portable/STUDIUM_PROMPT.md</code> into a new chat.</p>
 </div>
@@ -379,7 +379,7 @@ $('lvls').innerHTML=LV.map(([n,a,b])=>`<div class="lv${n>=6&&n<=8?' key':''}"><b
 const MODES=[['Explore','remake what\u2019s known',0,4,4],['Build','something of your own',3,7,6.5],['Contribute','new to the world',6,10,7]];
 $('modes').innerHTML=MODES.map(([a,b,s,e,c])=>`<div style="padding:8px 0"><b>${a}</b> <span class="small">${b} \u00b7 shows at most ${c}${a==='Contribute'?' without world evidence':''}</span><div class="range"><i style="left:${s*10}%;width:${(e-s)*10}%"></i><em style="left:${c*10}%"></em></div></div>`).join('');
 const PC=[['Depth','Your highest field level.'],['Range','How many fields you hold at 3 or more, and at 5 or more.'],['Velocity','Active hours to take a new field from scratch to level 3. The fast generalist\u2019s headline, and nothing else measures it.'],['AI fluency','Outsourcer, Passenger, Driver, Navigator, Orchestrator.'],['Shape','Explorer, I-shaped, T-shaped, \u03c0-shaped or Comb.'],['Studium Index','Best field + second \u00f7 2 + third \u00f7 4 + \u2026 A sum, not a level, so it\u2019s shown last. A specialist at 7.8 scores 7.8; a generalist with three fields at 4.5 scores 7.9.']];
-$('pcards').innerHTML=PC.map(([a,b])=>`<div class="card" style="background:#1c1d21;border-color:#2e3034"><h3 style="color:#fff">${a}</h3><p class="small" style="margin:0">${b}</p></div>`).join('');
+$('pcards').innerHTML=PC.map(([a,b])=>`<div class="card" style="background:#141f3d;border-color:#22325a"><h3 style="color:#fff">${a}</h3><p class="small" style="margin:0">${b}</p></div>`).join('');
 const VERS=[['A \u00b7 Worldtree (skill tree)','Make progress legible and motivating, like a game','Effort never buys rank; the curiosity draft with a forced wildcard; spark ratings and the compass; the feint; Deepen, Bridge, Wander','XP bars, quest types, cooldowns, feats'],['B \u00b7 The Guild & the Viva','Credibility through oral defense and a research ladder','Question-first start; Explore, Build, Contribute; blind second marker; recall vivas; \u201cwhat question does this open?\u201d; the Index','Hour pools and quotas, heavy ceremonies'],['C \u00b7 The Ledger','Evidence is primary; scores are re-computable views','Append-only record; word-for-word vivas; regrading by newer models; hands vs. head; pass beats bluffing; AI-only ceiling at master\u2019s','Hash chains, reference-hour multiples, badge export (later)']];
 $('vers').innerHTML=VERS.map(r=>'<tr>'+r.map((c,i)=>i?`<td>${c}</td>`:`<td><b>${c}</b></td>`).join('')+'</tr>').join('');
 const LIMS=['Anyone can edit their own record. v0.2.1 seals each viva, so a later edit shows up and a reopening is printed on the diploma, but someone could still invent a whole record before first sharing it; that needs signed vivas. Trust comes from checkable evidence, not the number.','A text viva can be gamed with a second AI window. Feints, predict-then-verify questions and voice help, but don\u2019t close the gap.','AI examiners lean lenient and favour fluent writers. Blind second marking, "choose the lower when torn" and citations for every mark push back.','The levels haven\u2019t been calibrated against real bachelor\u2019s, master\u2019s or doctoral work yet. That is the most important next step.','Prompt trails are personal. Only your own messages are read, with permission, and only summaries you approve are published.'];
