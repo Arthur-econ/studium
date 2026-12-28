@@ -10,13 +10,15 @@ How to get Studium in front of people, in order. Post drafts are in [posts.md](p
 
 ## 1. Before anything goes public (now to 3 Jan)
 
+Done on 27 Dec 2026: the repository is public at https://github.com/Arthur-econ/studium, and the site is live at https://arthur-econ.github.io/studium/.
+
 | | Step | Who |
 |---|---|---|
-| ☐ | Create an empty public repository `studium` on GitHub (no README, no licence; the project already has both) | you, or me in the browser pane with your OK |
-| ☐ | Push the project (`git push` over SSH already works on this Mac) | me, with your OK |
-| ☐ | Turn on GitHub Pages: repository **Settings → Pages → Deploy from a branch → main / (root)**. The explainer then lives at `https://arthur-econ.github.io/studium/` and the example diplomas under `/examples/…/transcript.html`, with link previews already set up | you |
-| ☐ | Add a social preview image: **Settings → General → Social preview**, upload `examples/priya/card.png` (or `card-portrait.png` cropped). Repo links then show the card instead of GitHub's default | you |
-| ☐ | Add repository topics: `claude-skills`, `agent-skills`, `claude-code-plugin`, `education`, `learning`, `assessment` | you |
+| ☑ | Create an empty public repository `studium` on GitHub (no README, no licence; the project already has both) | you, or me in the browser pane with your OK |
+| ☑ | Push the project (`git push` over SSH already works on this Mac) | me, with your OK |
+| ☑ | Turn on GitHub Pages: repository **Settings → Pages → Deploy from a branch → main / (root)**. The explainer then lives at `https://arthur-econ.github.io/studium/` and the example diplomas under `/examples/…/transcript.html`, with link previews already set up | you |
+| ☑ | Add a social preview image: **Settings → General → Social preview**, upload `examples/priya/card.png` (or `card-portrait.png` cropped). Repo links then show the card instead of GitHub's default | you |
+| ☑ | Add repository topics: `claude-skills`, `agent-skills`, `claude-code-plugin`, `education`, `learning`, `assessment` | you |
 | ☐ | Turn on **Discussions** and pin one post: "Break it, calibrate it, or tell me what confused you" | you |
 | ☐ | **Run your own viva** and make your own diploma. Your own card is the best first post, far better than a simulated learner's | you, with the skill |
 | ☐ | Ask 5 to 10 people you know (a student, a professional, someone with a PhD, a teacher) to run one viva and tell you what confused them. Real users before strangers | you |
