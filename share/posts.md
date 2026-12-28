@@ -13,7 +13,7 @@ Ground rules for every post:
 
 ## 1. Launch post (LinkedIn, or a blog intro)
 
-**Image:** Priya's card, or Lea's.
+**Image:** the carousel as a LinkedIn document post (`share/carousel/studium-carousel.pdf`), or a single card (Priya's or Lea's).
 
 > What if a university had no courses and no grades?
 >

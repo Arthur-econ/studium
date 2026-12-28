@@ -2,6 +2,8 @@
 
 *Concept v0.2.1 · December 2026 · a working draft to think with, try, fork and argue about*
 
+**Short version:** [Studium in one minute](https://arthur-econ.github.io/studium/), with the map of fields and an example diploma. This document is the full white paper.
+
 > **Learn anything with AI. Make real things. Defend them in conversation. Your diploma is everything you've made and can still explain, and it never closes.**
 
 *Studium* is named after the medieval *studium generale*: a place where anyone could come to learn from masters, before "university" became the word for it.

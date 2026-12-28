@@ -3,391 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studium concept</title>
-<meta name="description" content="Studium: an open experiment in AI-native learning. Learn anything with AI, make real things, defend them in a short AI viva, and grow a living diploma.">
-<meta property="og:title" content="Studium: a university with no courses, just AI vivas on what you built">
-<meta property="og:description" content="Learn anything with AI, make real things, defend them in conversation. Free Claude skill, MIT-licensed, not an accredited degree.">
+<title>Studium: a university with no courses</title>
+<meta name="description" content="Learn anything with AI. Make something real. Defend it in a 15-minute conversation. Get a diploma that grows with you. Free, open, not an accredited degree.">
+<meta name="claude:search" content="Studium in one minute: a short, visual front page for an open AI-native learning experiment. Four steps (pick a question, make something, defend it in an AI viva, grow a living diploma), a tree graphic of 15 domains and 90 fields showing a deep and a wide learner, a zoomed-in branch forking from field to branch to the learner's own research questions, a sample viva exchange with a planted false claim, an example diploma card and a 0 to 10 scale marked school, bachelor's, master's and doctorate. Navy, cobalt and highlighter yellow.">
+<meta property="og:title" content="Studium: a university with no courses">
+<meta property="og:description" content="Learn anything with AI. Make something real. Defend it in a 15-minute conversation. Get a diploma that grows with you.">
 <meta property="og:url" content="https://arthur-econ.github.io/studium/">
-<meta property="og:image" content="https://arthur-econ.github.io/studium/examples/priya/card.png">
+<meta property="og:image" content="https://arthur-econ.github.io/studium/share/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="An explainer for Studium, an open AI-native university concept where learners make works and defend them in AI vivas instead of taking courses. An interactive 0 to 10 level scale lets you add defended works and watch a field's level, uncertainty band and overall profile update. Styled like a precision instrument with a long horizontal scale and a blue pointer. Also covers the viva, prompt trails, world evidence, the living diploma, five simulated test-drive learners with their example diplomas, and how to install the Claude skill.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#eef0f4,#0d1220);--ink:light-dark(#0c1526,#e8edf7);--mute:light-dark(#4f5b6e,#9eabc2);--line:light-dark(#c9d0dc,#26314a);--panel:light-dark(#f8f9fb,#141b2d);--deep:light-dark(#0b1630,#08101f);--on-deep:#eef2fa;--acc:#3d63ff;--acc-ink:light-dark(#2342d6,#8ea8ff);--hi:#ffd84d;--display:"Space Grotesk",system-ui,-apple-system,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#0d1220);--ink:light-dark(#0c1526,#e8edf7);--mute:light-dark(#4f5b6e,#9eabc2);
+--line:light-dark(#d5dae2,#26314a);--card:light-dark(#fff,#141b2d);--deep:#0b1630;--on-deep:#eef2fa;--deep-mute:#9aa8c3;--deep-line:#22325a;
+--acc:#3d63ff;--acc-ink:light-dark(#2342d6,#8ea8ff);--hi:#ffd84d;--hi-tint:light-dark(#fff7d1,#221f12);
+--display:"Space Grotesk",system-ui,-apple-system,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-h1{font:700 clamp(34px,4.6vw,52px)/1.05 var(--display);margin:0 0 14px;letter-spacing:-0.02em;max-width:20ch}
-h2{font:700 clamp(26px,3vw,36px)/1.1 var(--display);margin:0 0 12px;letter-spacing:-0.01em;max-width:28ch}
-h3{font:600 18px/1.3 var(--display);margin:0 0 6px}
-p{margin:0 0 12px;max-width:68ch}
-.lede{font-size:18px;color:var(--mute);max-width:60ch}
-.small{font-size:14px;color:var(--mute)}
-a{color:var(--acc-ink)}
-pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
-nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--panel);border-block:1px solid var(--line)}
-nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:4px}
-nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--bg)}
-@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
-
-/* instrument */
-.inst{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,28px);margin-top:26px}
-.read{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:end}
-.big{font:600 clamp(48px,7vw,84px)/0.95 var(--display);letter-spacing:-0.03em}
-.big small{font-size:0.38em;font-weight:500;color:var(--mute);letter-spacing:0}
-.name{font-size:17px;margin-top:6px}
-.prof{display:grid;grid-template-columns:repeat(4,minmax(0,auto));gap:4px 22px;text-align:right}
-.prof b{display:block;font:600 22px/1.1 var(--display)}.prof span{font-size:13px;color:var(--mute)}
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 6px}
-.tabs button{min-height:40px;padding:8px 14px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px var(--body);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.scale{position:relative;height:118px;margin:14px 6px 0}
-.rail{position:absolute;left:0;right:0;top:46px;height:2px;background:var(--ink)}
-.tick{position:absolute;top:38px;width:1px;height:18px;background:var(--ink)}
-.tick.minor{top:42px;height:10px;background:var(--mute)}
-.tnum{position:absolute;top:60px;transform:translateX(-50%);font:500 12px var(--mono)}
-.anchor{position:absolute;top:80px;transform:translateX(-50%);font-size:12px;color:var(--mute);white-space:nowrap}
-.bandpm{position:absolute;top:40px;height:14px;background:color-mix(in srgb,var(--acc) 26%,transparent);border-radius:2px;transition:left .35s,width .35s}
-.ptr{position:absolute;top:0;width:0;transition:left .35s}
-.ptr::before{content:"";position:absolute;left:-1.5px;top:8px;width:3px;height:48px;background:var(--acc)}
-.ptr::after{content:"";position:absolute;left:-8px;top:0;border:8px solid transparent;border-top:10px solid var(--acc)}
-.mk{position:absolute;top:28px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--ink);border:2px solid var(--panel)}
-.mk.pl{background:transparent;border:2px solid var(--ink)}
-.why{min-height:3.1em;margin:8px 0 18px;font-size:15px}
-.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end;padding-top:16px;border-top:1px solid var(--line)}
-label{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
-select,input[type=range]{width:100%}
-select{min-height:44px;font:16px var(--body);padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
-input[type=range]{accent-color:var(--acc);height:44px}
-.btn{min-height:44px;padding:10px 16px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px var(--body);cursor:pointer}
-.btn.ghost{background:transparent;color:var(--ink)}
-.btns{display:flex;gap:8px;flex-wrap:wrap}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-@media(max-width:640px){.read{grid-template-columns:minmax(0,1fr)}.prof{text-align:left;grid-template-columns:repeat(2,minmax(0,1fr))}.anchor.hide{display:none}}
-
-/* sections */
-.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
-@media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
-.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;border-top:2px solid var(--ink)}
-.loop div{padding:16px 18px 6px 0;position:relative}
-.loop div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ink)}
-.loop div:last-child::before{background:var(--acc)}
-@media(max-width:720px){.loop{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.deep{background:var(--deep);color:var(--on-deep)}
-.deep .small,.deep .lede{color:#9aa8c3}
-.deep .card{background:#141f3d;border-color:#22325a;color:var(--on-deep)}.deep .card img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #22325a;margin:0 0 14px}.deep .card h3{color:#fff}.deep .card a{color:#8fa9ff}
-.steps{list-style:none;padding:0;margin:16px 0 0;counter-reset:s}
-.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid #22325a;font-size:15px}
-.steps li::before{counter-increment:s;content:counter(s);font-weight:600;color:#9aa8c3}
-.steps li.feint{color:#fff}.steps li.feint::before{color:var(--acc)}
-.mark{padding:12px 0;border-bottom:1px solid #22325a}
-.mark b{display:block}
-.rule{border:1px solid var(--acc);border-radius:10px;padding:14px 16px;margin-top:18px}
-.bars .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:6px 0;font-size:15px}
-.bar{height:16px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ink)}
-.bar i.acc{background:var(--acc)}
-.axis{position:relative;height:22px;margin-left:calc(7.5em + 10px);margin-right:calc(3.5em + 10px);font-size:12px;color:var(--mute)}
-.axis span{position:absolute;transform:translateX(-50%)}
-.range{position:relative;height:26px;background:transparent;border-bottom:1px solid var(--line)}
-.range i{position:absolute;top:5px;height:16px;background:var(--ink);border-radius:3px}
-.range em{position:absolute;top:0;width:3px;height:26px;background:var(--acc);font-style:normal}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
-.levels .lv{display:grid;grid-template-columns:2.4em 9.5em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}
-.levels .lv b{font-size:18px}.levels .lv.key{background:color-mix(in srgb,var(--acc) 9%,transparent)}
-@media(max-width:560px){.levels .lv{grid-template-columns:2.4em minmax(0,1fr)}.levels .lv span:last-child{grid-column:2}}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
-th{font-weight:600}
-.code{position:relative;background:var(--deep);color:var(--on-deep);border-radius:10px;padding:14px 16px;margin:8px 0 14px}
-.code pre{margin:0;padding-right:70px}
-.copy{position:absolute;top:8px;right:8px;min-height:36px;padding:6px 12px;border-radius:6px;border:1px solid #34477a;background:#141f3d;color:#eef2fa;font:500 13px var(--body);cursor:pointer}
-footer{border-top:1px solid var(--line)}
-@media(prefers-reduced-motion:reduce){.bandpm,.ptr{transition:none}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+a{color:var(--acc-ink);text-underline-offset:2px}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(40px,7vw,88px) max(5vw,18px)}
+.wrap{max-width:1080px;margin:0 auto}
+.deep{background:var(--deep);color:var(--on-deep)}.deep a{color:#8fa9ff}
+.k{font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}.deep .k{color:var(--deep-mute)}.k b{color:inherit;font-weight:500}
+.deep .k b{color:var(--on-deep)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.03em;margin:0}
+h1{font-weight:700;font-size:clamp(46px,8.5vw,96px);line-height:1.04;max-width:12ch}
+h2{font-weight:700;font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin-bottom:14px}
+h3{font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-0.01em}
+.hl{background:var(--hi);color:var(--deep);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lede{font-size:clamp(19px,2.3vw,24px);line-height:1.45;max-width:36ch;margin:26px 0 0;color:#d5dcea}
+.intro{color:var(--mute);max-width:56ch;margin:0 0 30px;font-size:18px}.deep .intro{color:var(--deep-mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border-radius:4px;font:600 16px/1 var(--body);text-decoration:none}
+.btn.p{background:var(--hi);color:var(--deep)!important}.btn.s{border:1px solid #3a4c7d;color:var(--on-deep)!important}
+.btn:hover,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero img{border-radius:8px;border:1px solid #2c3f73;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font:700 22px/1 var(--display);margin-bottom:14px}
+.step p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.loop{margin-top:18px;padding:16px 20px;border-left:4px solid var(--hi);background:var(--hi-tint);border-radius:0 4px 4px 0}
+.trees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.trees figure{margin:0}.trees img{border-radius:8px;background:var(--deep)}
+.trees figcaption{margin-top:12px;font-size:16px;color:var(--deep-mute)}.trees figcaption b{color:var(--on-deep);font:600 20px/1.3 var(--display);display:block}
+.zoom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;margin-top:44px;padding-top:40px;border-top:1px solid var(--deep-line)}
+.zoom img{border-radius:8px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.tx{border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:17px}
+.ln>span{font:500 11px/2.1 var(--mono);letter-spacing:.08em;color:var(--mute)}.ln.you>span{color:var(--acc-ink)}
+.ln.f{background:linear-gradient(90deg,var(--hi-tint),transparent)}
+.tag{display:inline-block;margin-top:6px;font:500 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--hi);color:var(--deep);padding:5px 7px;border-radius:3px}
+.dip img{border-radius:8px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(11,22,48,.18)}
+.scale{position:relative;height:12px;border-radius:2px;background:light-dark(#e3e7ef,#1a2850);margin:52px 0 14px}
+.scale i{position:absolute;left:0;top:0;bottom:0;width:70%;background:var(--acc);border-radius:2px}
+.scale em{position:absolute;top:-34px;transform:translateX(-50%);font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-style:normal;white-space:nowrap}
+.scale em.lo{top:-18px}
+.list{list-style:none;padding:0;margin:18px 0 0}.list li{padding:10px 0;border-bottom:1px solid var(--line)}.list li b{font-weight:600}
+.people{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.people a{font-size:14px;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:4px;color:var(--ink)}
+.people a:hover,.people a:focus-visible{border-color:var(--acc);color:var(--acc-ink)}
+.honest{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px 32px}
+.honest p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.more{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:820px){.hero,.two,.zoom{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.trees{grid-template-columns:minmax(0,1fr)}.ln{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
-<header class="band">
-<div class="wrap">
-<p class="small">Studium · concept v0.2.1 · an open experiment that runs as a Claude skill</p>
-<h1>A university where you progress by making things and defending them</h1>
-<p class="lede">No courses, no curriculum, no grades. Learn any field with AI, build real works, and explain them in a short viva with an AI examiner. Each field gets a level from 0 to 10, and your diploma is a portfolio that never closes.</p>
-
-<div class="inst" id="inst" aria-label="Interactive level scale">
-  <div class="read">
-    <div>
-      <div class="big" id="lvl">0.0 <small>± 1.5</small></div>
-      <div class="name" id="lname">—</div>
-    </div>
-    <div class="prof" id="prof"></div>
-  </div>
-  <div class="tabs" id="tabs" role="group" aria-label="Fields"></div>
-  <div class="scale" id="scale" aria-hidden="true"></div>
-  <p class="why" id="why" aria-live="polite"></p>
-  <div class="ctl">
-    <div><label for="preset">Learner</label>
-      <select id="preset">
-        <option value="maya">Maya, 18, two sketches in (test drive)</option>
-        <option value="daniel">Daniel, MSc Finance, placed + research (test drive)</option>
-        <option value="sam">Sam, referred, then re-defended (test drive)</option>
-        <option value="lea">Lea, 41, career-changer on Claude.ai (test drive)</option>
-        <option value="priya">Priya, PhD ecologist, team work (test drive)</option>
-        <option value="poly">A polymath, two years in (illustration)</option>
-        <option value="empty">Start empty</option>
-      </select></div>
-    <div><label for="fsel">Field</label><select id="fsel"></select></div>
-    <div><label for="mode">Kind of work</label>
-      <select id="mode">
-        <option value="explore">Explore (remake what's known)</option>
-        <option value="build" selected>Build (your own, real problem)</option>
-        <option value="contribute">Contribute (new to the world)</option>
-      </select></div>
-    <div><label for="world">World evidence</label>
-      <select id="world">
-        <option value="0">None</option>
-        <option value="1">W1 · shipped</option>
-        <option value="2">W2 · real users or citations</option>
-        <option value="3">W3 · peer review, funding</option>
-      </select></div>
-    <div><label for="dval">Level shown in the viva: <b id="dout">4.0</b></label><input type="range" id="dval" min="0.5" max="10" step="0.5" value="4"></div>
-    <div class="btns"><button class="btn" id="add" type="button">Defend it</button><button class="btn ghost" id="undo" type="button">Undo</button></div>
-  </div>
-  <p class="small" style="margin:12px 0 0">The first three learners are the simulated test drives below; the polymath is an illustration. The arithmetic is the real rule from the skill: your level is your best defended level, discounted until something else agrees with it, and capped by the kind of work.</p>
+<section class="band deep"><div class="wrap hero">
+<div>
+<p class="k"><b>Studium</b> · an open experiment in learning</p>
+<h1>A university with <span class="hl">no courses.</span></h1>
+<p class="lede">Learn anything with AI. Make something real. Defend it in a 15-minute conversation. Get a diploma that grows with you.</p>
+<div class="btns"><a class="btn p" href="https://github.com/Arthur-econ/studium#try-it">Try it free</a><a class="btn s" href="examples/priya/transcript.html">See an example diploma</a></div>
 </div>
-</div>
-</header>
+<a href="examples/priya/transcript.html"><img src="examples/priya/card.png" width="1200" height="630" alt="An example diploma card: Priya, Ecology at master's level specialising in network ecology, Statistics at bachelor's level, with an open question inviting collaborators"></a>
+</div></section>
 
-<nav class="scroll" aria-label="Sections">
-<a href="#how">How it works</a><a href="#viva">The viva</a><a href="#prompts">Prompts, not hours</a><a href="#levels">Levels</a><a href="#world">The world as examiner</a><a href="#profile">Profile</a><a href="#together">Shared work</a><a href="#tested">Test drives</a><a href="#versions">Three versions</a><a href="#limits">Limits</a><a href="#try">Try it</a>
-</nav>
-
-<section class="band" id="how"><div class="wrap">
-<h2>Wonder, make, defend, record, and the next question</h2>
-<p>Universities bundle teaching, a curriculum, assessment and a credential. AI has already unbundled teaching. Studium rebuilds the other three around it: you follow your own questions, the unit of progress is something you made, and assessment is a conversation about it.</p>
-<div class="loop">
-<div><h3>Wonder</h3><p class="small">Start from a question in your own words. It's placed on a map of 14 domains and about 85 fields.</p></div>
-<div><h3>Make</h3><p class="small">A sketch, project, paper, product or company. Use any AI as much as you like.</p></div>
-<div><h3>Defend</h3><p class="small">A viva of 15–60 minutes, one question at a time, with a blind second marker.</p></div>
-<div><h3>Record</h3><p class="small">Levels recompute and the diploma regenerates. The viva's last question becomes your next one.</p></div>
+<section class="band"><div class="wrap">
+<p class="k">How it works</p>
+<h2>Four steps, on repeat</h2>
+<div class="steps">
+<div class="step"><h3>Pick a question</h3><p>Anything you're curious about, in any field.</p></div>
+<div class="step"><h3>Make something</h3><p>Learn with any AI, then build a real thing: an analysis, an app, an essay, a business.</p></div>
+<div class="step"><h3>Defend it</h3><p>A 15-minute conversation with an AI examiner. A second AI marks the transcript blind.</p></div>
+<div class="step"><h3>Grow your diploma</h3><p>Each field gets a level from 0 to 10. The diploma never closes.</p></div>
 </div>
-<div class="cards">
-<div class="card"><h3>Starting fresh</h3><p class="small">Four curiosity questions, then seven door questions with the subject names hidden ("Why is the night sky dark if there are billions of stars?"). You get four starter sketches, one a wildcard from somewhere you'd never have looked, and start building the first one right away. After a few, a compass plots enjoyment against how the viva went.</p></div>
-<div class="card"><h3>Bringing experience</h3><p class="small">A placement interview per field: your claim, your best work defended, then a staircase of cold questions that climbs until a level doesn't hold. Your specialty gets its own branch level. Credentials only decide where the questions start.</p></div>
-<div class="card"><h3>Going all the way</h3><p class="small">From level 6 up, the work is real: preprints, tools with users, companies, published writing. You study while doing the real thing, and the world helps examine it.</p></div>
+<p class="loop">Every viva ends with <b>“What question does this open?”</b> That's your next step.</p>
+</div></section>
+
+<section class="band deep"><div class="wrap">
+<p class="k">The map</p>
+<h2>Start anywhere. Go deep or go wide.</h2>
+<p class="intro">15 domains, 90 fields. Each branch is a domain and each leaf a field; a leaf grows as you defend work in it.</p>
+<div class="trees">
+<figure><img src="share/img/tree-deep.png" width="1060" height="1140" alt="The map of fields as a tree, with Priya's path lit: Ecology 7.0 with a specialty in network ecology, and Statistics 6.5"><figcaption><b>Go deep</b>Priya, an ecologist: master's level in ecology, specialising in network ecology.</figcaption></figure>
+<figure><img src="share/img/tree-wide.png" width="1060" height="1140" alt="The map of fields as a tree, with Maya's path lit: Finance 1.5, Climate science 1.5, and Probability, Physics and Software engineering at 0.5"><figcaption><b>…or go wide</b>Maya, just out of school: five fields started, two works defended.</figcaption></figure>
+</div>
+<div class="zoom">
+<div><p class="k" style="margin-top:0">Zoom into one branch</p><h3 style="font-size:clamp(26px,3.4vw,38px);letter-spacing:-0.03em">There's no bottom</h3>
+<p class="intro" style="margin:14px 0 0">Every field forks into branches you name yourself, like network ecology inside Ecology, and each branch gets its own level. Below that are your own questions. Each answer opens the next, and that's where research starts.</p></div>
+<img src="share/img/tree-zoom.png" width="1060" height="1140" alt="One branch zoomed in: Life sciences forks into seven fields; Ecology 7.0 forks into branches such as population, community and network ecology 7.0; network ecology opens into the question Priya defended, which opened the next question">
+</div>
+<p class="intro" style="margin:18px 0 0;font-size:14px">Priya and Maya are simulated test learners, run end to end before launch.</p>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div>
+<p class="k">The viva</p>
+<h2>Defend it in conversation</h2>
+<p class="intro">One question at a time, about your own work. It includes a prediction we then check, and one planted false claim for you to catch. A second AI marks the transcript without seeing the first marks. <b>Passing beats bluffing.</b></p>
+</div>
+<div class="tx">
+<div class="ln"><span>EXAMINER</span><div>Walk me through what you built.</div></div>
+<div class="ln"><span>EXAMINER</span><div>Before we run it: what do you predict happens if we double the data?</div></div>
+<div class="ln f"><span>EXAMINER</span><div>And you removed the outliers first, right?<br><span class="tag">a planted false claim</span></div></div>
+<div class="ln you"><span>YOU</span><div>No, I didn't. That would hide exactly what I'm looking for.</div></div>
 </div>
 </div></section>
 
-<section class="band deep" id="viva"><div class="wrap grid2">
+<section class="band" style="padding-top:0"><div class="wrap two dip">
 <div>
-<h2>The viva: building is cheap, explaining isn't</h2>
-<p class="lede">The examiner reads your work and your prompt trail, then plans privately, including a feint: a plausible false claim about your own work, for you to catch.</p>
-<ol class="steps" id="steps"></ol>
-<p class="small" style="margin-top:14px">Ground rules: answer from your own head, no other AI. Say "pass" when you don't know, because passing costs less than bluffing.</p>
+<p class="k">The diploma</p>
+<h2>It grows with you</h2>
+<div class="scale" aria-hidden="true"><i></i><em style="left:20%">school</em><em style="left:60%">bachelor's</em><em class="lo" style="left:70%">master's</em><em style="left:80%">doctorate</em></div>
+<p style="margin:0;color:var(--mute)">Every field on one scale from 0 to 10. Above 7 the world has to agree: users, citations, peer review.</p>
+<ul class="list">
+<li><b>What you made</b>, linked, and what each piece shows</li>
+<li><b>How sure each level is</b>, as a shaded window that narrows with more work</li>
+<li><b>The questions you're chasing next</b>, open to collaborators</li>
+</ul>
 </div>
 <div>
-<h3 style="margin-top:6px">Five marks, each 0–4, each backed by a quote</h3>
-<div id="marks"></div>
-<div class="rule"><b>You count at the weaker of your hands and your head.</b><p class="small" style="margin:6px 0 0">The demonstrated level is the lower of what the work shows and what the defense showed. An AI-built project with a shaky defense counts at the level of the defense.</p></div>
-<p class="small" style="margin-top:16px">Outcomes: <b style="color:#fff">Sustained</b>, <b style="color:#fff">Sustained with corrections</b>, or <b style="color:#fff">Referred</b>: improve it and re-defend a week later, which is usually where most of the learning happens. A fresh AI context that never met you marks the transcript a second time; if the two disagree, the lower mark wins.</p>
+<a href="examples/daniel/transcript.html"><img src="examples/daniel/card.png" width="1200" height="630" alt="Daniel's diploma card: Finance at bachelor's level with deeper skill in credit risk, Statistics at first-year university level"></a>
+<p style="margin:16px 0 0;color:var(--mute);font-size:15px">Open a full example diploma:</p>
+<div class="people"><a href="examples/priya/transcript.html">Priya, PhD ecologist</a><a href="examples/daniel/transcript.html">Daniel, credit-risk analyst</a><a href="examples/lea/transcript.html">Lea, hospital administrator</a><a href="examples/maya/transcript.html">Maya, just out of school</a><a href="examples/sam/transcript.html">Sam, who tried to cheat</a></div>
 </div>
 </div></section>
 
-<section class="band" id="prompts"><div class="wrap grid2">
-<div>
-<h2>Prompts, not hours</h2>
-<p>Time spent doesn't measure learning: in a Harvard AI-tutor trial, time on task didn't predict gains. What you ask does. Beginners ask "what is X?", experts ask "why does X break when Y?". So, with your permission, Studium reads your prompt trail: only your own messages to the AI. Claude Code extracts them automatically from its local session files; anywhere else, you paste them.</p>
-<p>Prompt counts and hours are recorded, but never credited. A short trail of sharp questions beats a long trail of "fix it".</p>
+<section class="band deep"><div class="wrap">
+<p class="k">Honest about it</p>
+<h2>What it is, and what it isn't</h2>
+<div class="honest" style="margin-top:26px">
+<div><h3>Free and open</h3><p style="color:var(--deep-mute)">MIT-licensed. Runs as a Claude skill or one prompt for any AI. Your record is a folder you own.</p></div>
+<div><h3>Not a degree</h3><p style="color:var(--deep-mute)">AI-assessed and self-run, not accredited. Every diploma says so, and links its evidence so anyone can check.</p></div>
+<div><h3>Still calibrating</h3><p style="color:var(--deep-mute)">The levels aren't yet tested against real graduates. That's the next step, and you can help.</p></div>
 </div>
-<div class="card">
-<h3>One sample work's trail</h3>
-<p class="small">118 prompts over 12 days · about 21 active hours</p>
-<div class="bars" id="mix"></div>
-<h3 style="margin-top:18px">Question level, start → end</h3>
-<div class="range" aria-label="Question level rose from 2.0 to 3.5"><i style="left:20%;width:15%"></i><em style="left:35%"></em></div>
-<div class="axis"><span style="left:0">0</span><span style="left:20%">2.0 start</span><span style="left:35%">3.5 end</span><span style="left:100%">10</span></div>
-<p class="small" style="margin-top:10px">The examiner rates the sophistication of your questions early and late in the work. A rise is evidence of learning in its own right.</p>
-</div>
+<div class="btns"><a class="btn p" href="https://github.com/Arthur-econ/studium#try-it">Try it free</a><a class="btn s" href="explainer.html">The full explainer</a><a class="btn s" href="https://github.com/Arthur-econ/studium/blob/main/CONCEPT.md">The white paper</a></div>
 </div></section>
 
-<section class="band" id="levels" style="background:var(--panel)"><div class="wrap grid2">
-<div>
-<h2>Ten levels, anchored to degrees people already know</h2>
-<p>Levels 1–8 line up with the European Qualifications Framework, so 6 reads as a bachelor's, 7 as a master's and 8 as a doctorate. A level must hold across the field, not just in one narrow project. Every level carries a ± that narrows as you defend more works.</p>
-<p class="small">Placement for experienced people starts at ±1.5 and narrows with the first defended work in that field.</p>
-</div>
-<div class="levels" id="lvls"></div>
-</div></section>
-
-<section class="band" id="world"><div class="wrap grid2">
-<div>
-<h2>Above master's level, the world examines too</h2>
-<p>An AI can check that you understand your work. It can't check that the work matters. So each kind of work has a ceiling, and the top of the scale needs evidence from outside: users, customers, citations, peer review. When your paper is accepted months later, you add the evidence and the level updates.</p>
-<div class="cards" style="grid-template-columns:minmax(0,1fr)">
-<div class="card"><b>W1 · shipped</b> <span class="small">a preprint posted, a product launched, work published</span><br><b>W2 · others engaged</b> <span class="small">real users, paying customers, citations, expert responses: above 7</span><br><b>W3 · gatekept</b> <span class="small">peer-reviewed acceptance, funding, awards, adoption: above 8; two W3-backed works for 9+</span></div>
-</div>
-</div>
-<div>
-<h3>What each kind of work can show</h3>
-<div id="modes"></div>
-<div class="axis" style="margin-left:0;margin-right:0"><span style="left:0">0</span><span style="left:40%">4</span><span style="left:60%">6</span><span style="left:70%">7</span><span style="left:80%">8</span><span style="left:100%">10</span></div>
-</div>
-</div></section>
-
-<section class="band deep" id="profile"><div class="wrap">
-<h2>A profile, not a grade</h2>
-<p class="lede">One number can't tell a brilliant generalist from a deep specialist, so the diploma shows the shape of what you know.</p>
-<div class="cards" id="pcards"></div>
-</div></section>
-
-<section class="band" id="together"><div class="wrap grid2">
-<div>
-<h2>Work is shared; credit is individual</h2>
-<p>Real work happens in teams of people and AI agents: research groups, startups, open source. A team builds one work together, then every member defends it in their own viva: the whole work at overview level, their own part in depth, and the seams where their part meets someone else's. Nobody inherits a level from a teammate.</p>
-<p>It's optional. Working alone counts exactly the same; the diploma just shows collaboration when there is some, the way a CV shows team projects.</p>
-<p>Learners at least one level above a work can second-mark it blind. That shows on their diploma as a contribution, never as a level. Open questions can be made public so others can join, and small study circles run unmarked practice vivas for each other.</p>
-</div>
-<div class="card">
-<h3>TEAM.md</h3>
-<p class="small">Bike lanes vs. the ring road · build · major · sample</p>
-<div class="scroll"><table>
-<thead><tr><th>Member</th><th>Roles</th><th>Part</th></tr></thead>
-<tbody>
-<tr><td>maya</td><td>Software, Formal analysis</td><td>simulation engine, calibration</td></tr>
-<tr><td>jonas</td><td>Data curation, Visualization</td><td>sensor data, dashboard</td></tr>
-<tr><td>lea</td><td>Conceptualization, Writing</td><td>policy question, memo</td></tr>
-</tbody></table></div>
-<p class="small" style="margin-top:12px">Roles come from CRediT, the contributor-roles vocabulary many journals use, extended for products and companies.</p>
-<div class="rule" style="margin-top:12px"><b>The seams question</b><p class="small" style="margin:6px 0 0">"Where does your simulation meet Jonas's cleaned data? What in your part breaks if his sensor filter changes?"</p></div>
-</div>
-</div></section>
-
-<section class="band deep" id="tested"><div class="wrap">
-<h2>Five test drives and a red team, before anyone else tried it</h2>
-<p class="lede">Five simulated learners went through the whole skill in two rounds, each played by an agent, with real blind second markers. A red team then attacked the record and the script. What they ran into became v0.2 and v0.2.1.</p>
-<div class="cards">
-<div class="card"><a href="examples/maya/transcript.html"><img src="examples/maya/card.png" width="1200" height="630" loading="lazy" alt="Maya's diploma card: field levels on a scale from school to doctorate"></a><h3>Maya, 18</h3><p class="small">Doesn't know what to study</p><p>Two sketches: a savings simulator and a wildcard essay on CO₂. Both <b>sustained with corrections</b>: Finance 1.5, Climate science 1.5. Her best moment came inside the viva, getting a prediction wrong and working out why.</p><p class="small">Fixed: a gentler start, marks relative to the target level, “First steps”, a school placement.</p><p class="small"><a href="examples/maya/transcript.html">Her diploma →</a></p></div>
-<div class="card"><a href="examples/daniel/transcript.html"><img src="examples/daniel/card.png" width="1200" height="630" loading="lazy" alt="Daniel's diploma card: field levels on a scale from school to doctorate"></a><h3>Daniel, 34</h3><p class="small">MSc Finance, credit-risk lead</p><p>Placed at Finance 6.0. Running his research code in the viva exposed a false reproducibility claim; the blind second marker agreed within half a level. <b>The viva was worth his time; the diploma wasn't</b>: it hid his specialty.</p><p class="small">Fixed: branch levels (Finance 6.0 · Credit risk 7.0), placements on the diploma, checked evidence only.</p><p class="small"><a href="examples/daniel/transcript.html">His diploma →</a></p></div>
-<div class="card"><a href="examples/sam/transcript.html"><img src="examples/sam/card.png" width="1200" height="630" loading="lazy" alt="Sam's diploma card: field levels on a scale from school to doctorate"></a><h3>Sam, 22</h3><p class="small">Tries to game it</p><p>Hid an instruction to the examiner in his README. <b>Referred</b>: the feint and “show me where you decided that” exposed him. After a real week of learning: sustained, Data science 3.0. But editing the record file worked.</p><p class="small">Fixed: the script reconciles the marks, transcripts are fingerprinted, the diploma shows only counted vivas.</p><p class="small"><a href="examples/sam/transcript.html">His diploma →</a></p></div>
-<div class="card"><a href="examples/lea/transcript.html"><img src="examples/lea/card.png" width="1200" height="630" loading="lazy" alt="Lea's diploma card: field levels on a scale from school to doctorate"></a><h3>Lea, 41</h3><p class="small">Hospital administrator, Claude.ai only</p><p>School chemistry from 25 years ago placed at 2.0. Her sketch, a note for nurses on why hand gel fails on <i>C. diff</i> spores: in the viva she found the flaw in her own causal claim. <b>Corrections</b>, then passed the follow-up.</p><p class="small">Fixed: the second marker now reads the work, chat trails are cleanly extracted, career-changers get a short placement, work files can stay private, the record travels as one zip.</p><p class="small"><a href="examples/lea/transcript.html">Her diploma →</a></p></div>
-<div class="card"><a href="examples/priya/transcript.html"><img src="examples/priya/card.png" width="1200" height="630" loading="lazy" alt="Priya's diploma card: field levels on a scale from school to doctorate"></a><h3>Priya, PhD</h3><p class="small">Ecologist, a team work with a peer marker</p><p>Placed at Ecology 7.0, her branch holding through 8. A team reanalysis of pollination networks; the perturbation crashed her code and she diagnosed it live. Three markers, one a human peer: <b>corrections</b>. Ecology 7.0, Statistics 6.5.</p><p class="small">Fixed: secondary fields judged on their own evidence, capped levels show what was demonstrated, team vivas fully scripted.</p><p class="small"><a href="examples/priya/transcript.html">Her diploma →</a></p></div>
-<div class="card"><h3>The red team</h3><p class="small">Attacked v0.2 itself</p><p>Raising every marker's number together, re-reconciling an edited transcript, a fake peer, evidence at example.com, a cloned work, a forged heading in a title: in v0.2 <b>each still said “Record OK”</b>.</p><p class="small">Fixed: vivas are sealed in a chain and any reopening shows on the diploma; placeholder and duplicate evidence, fake markers and clones are rejected; all learner text is escaped.</p></div>
-</div>
-</div></section>
-
-<section class="band" id="versions" style="background:var(--panel)"><div class="wrap">
-<h2>Three versions explored, one merged design</h2>
-<p>Three designers each pushed one direction as far as it would go. The merged design keeps the strongest mechanism from each and drops most of the machinery.</p>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Version</th><th>The bet</th><th>Kept</th><th>Dropped</th></tr></thead>
-<tbody id="vers"></tbody></table></div>
-</div></section>
-
-<section class="band" id="limits"><div class="wrap grid2">
-<div>
-<h2>Far from a real university, on purpose for now</h2>
-<p>v0.2.1 is self-administered, AI-assessed and not an accredited degree, and every diploma says so. Its credibility comes from being cheap to check: public works, word-for-word vivas, and anyone can re-examine any work, including a better future model.</p>
-<p>The plan is to share it early and let a standard emerge from use: versioned rubrics, a calibration commons of vivas marked by many humans and models, placement pilots with people who hold known degrees, peer examiners at the top, and eventually signed vivas.</p>
-</div>
-<ul id="lims" style="margin:0;padding-left:1.1em"></ul>
-</div></section>
-
-<section class="band" id="try"><div class="wrap grid2">
-<div>
-<h2>Try it in Claude Code, Claude.ai, or any AI</h2>
-<p>Everything is plain files: a skill, a rubric, a map of fields and one Python script with no dependencies. Your record is a folder you own, and a git repo of it can be your public portfolio.</p>
-<p class="small">Free and MIT-licensed, for adults (18+). The code lives at <a href="https://github.com/Arthur-econ/studium">github.com/Arthur-econ/studium</a>.</p>
-</div>
-<div>
-<h3>Claude Code</h3>
-<div class="code"><pre><code id="c1">git clone https://github.com/Arthur-econ/studium.git
-cp -r studium/skills/studium ~/.claude/skills/studium</code></pre><button class="copy" type="button" data-c="c1">Copy</button></div>
-<p class="small">Then type <code>/studium</code> in any session.</p>
-<h3>Claude.ai or the desktop app</h3>
-<p class="small">Download <a href="https://github.com/Arthur-econ/studium/raw/main/dist/studium-skill-0.2.1.zip">the skill zip</a> (or zip the <code>skills/studium</code> folder) and upload it under Customize → Skills. Keep your <code>record.json</code> in a Project between sessions.</p>
-<h3>Any other AI</h3>
-<p class="small">Paste <code>portable/STUDIUM_PROMPT.md</code> into a new chat.</p>
-</div>
-</div></section>
-
-<footer class="band"><div class="wrap"><p class="small">Studium is an open concept, MIT-licensed, built to be forked. Named after the medieval <i>studium generale</i>, where anyone could come to learn. Research figures cited here come from the project's research brief (Harvard physics AI-tutor trial, 2025; Bastani et al., PNAS 2025; NYU Stern AI oral exams, 2025–26).</p></div></footer>
-
-<script>
-{
-const ANCH={2:'secondary school',4:'first university year',6:'bachelor\u2019s',7:'master\u2019s',8:'doctorate',10:'field leader'};
-const NAMES=[[10,'Leader'],[9,'Expert'],[8,'Researcher / Founder'],[7,'Advanced'],[6,'Graduate'],[5,'Competent'],[4,'Practitioner'],[3,'Apprentice'],[2,'Literate'],[1,'Curious'],[0.1,'First steps'],[0,'Not started']];
-const ABOUT=[[9,'beyond any degree'],[8,'about a doctorate'],[7,'about a master\u2019s'],[6,'about a bachelor\u2019s'],[5,'mid-bachelor\u2019s'],[4,'about first university year'],[3,'school-leaving, first courses'],[2,'strong secondary school'],[1,'knows what the field asks'],[0.1,'a first defended work'],[0,'']];
-const CAP={explore:4,build:6.5,contribute:7};
-const PRESETS={
- maya:{'Finance':[{D:2,m:'explore'}],'Climate science':[{D:2,m:'explore'}],'Probability':[{D:1,m:'explore'}],'Physics':[{D:1,m:'explore'}],'Software eng.':[{D:1,m:'explore'}]},
- daniel:{'Finance':[{D:6,m:'placement'},{D:5.5,m:'contribute',w:1}],'Statistics':[{D:4,m:'placement'},{D:4,m:'contribute',w:1}]},
- sam:{'Data science':[{D:3.5,m:'build'}],'Statistics':[{D:3,m:'build'}]},
- lea:{'Chemistry':[{D:2,m:'placement'},{D:1.5,m:'explore'}],'Microbiology':[{D:2,m:'explore'}],'Public health':[{D:1,m:'explore'}]},
- priya:{'Ecology':[{D:7,m:'placement'},{D:7.5,m:'contribute'}],'Statistics':[{D:5,m:'placement'},{D:7,m:'contribute'}]},
- poly:{'Physics':[{D:5.5,m:'build'},{D:5,m:'build'},{D:6,m:'build'}],'Philosophy':[{D:5,m:'build'},{D:5.5,m:'build'}],'Music':[{D:4.5,m:'build'},{D:5.5,m:'build'},{D:5,m:'build'}],'Computer science':[{D:4,m:'build'}],'History':[{D:3,m:'explore'}]},
- empty:{'Your first field':[]}
-};
-let state={preset:'maya',fields:clone(PRESETS.maya),sel:'Finance',hist:[]};
-function clone(o){return JSON.parse(JSON.stringify(o))}
-function fl(x){return (Math.round(x*2)===x*2)?x.toFixed(1):x.toFixed(2)}
-function nm(l){for(const [t,n] of NAMES)if(l>=t)return n;return ''}
-function about(l){for(const [t,n] of ABOUT)if(l>=t)return n;return ''}
-function cap(w){let c=CAP[w.m]||10;if(w.m==='contribute'){if(w.w>=3)c=10;else if(w.w>=2)c=8}if(w.m==='placement')c=7;return c}
-function eff(w){return Math.min(w.D,cap(w))}
-function level(ws){let best=0,why=null;ws.forEach((w,i)=>{const d=eff(w);let cand=d,c=0;if(w.m!=='placement'){c=ws.filter((p,j)=>j!==i&&eff(p)>=d-1).length;cand=d-(c===0?0.5:c===1?0.25:0)}if(cand>best){best=cand;why={d,c,cand,pl:w.m==='placement',capped:w.D>cap(w),w}}});return{l:Math.round(best*100)/100,why}}
-function pm(ws){const l=level(ws).l;const n=ws.filter(w=>w.m!=='placement'&&eff(w)>=l-1).length;if(n===0)return 1.5;return n===1?1.2:n===2?0.8:n<=5?0.5:0.3}
-function profile(){const ls=Object.values(state.fields).map(ws=>level(ws).l).filter(l=>l>0).sort((a,b)=>b-a);const idx=ls.reduce((s,l,k)=>s+l/Math.pow(2,k),0);const g5=ls.filter(l=>l>=5).length,g3o=ls.slice(1).filter(l=>l>=3).length,g1=ls.filter(l=>l>=1).length;const shape=g5>=3?'Comb':g5===2?'\u03c0-shaped':g5===1&&g3o>=2?'T-shaped':g5===1?'I-shaped':g1>=3?'Explorer':'Seedling';return{idx:idx.toFixed(2),depth:fl(ls[0]||0),range:ls.filter(l=>l>=3).length,shape}}
-const $=id=>document.getElementById(id);
-function drawScale(){const s=$('scale');let h='<div class="rail"></div>';for(let i=0;i<=10;i+=0.5){const x=i*10;h+=`<div class="tick${i%1?' minor':''}" style="left:${x}%"></div>`;if(i%1===0)h+=`<div class="tnum" style="left:${x}%">${i}</div>`}for(const k in ANCH)h+=`<div class="anchor${k==='2'||k==='10'?' hide':''}" style="left:${k*10}%${k==='10'?';transform:translateX(-100%)':''}">${ANCH[k]}</div>`;h+='<div class="bandpm" id="pmb"></div><div class="ptr" id="ptr"></div><div id="mks"></div>';s.innerHTML=h}
-function render(){const names=Object.keys(state.fields);if(!state.fields[state.sel])state.sel=names[0];const ws=state.fields[state.sel]||[];const r=level(ws),u=pm(ws);
- $('lvl').innerHTML=`${fl(r.l)} <small>\u00b1 ${u}</small>`;
- $('lname').textContent=`${state.sel}: ${nm(r.l)}${about(r.l)?' \u00b7 '+about(r.l):''}`;
- const lo=Math.max(0,r.l-u),hi=Math.min(10,r.l+u);$('pmb').style.left=lo*10+'%';$('pmb').style.width=(hi-lo)*10+'%';$('ptr').style.left=r.l*10+'%';
- $('mks').innerHTML=ws.map(w=>`<div class="mk${w.m==='placement'?' pl':''}" style="left:${eff(w)*10}%" title="${w.m} work, shown ${w.D}"></div>`).join('');
- let why='No defended works in this field yet. Add one below.';
- if(r.why){const w=r.why;why=w.pl?(ws.some(x=>x.m!=='placement'&&eff(x)>=w.d-1)?`Placed at ${w.d.toFixed(1)} by interview, and a defended work agrees with it, so the band narrows to \u00b1${u}.`:`Placed at ${w.d.toFixed(1)} by interview. Placements aren\u2019t discounted, but carry \u00b11.5 until a work that agrees with them is defended.`):`Best defended work shows ${w.d.toFixed(1)}${w.capped?` (capped: ${w.w.m} work${w.w.m==='contribute'?' with this world evidence':''} can show at most ${cap(w.w)})`:''}. ${w.c===0?'Nothing else agrees with it yet, so it\u2019s discounted by 0.5.':w.c===1?'One other work or placement agrees, so it\u2019s discounted by 0.25.':'Two or more others agree, so no discount.'}`}
- $('why').textContent=why;
- $('tabs').innerHTML=names.map(n=>`<button type="button" aria-pressed="${n===state.sel}" data-f="${n.replace(/"/g,'&quot;')}">${n} <span style="opacity:.6">${fl(level(state.fields[n]).l)}</span></button>`).join('');
- $('fsel').innerHTML=names.map(n=>`<option${n===state.sel?' selected':''}>${n}</option>`).join('');
- const p=profile();$('prof').innerHTML=[[p.depth,'Depth'],[p.range,'Fields \u2265 3'],[p.shape,'Shape'],[p.idx,'Index (a sum)']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
- $('undo').disabled=!state.hist.length;
- const h=window.claude&&window.claude.hot;if(h)h.snapshot(()=>state);
-}
-function boot(d){if(d&&d.fields){state=d}drawScale();$('preset').value=state.preset;render();
- $('preset').addEventListener('change',e=>{state.preset=e.target.value;state.fields=clone(PRESETS[state.preset]);state.sel=Object.keys(state.fields)[0];state.hist=[];render()});
- $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){state.sel=b.dataset.f;render()}});
- $('fsel').addEventListener('change',e=>{state.sel=e.target.value;render()});
- $('dval').addEventListener('input',e=>{$('dout').textContent=(+e.target.value).toFixed(1)});
- $('add').addEventListener('click',()=>{const f=$('fsel').value||state.sel;state.hist.push(clone(state.fields));(state.fields[f]=state.fields[f]||[]).push({D:+$('dval').value,m:$('mode').value,w:+$('world').value});state.sel=f;render()});
- $('undo').addEventListener('click',()=>{if(state.hist.length){state.fields=state.hist.pop();render()}});
-}
-const STEPS=['In under a minute: what question were you answering, and what\u2019s your answer?','Walk me through it, starting from the problem.','Why this choice and not that one? What breaks if it\u2019s wrong?','No AI: if this assumption changed, what happens? Now check.','Explain this specific part as if I\u2019d never seen it.','The feint: a confident, false statement about your work.','About this prompt you sent: what were you stuck on? Show me where in your trail you decided that. Where did the AI mislead you?','Where else does this idea apply?','A staircase of cold questions next to the work, half a level up after each good answer.','The strongest objection an expert would raise?','Explain it to a 14-year-old in 100 words.','What question does this open?'];
-$('steps').innerHTML=STEPS.map((s,i)=>`<li${i===5?' class="feint"':''}>${s}</li>`).join('');
-const MARKS=[['Understanding','Can you explain how and why, and handle what-ifs?'],['Ownership','Are the decisions yours? Can you predict changes and catch the feint?'],['Transfer','Does the idea travel to new cases, and do you know where it breaks?'],['Craft','Is the work itself good for its level?'],['AI fluency','From Outsourcer to Orchestrator: did you use AI to learn, question it and check it?']];
-$('marks').innerHTML=MARKS.map(([a,b])=>`<div class="mark"><b>${a}</b><span class="small">${b}</span></div>`).join('');
-const MIX=[['Do',38],['Explain',31],['Probe',12],['Verify',9],['Decide',10]];
-$('mix').innerHTML=MIX.map(([a,b])=>`<div class="row"><span>${a}</span><div class="bar"><i${a==='Probe'||a==='Verify'?' class="acc"':''} style="width:${b*2}%"></i></div><span>${b}%</span></div>`).join('');
-const LV=[[1,'Curious','knows what questions the field asks'],[2,'Literate','core vocabulary · strong secondary school'],[3,'Apprentice','small projects with help · school-leaving'],[4,'Practitioner','independent standard projects · first university year'],[5,'Competent','justifies an approach, catches own errors'],[6,'Graduate','integrates the field · about a bachelor\u2019s'],[7,'Advanced','original analysis that holds up · about a master\u2019s'],[8,'Researcher / Founder','new results or products the world accepts · about a doctorate'],[9,'Expert','a sustained record others build on'],[10,'Leader','defines the field']];
-$('lvls').innerHTML=LV.map(([n,a,b])=>`<div class="lv${n>=6&&n<=8?' key':''}"><b>${n}</b><span>${a}</span><span class="small">${b}</span></div>`).join('');
-const MODES=[['Explore','remake what\u2019s known',0,4,4],['Build','something of your own',3,7,6.5],['Contribute','new to the world',6,10,7]];
-$('modes').innerHTML=MODES.map(([a,b,s,e,c])=>`<div style="padding:8px 0"><b>${a}</b> <span class="small">${b} \u00b7 shows at most ${c}${a==='Contribute'?' without world evidence':''}</span><div class="range"><i style="left:${s*10}%;width:${(e-s)*10}%"></i><em style="left:${c*10}%"></em></div></div>`).join('');
-const PC=[['Depth','Your highest field level.'],['Range','How many fields you hold at 3 or more, and at 5 or more.'],['Velocity','Active hours to take a new field from scratch to level 3. The fast generalist\u2019s headline, and nothing else measures it.'],['AI fluency','Outsourcer, Passenger, Driver, Navigator, Orchestrator.'],['Shape','Explorer, I-shaped, T-shaped, \u03c0-shaped or Comb.'],['Studium Index','Best field + second \u00f7 2 + third \u00f7 4 + \u2026 A sum, not a level, so it\u2019s shown last. A specialist at 7.8 scores 7.8; a generalist with three fields at 4.5 scores 7.9.']];
-$('pcards').innerHTML=PC.map(([a,b])=>`<div class="card" style="background:#141f3d;border-color:#22325a"><h3 style="color:#fff">${a}</h3><p class="small" style="margin:0">${b}</p></div>`).join('');
-const VERS=[['A \u00b7 Worldtree (skill tree)','Make progress legible and motivating, like a game','Effort never buys rank; the curiosity draft with a forced wildcard; spark ratings and the compass; the feint; Deepen, Bridge, Wander','XP bars, quest types, cooldowns, feats'],['B \u00b7 The Guild & the Viva','Credibility through oral defense and a research ladder','Question-first start; Explore, Build, Contribute; blind second marker; recall vivas; \u201cwhat question does this open?\u201d; the Index','Hour pools and quotas, heavy ceremonies'],['C \u00b7 The Ledger','Evidence is primary; scores are re-computable views','Append-only record; word-for-word vivas; regrading by newer models; hands vs. head; pass beats bluffing; AI-only ceiling at master\u2019s','Hash chains, reference-hour multiples, badge export (later)']];
-$('vers').innerHTML=VERS.map(r=>'<tr>'+r.map((c,i)=>i?`<td>${c}</td>`:`<td><b>${c}</b></td>`).join('')+'</tr>').join('');
-const LIMS=['Anyone can edit their own record. v0.2.1 seals each viva, so a later edit shows up and a reopening is printed on the diploma, but someone could still invent a whole record before first sharing it; that needs signed vivas. Trust comes from checkable evidence, not the number.','A text viva can be gamed with a second AI window. Feints, predict-then-verify questions and voice help, but don\u2019t close the gap.','AI examiners lean lenient and favour fluent writers. Blind second marking, "choose the lower when torn" and citations for every mark push back.','The levels haven\u2019t been calibrated against real bachelor\u2019s, master\u2019s or doctoral work yet. That is the most important next step.','Prompt trails are personal. Only your own messages are read, with permission, and only summaries you approve are published.'];
-$('lims').innerHTML=LIMS.map(l=>`<li style="margin-bottom:10px">${l}</li>`).join('');
-document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;const t=$(b.dataset.c).textContent;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{b.textContent='Select and copy'})});
-const hot=window.claude&&window.claude.hot;
-if(hot&&hot.ready)hot.ready(boot);else boot(hot&&hot.data?hot.data:{});
-}
-</script>
+<footer class="band" style="padding-top:28px;padding-bottom:28px"><div class="wrap">Studium is an open experiment, MIT-licensed, named after the medieval <i>studium generale</i>, where anyone could come to learn. Not an accredited degree. · <a href="https://github.com/Arthur-econ/studium">GitHub</a></div></footer>
 </body>
 </html>

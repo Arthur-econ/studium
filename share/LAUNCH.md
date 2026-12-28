@@ -4,6 +4,8 @@ How to get Studium in front of people, in order. Post drafts are in [posts.md](p
 
 **The hook:** the diploma card. Each learner gets a share image in three sizes (`card.png` 1200×630 for link previews, `card-portrait.png` 1080×1350 for LinkedIn and Instagram feeds, `card-story.png` 1080×1920 for Stories). It leads with who the person is (the profile shape and how they work with AI), shows each field on a school-to-doctorate scale, and carries the open question as an invitation to collaborate. Open questions give people a reason to share that isn't bragging: "looking for someone to work on this with me".
 
+**The visuals:** a 9-slide carousel in `share/carousel/` (one PNG per slide for Instagram, `studium-carousel.pdf` for a LinkedIn document post), the tree of fields in `share/img/` (blank, deep, wide, and one branch zoomed in), and `share/img/og.png`, the site's link preview. The front page https://arthur-econ.github.io/studium/ is the one-minute version to link to. Rebuild all of them with `python3 share/build.py` after changing the map or the examples.
+
 **The ask:** never "check out my project". Always something specific: *defend one thing you built in 15 minutes and post your card*, *attack the viva*, *tell me whether a level like this means anything to you*.
 
 ---

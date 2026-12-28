@@ -6,9 +6,32 @@ No courses, no fixed curriculum, no grades. Every field you touch gets a level f
 
 [![Priya's living diploma: Ecology at master's level, specialising in network ecology; Statistics at bachelor's level](examples/priya/card.png)](examples/priya/transcript.html)
 
-*An example diploma, from one of five simulated test drives: [open Priya's diploma](https://arthur-econ.github.io/studium/examples/priya/transcript.html). See all five in [examples/](examples/), or open the [explainer page](https://arthur-econ.github.io/studium/).*
+*An example diploma, from one of five simulated test drives: [open Priya's diploma](https://arthur-econ.github.io/studium/examples/priya/transcript.html). See all five in [examples/](examples/).*
 
-→ **Read the concept: [CONCEPT.md](CONCEPT.md)**
+**New here? Read [Studium in one minute](https://arthur-econ.github.io/studium/).**
+
+## How it works
+
+1. **Pick a question.** Anything you're curious about, in any field.
+2. **Make something.** Learn with any AI, then build a real thing: an analysis, an app, an essay, a business.
+3. **Defend it.** A 15-minute conversation with an AI examiner. A second AI marks the transcript blind.
+4. **Grow your diploma.** Each field gets a level from 0 to 10, and the diploma never closes.
+
+Every viva ends with *"What question does this open?"* That's your next step.
+
+## The map: go deep or go wide
+
+<p><img src="share/img/tree-deep.png" width="49%" alt="The map of fields as a tree, with a deep learner's path lit: Ecology 7.0 with a network-ecology specialty, Statistics 6.5"> <img src="share/img/tree-wide.png" width="49%" alt="The map of fields as a tree, with a wide learner's path lit: five fields at early levels"></p>
+
+15 domains, 90 fields ([atlas.json](skills/studium/reference/atlas.json)). Each branch is a domain and each leaf a field; a leaf grows as you defend work in it. Left: Priya goes deep. Right: Maya goes wide.
+
+<p><img src="share/img/tree-zoom.png" width="49%" align="right" alt="One branch zoomed in: Life sciences forks into fields, Ecology into branches such as network ecology, and network ecology into Priya's own research questions"></p>
+
+**There's no bottom.** Zoom into one branch and it keeps forking. Fields split into branches you name yourself, like network ecology inside Ecology, and each branch gets its own level. Below that are your own questions. Each answer opens the next, and that's where research starts.
+
+<br clear="right">
+
+→ **The full white paper: [CONCEPT.md](CONCEPT.md)** · the interactive explainer: [explainer.html](https://arthur-econ.github.io/studium/explainer.html)
 
 ```
   WONDER → MAKE → DEFEND → RECORD
@@ -88,7 +111,8 @@ Paste [portable/STUDIUM_PROMPT.md](portable/STUDIUM_PROMPT.md) into a new chat o
 | Path | What |
 |---|---|
 | [CONCEPT.md](CONCEPT.md) | The full concept: principles, levels, viva, scoring, diploma, limits, roadmap |
-| [index.html](index.html) | The explainer page, with an interactive level scale ([live](https://arthur-econ.github.io/studium/)) |
+| [index.html](index.html) | Studium in one minute: the short, visual front page ([live](https://arthur-econ.github.io/studium/)) |
+| [explainer.html](explainer.html) | The in-depth explainer, with an interactive level scale ([live](https://arthur-econ.github.io/studium/explainer.html)) |
 | [skills/studium/SKILL.md](skills/studium/SKILL.md) | The skill itself |
 | [skills/studium/reference/](skills/studium/reference/) | Levels, viva protocol and rubric, Atlas of fields, onboarding, placement, tutor guide, record format |
 | [skills/studium/scripts/studium.py](skills/studium/scripts/studium.py) | Reconciliation and sealing, levels, checks, diploma rendering, viva and placement packets, door draws, prompt-trail extraction from Claude Code, chat exports or pasted text, record bundles for chat apps (Python 3, no dependencies) |
@@ -97,6 +121,7 @@ Paste [portable/STUDIUM_PROMPT.md](portable/STUDIUM_PROMPT.md) into a new chat o
 | [design/](design/) | Research brief, three competing design versions, test-drive reports |
 | `.claude-plugin/` | Plugin and marketplace manifests |
 | [dist/](dist/) | The skill as one zip, for uploading to Claude.ai or the desktop app |
+| [share/](share/) | The launch kit: plan, post drafts, a social carousel ([PDF](share/carousel/studium-carousel.pdf)) and the tree graphics. Rebuild them with `python3 share/build.py` |
 
 ## Make it yours
 
