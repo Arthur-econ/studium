@@ -19,6 +19,8 @@ No courses, no fixed curriculum, no grades. Every field you touch gets a level f
 
 Every viva ends with *"What question does this open?"* That's your next step.
 
+AI vivas already work in class: [Viva by NYU Stern](https://viva.stern.nyu.edu/) has been used with 2,500+ students at 20+ universities. Studium (not affiliated) goes further: fully run by AI with no teacher, open source, and one record across every field that adapts as you learn.
+
 ## The map: go deep or go wide
 
 <p><img src="share/img/tree-deep.png" width="49%" alt="The map of fields as a tree, with a deep learner's path lit: Ecology 7.0 with a network-ecology specialty, Statistics 6.5"> <img src="share/img/tree-wide.png" width="49%" alt="The map of fields as a tree, with a wide learner's path lit: five fields at early levels"></p>

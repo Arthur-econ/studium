@@ -221,7 +221,7 @@ SLIDE_CSS = BASE_CSS + f""".slide{{width:1080px;height:1350px;padding:84px 80px 
 .st b{{display:block;font:700 48px/1.1 "Space Grotesk",sans-serif;color:#fff;margin:6px 0 8px}}.st p{{font-size:33px;line-height:1.35}}
 .loop{{margin-top:44px;padding:24px 28px;border-left:6px solid {YELLOW};background:#13214a;font-size:33px;line-height:1.35}}.loop b{{color:{YELLOW}}}
 .tree{{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center;margin:24px -20px 6px}}.tree svg{{height:100%;width:auto;max-width:100%}}
-.sub{{font-size:35px;line-height:1.4;margin-top:20px}}.sim{{font-size:22px;color:{MUTE};margin-top:8px}}
+.sub{{font-size:35px;line-height:1.4;margin-top:20px}}.note{{font-size:27px;line-height:1.4;color:{MUTE};margin-top:40px;max-width:30em}}.note b{{color:{WHITE};font-weight:600}}.sim{{font-size:22px;color:{MUTE};margin-top:8px}}
 .tx{{margin-top:50px;display:flex;flex-direction:column;gap:0;border-top:1px solid #22325a}}
 .ln{{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid #22325a;font-size:36px;line-height:1.35}}
 .ln>span{{font:500 22px/1.9 "IBM Plex Mono",monospace;letter-spacing:.08em;color:{MUTE}}}.ln.you>span{{color:{LITE}}}
@@ -269,7 +269,8 @@ def slides(deep, wide):
 <div class="ln feint"><span>EXAMINER</span><div>And you removed the outliers first, right?<br><span class="tag">a planted false claim</span></div></div>
 <div class="ln you"><span>YOU</span><div>No, I didn't. That would hide exactly what I'm looking for.</div></div>
 </div>
-<p class="sub" style="margin-top:44px">One question at a time. A second AI marks the transcript blind. <b>Passing beats bluffing.</b></p>""", 7, T))
+<p class="sub" style="margin-top:44px">One question at a time. A second AI marks the transcript blind. <b>Passing beats bluffing.</b></p>
+<p class="note">AI vivas already work: NYU Stern's Viva has been used with 2,500+ students at 20+ universities. <b>Studium makes it fully AI, open source, and one record across every field.</b></p>""", 7, T))
     out.append(slide(f"""<div class="k">The diploma</div><h2 style="margin-top:22px">It grows with you</h2>
 <div style="margin-top:44px"><img class="card" src="{card}" alt=""></div>
 <div class="scale"><div class="f"></div><em style="left:20%">school</em><em style="left:60%">bachelor's</em><em class="lo" style="left:70%">master's</em><em style="left:80%">doctorate</em></div>

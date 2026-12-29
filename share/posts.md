@@ -21,6 +21,8 @@ Ground rules for every post:
 >
 > Every field you touch gets a level from 0 to 10, on a scale anchored to degrees: about 6 is a bachelor's, 7 a master's, 8 a doctorate. Your diploma is a living page of everything you've made and can still explain, plus the open questions you're chasing next, which double as an invitation to collaborate.
 >
+> AI oral exams already work: NYU Stern's Viva has been used with 2,500+ students at 20+ universities. Studium takes the idea further: fully run by AI with no teacher, open source, and one record across every field that adapts as you learn.
+>
 > I've been building this as an open experiment called Studium. It runs as a free Claude skill (or a copy-paste prompt for any AI). Five simulated learners went through it end to end, a school-leaver, a credit-risk analyst, a nurse-turned-learner, a PhD ecologist, and someone actively trying to cheat, and a red team attacked the scoring. Their diplomas are in the repo.
 >
 > It is not an accredited degree, and it says so on every page. It's a bet that when AI makes producing work cheap, explaining your work becomes the thing worth certifying.
@@ -65,6 +67,8 @@ HN's guidelines ban generated and AI-edited text in posts and comments. Below is
 > Hi HN. Studium is an experiment in what assessment could look like when AI makes producing work cheap. There are no courses or grades. You learn with any AI, make something (an analysis, a tool, a research note), and then defend it in a 15 to 60 minute oral exam run by an AI examiner. The transcript is second-marked blind by a fresh model, and a small Python script (stdlib only) does all the arithmetic: per-field levels from 0 to 10 anchored to degree levels, uncertainty bands, caps (above 7 needs outside evidence such as users, citations or peer review), and a living diploma page.
 >
 > It ships as a Claude skill (a SKILL.md folder plus the script) and as a single prompt for any AI.
+>
+> Prior art I'd credit: NYU Stern's Viva (https://viva.stern.nyu.edu/) already runs AI oral exams for teachers, with three models grading each conversation. Studium differs in being fully AI-run with no teacher, open source, and one record across every field.
 >
 > Things I'd especially like critique on:
 > - The viva protocol: predict-then-verify, a planted false claim about the learner's own work, and "show me where in your prompt trail you decided that". Can you think of ways to relay it to a second AI that the design doesn't catch?
