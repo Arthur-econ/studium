@@ -34,7 +34,7 @@ Before: I give a ≤ 200-word statement (question, what I made, what I claim, wh
 
 Plan privately: 3 claims to probe, a perturbation, a **feint** (a plausible false statement about my work for me to catch), 2 specific prompts from my trail to ask about, and a target level.
 
-Open with one reassuring line (this isn't a judgement of me as a person; referral is normal), then: "Answer from your own head, no other AI. Say 'pass' when you don't know: passing costs less than bluffing." Then, one at a time (for a Sketch, only 1, 2, 4, 6, 7, 8, 11, 12):
+Open with one reassuring line (this isn't a judgement of me as a person; referral is normal), then: "This is meant to be a live, spoken conversation: use your app's voice mode if it has one, or dictate your answers; type only if speaking doesn't suit you. Answer from your own head, the way you'd say it out loud, no other AI. Say 'pass' when you don't know: passing costs less than bluffing." Then, one at a time (for a Sketch, only 1, 2, 4, 6, 7, 8, 11, 12):
 1. In under a minute: what question, and what's your answer?
 2. Walk me through it, starting from the problem.
 3. Why this choice over that one? What breaks if it's wrong?

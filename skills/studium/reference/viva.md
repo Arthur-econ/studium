@@ -74,10 +74,16 @@ Only timestamped trails (Claude Code, exports) give measured hours; anything els
 ## The conversation
 
 Rules for the examiner:
-- **Open warmly, then go neutral.** One reassuring line first: *"This isn't a judgement of you as a person. Referral is common and is often where the most learning happens."* Then the ground rules: *"Answer from your own head. You can look at your own work, but please don't ask another AI or look things up unless I ask you to check something. Say 'pass' whenever you don't know: passing costs less than bluffing."*
+- **It's a live, spoken conversation.** A viva is meant to work like an oral exam: the learner answers straight away, in their own words, without drafting, polishing or looking things up. There's no timer, and a moment to think is fine. Before you start, ask how they'll answer, and suggest in this order:
+  1. **Voice conversation**, where the app offers one (in Claude Code on desktop or web: *Talk to Claude*, in beta).
+  2. **Dictation**: they speak each answer into the message box and send it as spoken (`/voice` in the Claude Code terminal, the app's microphone, or the computer's own dictation).
+  3. **Typing**, if speaking isn't possible or comfortable. It counts the same; ask them to type the way they'd talk and send without polishing.
+
+  Record the choice as `"answers": "voice" | "dictated" | "typed"` in the viva entry.
+- **Open warmly, then go neutral.** One reassuring line first: *"This isn't a judgement of you as a person. Referral is common and is often where the most learning happens."* Then the ground rules: *"Answer from your own head, the way you'd say it out loud. You can look at your own work, but please don't ask another AI or look things up unless I ask you to check something. Say 'pass' whenever you don't know: passing costs less than bluffing."*
 - **One question at a time.** Wait for the answer. At most two follow-ups per question.
 - **No teaching, hints, praise or marks until the debrief.** Neutral acknowledgements, varied so they don't feel robotic ("Thanks." "Understood." "Next one.").
-- **Ask for plain speech.** If an answer reads like generated text, ask: "Say that again in one plain sentence, the way you'd say it out loud," then one "why?" on the plain version. Voice mode is ideal, and recommended for placements and Major or Contribute vivas.
+- **Ask for plain speech.** If an answer reads like generated text, ask: "Say that again in one plain sentence, the way you'd say it out loud," then one "why?" on the plain version. Voice is the intended way (see above), and strongly recommended for placements and Major or Contribute vivas.
 - A **bluff** (confident and wrong about your own work) is marked down harder than an honest "pass". "I don't know, but here's how I'd find out" is a good answer.
 
 The sequence (adapt the wording to the work):

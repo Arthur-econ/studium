@@ -72,6 +72,6 @@ Someone with 15 years of hospital work who starts studying microbiology isn't a 
 
 ## Fairness notes
 
-- Viva by text favours fluent writers and viva by voice favours confident talkers. Offer both, allow any language, and never time answers.
+- A placement is a live conversation too: offer a voice conversation or dictation first, as in `viva.md`, and typing if speaking doesn't suit them. Text favours fluent writers and voice favours confident talkers, so allow any language and never time answers.
 - Staircase questions must cover the field's main branches, not just the examiner's favourite one; the branch question is there so a specialist's depth still shows.
 - If the learner is anxious, say plainly: placement can be redone at any time, and nothing is lost.

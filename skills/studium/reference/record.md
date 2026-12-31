@@ -107,6 +107,7 @@ Artifacts themselves (code, papers, products) live wherever the learner built th
       "kind": "work",
       "work": "W-0003",
       "date": "2027-02-20",
+      "answers": "dictated",
       "examiner": { "model": "claude-opus-5-5", "rubric": "viva@0.2", "fresh_context": true },
       "second_marker": "subagent",
       "self_prediction": { "understanding": 3, "ownership": 3, "transfer": 2, "craft": 3, "ai_fluency": 3 },
@@ -183,6 +184,8 @@ Exactly one member has `"me": true`. Each teammate keeps the same work in their 
 **vivas[].marks:** `examiner`, `second` (and optionally `third`): each the five marks, 0–4 in steps of 0.5, all five present. `final` is written by `reconcile`. If one marker's marks are incomplete, the viva doesn't count; the script never falls back to the other marker silently.
 
 **vivas[].levels:** `{slug: {"examiner": n, "second": n, "D": n, "head": n, "why": "…", "branches": {"<branch>": {"examiner": n, "second": n, "why": "…"}}}}`. Per-marker D before any cap, in steps of 0.5; `head` is the staircase head (the script also derives it from the recorded `staircase` and uses the lower); `D` is written by `reconcile`. Only fields listed on the work. A branch counts at most 2 levels above its field's D.
+
+**vivas[].answers:** how the learner answered: `voice` (a live voice conversation), `dictated` (spoken into the message box) or `typed`. Vivas are meant to be spoken; typed answers count the same.
 
 **vivas[].second_marker:** `subagent` | `self-reread` (counts as single-marked) | `peer:<handle>` | `none`. **second_reply:** the second marker's whole JSON reply (citations, flags, comment), kept for the record. A **human peer** as third marker adds `marks.third`, `levels.<field>.third` and `peer: {"handle", "field", "field_level", "comment"}`; without a `peer` block, third marks are ignored. Peer marking shows on the diploma as self-reported.
 
