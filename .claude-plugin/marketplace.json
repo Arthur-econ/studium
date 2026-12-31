@@ -1,6 +1,6 @@
 {
   "name": "studium",
-  "owner": { "name": "Studium contributors" },
+  "owner": { "name": "Arthur Enders" },
   "plugins": [
     {
       "name": "studium",

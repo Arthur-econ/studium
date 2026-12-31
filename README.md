@@ -131,4 +131,4 @@ Everything is plain Markdown, JSON and one Python file. Change the levels, rewri
 
 ## License
 
-MIT
+MIT © 2026 Arthur Enders. See [LICENSE](LICENSE).
