@@ -2897,8 +2897,9 @@ GUIDE = [
      "inflating the whole field."),
     ("The profile", "Shape says how knowledge is spread (a specialist, deep in two fields, exploring). AI use says how well "
      "this person learns and builds with AI. Learning speed appears once two new fields have been taken from scratch to level 3."),
-    ("How far to trust it", "This diploma is AI-assessed and self-administered, not an accredited degree. Every viva is kept "
-     "word for word and sealed, so anyone can read it or re-examine the work. Don't trust the number: check the work."),
+    ("How far to trust it", "This diploma is AI-assessed and self-administered, not an accredited degree. Studium is a trial: "
+     "vivas run in a chat and rely on the learner not cheating, and the levels aren't calibrated yet, so they certify nothing. "
+     "Every viva is kept word for word and sealed, so anyone can read it or re-examine the work. Don't trust the number: check the work."),
 ]
 
 

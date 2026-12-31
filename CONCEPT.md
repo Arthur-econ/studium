@@ -82,7 +82,7 @@ The examiner reads your statement, your work and your **prompt trail**, then pla
 
 > *In under a minute: what question were you answering, and what's your answer?* → *Walk me through it.* → *Why this choice and not that one?* → *No AI: if this assumption changed, what happens? Now check.* → *Explain this specific part.* → **the feint** → *On the 3rd you asked the AI to "just make it work". What was broken?* → *Where else does this idea apply?* → a **level staircase** of cold questions next to the work → *the strongest expert objection?* → *explain it to a 14-year-old* → *what question does this open?*
 
-Ground rules: answer from your own head, and say "pass" when you don't know, because **passing costs less than bluffing**.
+Ground rules: answer out loud, by dictating (typing is fine if speaking doesn't suit you), from your own head, and say "pass" when you don't know, because **passing costs less than bluffing**. In this version that rests on trust: see [Honest limits](#8-honest-limits).
 
 Five marks, each 0–4 and each backed by a quote: **Understanding**, **Ownership** (are the decisions yours?), **Transfer**, **Craft**, and **AI fluency**. The outcome is *Sustained*, *Sustained with corrections*, or *Referred*. Referral isn't failure: you improve and re-defend a week later, and that's usually where the most learning happens.
 
@@ -212,10 +212,10 @@ The learner examples were migrated to the new rules, and the diplomas in `exampl
 ## 8. Honest limits
 
 - **Self-administered means self-certified.** Anyone can edit their own `record.json`. v0.2.1 makes edits after the fact *visible*: sealed vivas, fingerprinted transcripts, reopenings shown on the diploma, and a git history that timestamps everything once it's public. It can't stop someone fabricating a whole record, transcripts and all, before they first share it. Credibility still comes from the evidence being *cheap to check*: public works, verbatim vivas, and the option for anyone to re-examine a work live. Tamper-*proof* needs signed vivas from a hosted examiner later.
-- **Text vivas can be gamed** with a second AI window. The questions are built from your own work and trail, the feint and predict-then-verify questions are hard to relay, and voice vivas help, but a determined cheater can still get through below the levels where world evidence takes over.
+- **This version works on trust.** The viva runs in a chat: you dictate your answers (or type them), and nothing stops you from looking things up or asking a second AI. The questions are built from your own work and trail, and the feint and predict-then-verify questions are hard to relay, but a determined cheater can still get through below the levels where world evidence takes over. A trustworthy assessment needs a **trained examiner agent that runs the viva as a live spoken conversation**, as NYU Stern's Viva already does for course exams. A voice call in Claude Code isn't that yet: it passes your words through a separate voice layer, so the transcript may not be verbatim. **Until then, Studium is a trial and its levels don't certify anything.**
 - **AI examiners have biases:** leniency, favouring fluent writers, giving in under pushback. The design counters with blind second marking, "choose the lower when torn", citations for every mark, and re-grading, but the levels have **not yet been calibrated** against real bachelor's, master's and doctoral work. That's the most important next step.
 - **Privacy.** Prompt trails are personal. They stay local, only your own messages are extracted, you review them before use, and only summaries you approve go on the diploma.
-- **Stress and fairness.** Oral exams are stressful and favour confident talkers. Vivas have no timers, can be by text or voice in any language, and referral is framed as part of learning.
+- **Stress and fairness.** Oral exams are stressful and favour confident talkers. Vivas have no timers, can be dictated or typed in any language, and referral is framed as part of learning.
 - **It's not a degree.** In the EU, AI that assigns education levels at an *institution* is regulated as high-risk. As a personal tool and an open experiment, Studium is something else, and it says so on every diploma.
 
 ## 9. From an open experiment to a standard
@@ -226,7 +226,7 @@ Studium is far from being a real university, and that's fine. The plan is to sha
 2. **A calibration commons.** With consent, anonymized vivas get marked by many humans and many models. Agreed marks become anchor examples (as language tests calibrate against reference answers), and examiners are checked against them before they're trusted.
 3. **Placement pilots.** People with known degrees take placement interviews. Do bachelor's graduates land near 6, master's near 7, doctorates near 8? Where they don't, the descriptors change.
 4. **Humans in the loop at the top.** Peer examiners at level 7+ second-mark vivas below them; levels above 7 already require the outside world.
-5. **Signed vivas.** A small, open, hosted examiner that signs results, so a diploma can be verified without trusting the learner's own files. Export to the Open Badges 3.0 / Comprehensive Learner Record standards.
+5. **A trained live examiner that signs results.** A small, open, hosted examiner agent, trained and checked on the calibration commons, runs each viva as a live spoken conversation and signs the result, so a diploma can be verified without trusting the learner's own files. Export to the Open Badges 3.0 / Comprehensive Learner Record standards.
 6. **Open governance.** Changes to levels, rubric and Atlas are proposed in public, tested on the calibration set, and merged when they improve agreement.
 
 ## 10. Where this is heading: applications read by AI
@@ -247,7 +247,7 @@ This is a vision, not something v0.1 builds. It raises real questions:
 
 ## 11. Roadmap ideas
 
-1. **Voice vivas** by default, and multi-model marking councils.
+1. **Live spoken vivas** by default, run by a trained examiner agent, and multi-model marking councils.
 2. **Collaboration at scale:** cohorts that start together, shared works across learners, a public board of open questions looking for collaborators.
 3. **A community Atlas:** forks contribute fields, branches and door questions back.
 4. **Recall by default:** short re-vivas scheduled weeks after each work, so "you hold what you can defend today" becomes routine.

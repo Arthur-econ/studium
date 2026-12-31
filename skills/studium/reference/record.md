@@ -185,7 +185,7 @@ Exactly one member has `"me": true`. Each teammate keeps the same work in their 
 
 **vivas[].levels:** `{slug: {"examiner": n, "second": n, "D": n, "head": n, "why": "…", "branches": {"<branch>": {"examiner": n, "second": n, "why": "…"}}}}`. Per-marker D before any cap, in steps of 0.5; `head` is the staircase head (the script also derives it from the recorded `staircase` and uses the lower); `D` is written by `reconcile`. Only fields listed on the work. A branch counts at most 2 levels above its field's D.
 
-**vivas[].answers:** how the learner answered: `voice` (a live voice conversation), `dictated` (spoken into the message box) or `typed`. Vivas are meant to be spoken; typed answers count the same.
+**vivas[].answers:** how the learner answered: `dictated` (spoken into the message box; the default), `typed` (counts the same), or `voice` (a voice call, experimental: a voice layer relays the answers, so the transcript may not be verbatim).
 
 **vivas[].second_marker:** `subagent` | `self-reread` (counts as single-marked) | `peer:<handle>` | `none`. **second_reply:** the second marker's whole JSON reply (citations, flags, comment), kept for the record. A **human peer** as third marker adds `marks.third`, `levels.<field>.third` and `peer: {"handle", "field", "field_level", "comment"}`; without a `peer` block, third marks are ignored. Peer marking shows on the diploma as self-reported.
 

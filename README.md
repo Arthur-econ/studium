@@ -14,7 +14,7 @@ No courses, no fixed curriculum, no grades. Every field you touch gets a level f
 
 1. **Pick a question.** Anything you're curious about, in any field.
 2. **Make something.** Learn with any AI, then build a real thing: an analysis, an app, an essay, a business.
-3. **Defend it.** A 15-minute spoken conversation with an AI examiner (by voice, or dictate your answers). A second AI marks the transcript blind.
+3. **Defend it.** A 15-minute conversation with an AI examiner. You answer out loud, by dictating. A second AI marks the transcript blind.
 4. **Grow your diploma.** Each field gets a level from 0 to 10, and the diploma never closes.
 
 Every viva ends with *"What question does this open?"* That's your next step.
@@ -48,7 +48,7 @@ AI vivas already work in class: [Viva by NYU Stern](https://viva.stern.nyu.edu/)
 - **Shared work, individual credit:** teams build together (roles from the CRediT vocabulary) and each member defends their own part. Peers can examine each other, and open questions can be published to find collaborators.
 - **A profile, not a grade:** Depth, Range, Velocity (how fast you pick up new fields with AI), AI fluency, Shape (Explorer, T-shaped, π-shaped, Comb, …) and a single Index.
 
-> v0.2.1 is an experiment: AI-assessed, self-administered, not an accredited degree. It has been test-driven in two rounds by five simulated learners (a school-leaver, a finance professional, a cheater, a career-changer on Claude.ai and a PhD in a team; see [examples/](examples/)) and attacked by a red team. Try it, break it, fork it.
+> v0.2.1 is an experiment: AI-assessed, self-administered, not an accredited degree. **It's a trial that works on trust:** the viva runs in a chat, nothing stops you from looking things up, and the levels don't mean anything yet. A trustworthy version would need a trained examiner agent that runs the viva as a live spoken conversation. It has been test-driven in two rounds by five simulated learners (a school-leaver, a finance professional, a cheater, a career-changer on Claude.ai and a PhD in a team; see [examples/](examples/)) and attacked by a red team. Try it, break it, fork it.
 
 ---
 
@@ -105,7 +105,7 @@ Paste [portable/STUDIUM_PROMPT.md](portable/STUDIUM_PROMPT.md) into a new chat o
 2. **Fresh:** answer four curiosity questions, pick from seven door questions, and get four starter sketches (one is a wildcard from somewhere you'd never have looked). Write 100 words on why you're here, then start building your first sketch.
    **Experienced:** a placement interview per field: a defense of your best work and a staircase of cold questions, with your specialty placed as its own branch.
 3. **Make** your first sketch with AI (2–6 hours).
-4. **`/studium defend`**: a ~15-minute viva, ideally in a fresh session and spoken: in the Claude desktop app use *Talk to Claude* (beta), or dictate your answers with `/voice` or your computer's dictation. A blind second marker reads the transcript and your work, the script reconciles the marks and seals the viva, and you get a short debrief, your first levels, and three next-step cards: **Deepen / Bridge / Wander**.
+4. **`/studium defend`**: a ~15-minute viva, ideally in a fresh session, with your answers dictated (`/voice`, the app's microphone or your computer's dictation). A blind second marker reads the transcript and your work, the script reconciles the marks and seals the viva, and you get a short debrief, your first levels, and three next-step cards: **Deepen / Bridge / Wander**.
 5. **`/studium diploma`**: your living diploma as a web page you can share, plus a share image (`card.png`) for posts and link previews.
 
 ## What's in this repo
